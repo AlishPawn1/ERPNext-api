@@ -1,0 +1,140 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Target Detail": {
+      "get": {
+        "summary": "List Target Detail",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Target Detail",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "item_group": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "fiscal_year": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "target_qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "target_amount": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "distribution_id": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  }
+                },
+                "required": [
+                  "fiscal_year",
+                  "distribution_id"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Target Detail/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Target Detail",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Target Detail",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "item_group": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "fiscal_year": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "target_qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "target_amount": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "distribution_id": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  }
+                },
+                "required": [
+                  "fiscal_year",
+                  "distribution_id"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Target Detail",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,418 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Selling Settings": {
+      "get": {
+        "summary": "List Selling Settings",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Selling Settings",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "cust_master_name": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "customer_group": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "territory": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "selling_price_list": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_5": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "so_required": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "dn_required": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "sales_update_frequency": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "maintain_same_sales_rate": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "editable_price_list_rate": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "allow_multiple_items": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "allow_against_multiple_purchase_orders": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "validate_selling_price": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "hide_tax_id": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "maintain_same_rate_action": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "role_to_override_stop_action": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "customer_defaults_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_4": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "item_price_settings_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_15": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "sales_transactions_settings_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "editable_bundle_item_rates": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "enable_discount_accounting": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "allow_sales_order_creation_for_expired_quotation": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "dont_reserve_sales_order_qty_on_sales_return": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "allow_negative_rates_for_items": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "blanket_order_allowance": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "enable_cutoff_date_on_bulk_delivery_note_creation": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "experimental_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "allow_zero_qty_in_sales_order": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "allow_zero_qty_in_quotation": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "section_break_zwh6": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "allow_delivery_of_overproduced_qty": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "column_break_mla9": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "deliver_scrap_items": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "item_price_tab": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "transaction_tab": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "subcontracting_inward_tab": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "fallback_to_default_price_list": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "use_legacy_js_reactivity": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  }
+                },
+                "required": [
+                  "sales_update_frequency"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Selling Settings/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Selling Settings",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Selling Settings",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "cust_master_name": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "customer_group": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "territory": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "selling_price_list": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_5": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "so_required": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "dn_required": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "sales_update_frequency": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "maintain_same_sales_rate": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "editable_price_list_rate": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "allow_multiple_items": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "allow_against_multiple_purchase_orders": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "validate_selling_price": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "hide_tax_id": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "maintain_same_rate_action": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "role_to_override_stop_action": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "customer_defaults_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_4": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "item_price_settings_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_15": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "sales_transactions_settings_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "editable_bundle_item_rates": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "enable_discount_accounting": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "allow_sales_order_creation_for_expired_quotation": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "dont_reserve_sales_order_qty_on_sales_return": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "allow_negative_rates_for_items": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "blanket_order_allowance": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "enable_cutoff_date_on_bulk_delivery_note_creation": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "experimental_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "allow_zero_qty_in_sales_order": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "allow_zero_qty_in_quotation": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "section_break_zwh6": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "allow_delivery_of_overproduced_qty": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "column_break_mla9": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "deliver_scrap_items": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "item_price_tab": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "transaction_tab": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "subcontracting_inward_tab": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "fallback_to_default_price_list": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "use_legacy_js_reactivity": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  }
+                },
+                "required": [
+                  "sales_update_frequency"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Selling Settings",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

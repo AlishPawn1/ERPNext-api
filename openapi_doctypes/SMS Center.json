@@ -1,0 +1,202 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/SMS Center": {
+      "get": {
+        "summary": "List SMS Center",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create SMS Center",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "send_to": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "customer": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "supplier": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "sales_partner": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "department": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "branch": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "create_receiver_list": {
+                    "type": "string",
+                    "x-fieldtype": "Button"
+                  },
+                  "receiver_list": {
+                    "type": "string",
+                    "x-fieldtype": "Code"
+                  },
+                  "column_break9": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "message": {
+                    "type": "string",
+                    "x-fieldtype": "Text"
+                  },
+                  "total_characters": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "total_messages": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "send_sms": {
+                    "type": "string",
+                    "x-fieldtype": "Button"
+                  }
+                },
+                "required": [
+                  "message"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/SMS Center/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get SMS Center",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update SMS Center",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "send_to": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "customer": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "supplier": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "sales_partner": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "department": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "branch": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "create_receiver_list": {
+                    "type": "string",
+                    "x-fieldtype": "Button"
+                  },
+                  "receiver_list": {
+                    "type": "string",
+                    "x-fieldtype": "Code"
+                  },
+                  "column_break9": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "message": {
+                    "type": "string",
+                    "x-fieldtype": "Text"
+                  },
+                  "total_characters": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "total_messages": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "send_sms": {
+                    "type": "string",
+                    "x-fieldtype": "Button"
+                  }
+                },
+                "required": [
+                  "message"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete SMS Center",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

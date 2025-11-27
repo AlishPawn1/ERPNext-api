@@ -1,0 +1,266 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Process Payment Reconciliation Log Allocations": {
+      "get": {
+        "summary": "List Process Payment Reconciliation Log Allocations",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Process Payment Reconciliation Log Allocations",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "reference_type": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "reference_name": {
+                    "type": "string",
+                    "x-fieldtype": "Dynamic Link"
+                  },
+                  "reference_row": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "column_break_3": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "invoice_type": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "invoice_number": {
+                    "type": "string",
+                    "x-fieldtype": "Dynamic Link"
+                  },
+                  "section_break_6": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "allocated_amount": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "unreconciled_amount": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "column_break_8": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "amount": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "is_advance": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "section_break_5": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "difference_amount": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "column_break_7": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "difference_account": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "exchange_rate": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "currency": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "reconciled": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "gain_loss_posting_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  }
+                },
+                "required": [
+                  "reference_type",
+                  "reference_name",
+                  "invoice_type",
+                  "invoice_number",
+                  "allocated_amount"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Process Payment Reconciliation Log Allocations/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Process Payment Reconciliation Log Allocations",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Process Payment Reconciliation Log Allocations",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "reference_type": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "reference_name": {
+                    "type": "string",
+                    "x-fieldtype": "Dynamic Link"
+                  },
+                  "reference_row": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "column_break_3": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "invoice_type": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "invoice_number": {
+                    "type": "string",
+                    "x-fieldtype": "Dynamic Link"
+                  },
+                  "section_break_6": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "allocated_amount": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "unreconciled_amount": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "column_break_8": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "amount": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "is_advance": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "section_break_5": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "difference_amount": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "column_break_7": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "difference_account": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "exchange_rate": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "currency": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "reconciled": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "gain_loss_posting_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  }
+                },
+                "required": [
+                  "reference_type",
+                  "reference_name",
+                  "invoice_type",
+                  "invoice_number",
+                  "allocated_amount"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Process Payment Reconciliation Log Allocations",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

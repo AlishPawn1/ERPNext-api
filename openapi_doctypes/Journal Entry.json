@@ -1,0 +1,610 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Journal Entry": {
+      "get": {
+        "summary": "List Journal Entry",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Journal Entry",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "entry_type_and_date": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "title": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "voucher_type": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "naming_series": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "column_break1": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "posting_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "company": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "finance_book": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "2_add_edit_gl_entries": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "accounts": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "section_break99": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "cheque_no": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "cheque_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "user_remark": {
+                    "type": "string",
+                    "x-fieldtype": "Small Text"
+                  },
+                  "column_break99": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "total_debit": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "total_credit": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "difference": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "get_balance": {
+                    "type": "string",
+                    "x-fieldtype": "Button"
+                  },
+                  "multi_currency": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "total_amount_currency": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "total_amount": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "total_amount_in_words": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "reference": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "clearance_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "remark": {
+                    "type": "string",
+                    "x-fieldtype": "Small Text"
+                  },
+                  "inter_company_journal_entry_reference": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break98": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "bill_no": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "bill_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "due_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "write_off": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "write_off_based_on": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "get_outstanding_invoices": {
+                    "type": "string",
+                    "x-fieldtype": "Button"
+                  },
+                  "column_break_30": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "write_off_amount": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "printing_settings": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "pay_to_recd_from": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "column_break_35": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "letter_head": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "select_print_heading": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "addtional_info": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "mode_of_payment": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "payment_order": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break3": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "is_opening": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "stock_entry": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "subscription_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "auto_repeat": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "amended_from": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "from_template": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "tax_withholding_category": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "apply_tds": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "reversal_of": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "process_deferred_accounting": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "is_system_generated": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "periodic_entry_difference_account": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "section_break_tcvw": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "for_all_stock_asset_accounts": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "stock_asset_account": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_wpau": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "get_balance_for_periodic_accounting": {
+                    "type": "string",
+                    "x-fieldtype": "Button"
+                  },
+                  "party_not_required": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  }
+                },
+                "required": [
+                  "voucher_type",
+                  "naming_series",
+                  "posting_date",
+                  "company",
+                  "accounts"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Journal Entry/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Journal Entry",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Journal Entry",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "entry_type_and_date": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "title": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "voucher_type": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "naming_series": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "column_break1": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "posting_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "company": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "finance_book": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "2_add_edit_gl_entries": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "accounts": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "section_break99": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "cheque_no": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "cheque_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "user_remark": {
+                    "type": "string",
+                    "x-fieldtype": "Small Text"
+                  },
+                  "column_break99": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "total_debit": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "total_credit": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "difference": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "get_balance": {
+                    "type": "string",
+                    "x-fieldtype": "Button"
+                  },
+                  "multi_currency": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "total_amount_currency": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "total_amount": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "total_amount_in_words": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "reference": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "clearance_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "remark": {
+                    "type": "string",
+                    "x-fieldtype": "Small Text"
+                  },
+                  "inter_company_journal_entry_reference": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break98": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "bill_no": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "bill_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "due_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "write_off": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "write_off_based_on": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "get_outstanding_invoices": {
+                    "type": "string",
+                    "x-fieldtype": "Button"
+                  },
+                  "column_break_30": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "write_off_amount": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "printing_settings": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "pay_to_recd_from": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "column_break_35": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "letter_head": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "select_print_heading": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "addtional_info": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "mode_of_payment": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "payment_order": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break3": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "is_opening": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "stock_entry": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "subscription_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "auto_repeat": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "amended_from": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "from_template": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "tax_withholding_category": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "apply_tds": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "reversal_of": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "process_deferred_accounting": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "is_system_generated": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "periodic_entry_difference_account": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "section_break_tcvw": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "for_all_stock_asset_accounts": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "stock_asset_account": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_wpau": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "get_balance_for_periodic_accounting": {
+                    "type": "string",
+                    "x-fieldtype": "Button"
+                  },
+                  "party_not_required": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  }
+                },
+                "required": [
+                  "voucher_type",
+                  "naming_series",
+                  "posting_date",
+                  "company",
+                  "accounts"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Journal Entry",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

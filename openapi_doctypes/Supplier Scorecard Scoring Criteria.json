@@ -1,0 +1,156 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Supplier Scorecard Scoring Criteria": {
+      "get": {
+        "summary": "List Supplier Scorecard Scoring Criteria",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Supplier Scorecard Scoring Criteria",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "criteria_name": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "score": {
+                    "type": "number",
+                    "x-fieldtype": "Percent"
+                  },
+                  "column_break_4": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "weight": {
+                    "type": "number",
+                    "x-fieldtype": "Percent"
+                  },
+                  "max_score": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "section_break_6": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "formula": {
+                    "type": "string",
+                    "x-fieldtype": "Small Text"
+                  }
+                },
+                "required": [
+                  "criteria_name",
+                  "weight"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Supplier Scorecard Scoring Criteria/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Supplier Scorecard Scoring Criteria",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Supplier Scorecard Scoring Criteria",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "criteria_name": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "score": {
+                    "type": "number",
+                    "x-fieldtype": "Percent"
+                  },
+                  "column_break_4": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "weight": {
+                    "type": "number",
+                    "x-fieldtype": "Percent"
+                  },
+                  "max_score": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "section_break_6": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "formula": {
+                    "type": "string",
+                    "x-fieldtype": "Small Text"
+                  }
+                },
+                "required": [
+                  "criteria_name",
+                  "weight"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Supplier Scorecard Scoring Criteria",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

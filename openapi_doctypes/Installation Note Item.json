@@ -1,0 +1,164 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Installation Note Item": {
+      "get": {
+        "summary": "List Installation Note Item",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Installation Note Item",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "item_code": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "serial_no": {
+                    "type": "string",
+                    "x-fieldtype": "Small Text"
+                  },
+                  "qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "description": {
+                    "type": "string",
+                    "x-fieldtype": "Text Editor"
+                  },
+                  "prevdoc_detail_docname": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "prevdoc_docname": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "prevdoc_doctype": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "serial_and_batch_bundle": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  }
+                },
+                "required": [
+                  "item_code",
+                  "qty"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Installation Note Item/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Installation Note Item",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Installation Note Item",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "item_code": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "serial_no": {
+                    "type": "string",
+                    "x-fieldtype": "Small Text"
+                  },
+                  "qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "description": {
+                    "type": "string",
+                    "x-fieldtype": "Text Editor"
+                  },
+                  "prevdoc_detail_docname": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "prevdoc_docname": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "prevdoc_doctype": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "serial_and_batch_bundle": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  }
+                },
+                "required": [
+                  "item_code",
+                  "qty"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Installation Note Item",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

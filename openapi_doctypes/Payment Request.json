@@ -1,0 +1,566 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Payment Request": {
+      "get": {
+        "summary": "List Payment Request",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Payment Request",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "payment_request_type": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "transaction_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "column_break_2": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "naming_series": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "mode_of_payment": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "party_details": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "party_type": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "party": {
+                    "type": "string",
+                    "x-fieldtype": "Dynamic Link"
+                  },
+                  "column_break_4": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "reference_doctype": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "reference_name": {
+                    "type": "string",
+                    "x-fieldtype": "Dynamic Link"
+                  },
+                  "transaction_details": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "grand_total": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "is_a_subscription": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "column_break_18": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "currency": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "subscription_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "subscription_plans": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "bank_account_details": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "bank_account": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "bank": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "bank_account_no": {
+                    "type": "string",
+                    "x-fieldtype": "Read Only"
+                  },
+                  "account": {
+                    "type": "string",
+                    "x-fieldtype": "Read Only"
+                  },
+                  "column_break_11": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "iban": {
+                    "type": "string",
+                    "x-fieldtype": "Read Only"
+                  },
+                  "branch_code": {
+                    "type": "string",
+                    "x-fieldtype": "Read Only"
+                  },
+                  "swift_number": {
+                    "type": "string",
+                    "x-fieldtype": "Read Only"
+                  },
+                  "accounting_dimensions_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "cost_center": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "dimension_col_break": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "project": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "recipient_and_message": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "print_format": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "email_to": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "subject": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "column_break_9": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "payment_gateway_account": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "status": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "make_sales_invoice": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "section_break_10": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "message": {
+                    "type": "string",
+                    "x-fieldtype": "Text"
+                  },
+                  "message_examples": {
+                    "type": "string",
+                    "x-fieldtype": "HTML"
+                  },
+                  "mute_email": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "payment_url": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "section_break_7": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "payment_gateway": {
+                    "type": "string",
+                    "x-fieldtype": "Read Only"
+                  },
+                  "payment_account": {
+                    "type": "string",
+                    "x-fieldtype": "Read Only"
+                  },
+                  "payment_channel": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "payment_order": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "amended_from": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "failed_reason": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "outstanding_amount": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "company": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_pnyv": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "party_account_currency": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "party_name": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "column_break_iiuv": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "phone_number": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  }
+                },
+                "required": [
+                  "payment_request_type",
+                  "naming_series",
+                  "grand_total"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Payment Request/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Payment Request",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Payment Request",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "payment_request_type": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "transaction_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "column_break_2": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "naming_series": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "mode_of_payment": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "party_details": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "party_type": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "party": {
+                    "type": "string",
+                    "x-fieldtype": "Dynamic Link"
+                  },
+                  "column_break_4": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "reference_doctype": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "reference_name": {
+                    "type": "string",
+                    "x-fieldtype": "Dynamic Link"
+                  },
+                  "transaction_details": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "grand_total": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "is_a_subscription": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "column_break_18": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "currency": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "subscription_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "subscription_plans": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "bank_account_details": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "bank_account": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "bank": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "bank_account_no": {
+                    "type": "string",
+                    "x-fieldtype": "Read Only"
+                  },
+                  "account": {
+                    "type": "string",
+                    "x-fieldtype": "Read Only"
+                  },
+                  "column_break_11": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "iban": {
+                    "type": "string",
+                    "x-fieldtype": "Read Only"
+                  },
+                  "branch_code": {
+                    "type": "string",
+                    "x-fieldtype": "Read Only"
+                  },
+                  "swift_number": {
+                    "type": "string",
+                    "x-fieldtype": "Read Only"
+                  },
+                  "accounting_dimensions_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "cost_center": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "dimension_col_break": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "project": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "recipient_and_message": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "print_format": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "email_to": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "subject": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "column_break_9": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "payment_gateway_account": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "status": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "make_sales_invoice": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "section_break_10": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "message": {
+                    "type": "string",
+                    "x-fieldtype": "Text"
+                  },
+                  "message_examples": {
+                    "type": "string",
+                    "x-fieldtype": "HTML"
+                  },
+                  "mute_email": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "payment_url": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "section_break_7": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "payment_gateway": {
+                    "type": "string",
+                    "x-fieldtype": "Read Only"
+                  },
+                  "payment_account": {
+                    "type": "string",
+                    "x-fieldtype": "Read Only"
+                  },
+                  "payment_channel": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "payment_order": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "amended_from": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "failed_reason": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "outstanding_amount": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "company": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_pnyv": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "party_account_currency": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "party_name": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "column_break_iiuv": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "phone_number": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  }
+                },
+                "required": [
+                  "payment_request_type",
+                  "naming_series",
+                  "grand_total"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Payment Request",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

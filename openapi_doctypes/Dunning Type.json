@@ -1,0 +1,212 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Dunning Type": {
+      "get": {
+        "summary": "List Dunning Type",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Dunning Type",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "dunning_type": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "dunning_fee": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "text_block_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "dunning_letter_text": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "section_break_6": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_8": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "rate_of_interest": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "is_default": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "section_break_9": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "income_account": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "cost_center": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_3": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "company": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_13": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  }
+                },
+                "required": [
+                  "dunning_type",
+                  "company"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Dunning Type/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Dunning Type",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Dunning Type",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "dunning_type": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "dunning_fee": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "text_block_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "dunning_letter_text": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "section_break_6": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_8": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "rate_of_interest": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "is_default": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "section_break_9": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "income_account": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "cost_center": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_3": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "company": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_13": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  }
+                },
+                "required": [
+                  "dunning_type",
+                  "company"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Dunning Type",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

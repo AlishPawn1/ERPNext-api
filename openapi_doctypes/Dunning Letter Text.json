@@ -1,0 +1,148 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Dunning Letter Text": {
+      "get": {
+        "summary": "List Dunning Letter Text",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Dunning Letter Text",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "language": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "is_default_language": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "section_break_4": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "body_text": {
+                    "type": "string",
+                    "x-fieldtype": "Text Editor"
+                  },
+                  "closing_text": {
+                    "type": "string",
+                    "x-fieldtype": "Text Editor"
+                  },
+                  "section_break_7": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "body_and_closing_text_help": {
+                    "type": "string",
+                    "x-fieldtype": "HTML"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Dunning Letter Text/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Dunning Letter Text",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Dunning Letter Text",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "language": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "is_default_language": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "section_break_4": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "body_text": {
+                    "type": "string",
+                    "x-fieldtype": "Text Editor"
+                  },
+                  "closing_text": {
+                    "type": "string",
+                    "x-fieldtype": "Text Editor"
+                  },
+                  "section_break_7": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "body_and_closing_text_help": {
+                    "type": "string",
+                    "x-fieldtype": "HTML"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Dunning Letter Text",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

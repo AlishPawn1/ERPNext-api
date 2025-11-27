@@ -1,0 +1,140 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Asset Category Account": {
+      "get": {
+        "summary": "List Asset Category Account",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Asset Category Account",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "company_name": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "fixed_asset_account": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "accumulated_depreciation_account": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "depreciation_expense_account": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "capital_work_in_progress_account": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  }
+                },
+                "required": [
+                  "company_name",
+                  "fixed_asset_account"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Asset Category Account/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Asset Category Account",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Asset Category Account",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "company_name": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "fixed_asset_account": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "accumulated_depreciation_account": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "depreciation_expense_account": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "capital_work_in_progress_account": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  }
+                },
+                "required": [
+                  "company_name",
+                  "fixed_asset_account"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Asset Category Account",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

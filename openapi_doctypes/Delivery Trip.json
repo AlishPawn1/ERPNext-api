@@ -1,0 +1,288 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Delivery Trip": {
+      "get": {
+        "summary": "List Delivery Trip",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Delivery Trip",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "naming_series": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "company": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_2": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "email_notification_sent": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "section_break_3": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "driver": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "driver_name": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "total_distance": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "uom": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_4": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "vehicle": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "departure_time": {
+                    "type": "string",
+                    "x-fieldtype": "Datetime"
+                  },
+                  "delivery_service_stops": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "delivery_stops": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "calculate_arrival_time": {
+                    "type": "string",
+                    "x-fieldtype": "Button"
+                  },
+                  "optimize_route": {
+                    "type": "string",
+                    "x-fieldtype": "Button"
+                  },
+                  "section_break_15": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "status": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "cb_more_info": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "amended_from": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "driver_address": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "driver_email": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "employee": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  }
+                },
+                "required": [
+                  "company",
+                  "vehicle",
+                  "departure_time",
+                  "delivery_stops"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Delivery Trip/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Delivery Trip",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Delivery Trip",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "naming_series": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "company": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_2": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "email_notification_sent": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "section_break_3": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "driver": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "driver_name": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "total_distance": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "uom": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_4": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "vehicle": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "departure_time": {
+                    "type": "string",
+                    "x-fieldtype": "Datetime"
+                  },
+                  "delivery_service_stops": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "delivery_stops": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "calculate_arrival_time": {
+                    "type": "string",
+                    "x-fieldtype": "Button"
+                  },
+                  "optimize_route": {
+                    "type": "string",
+                    "x-fieldtype": "Button"
+                  },
+                  "section_break_15": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "status": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "cb_more_info": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "amended_from": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "driver_address": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "driver_email": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "employee": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  }
+                },
+                "required": [
+                  "company",
+                  "vehicle",
+                  "departure_time",
+                  "delivery_stops"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Delivery Trip",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,236 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/POS Opening Entry": {
+      "get": {
+        "summary": "List POS Opening Entry",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create POS Opening Entry",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "period_start_date": {
+                    "type": "string",
+                    "x-fieldtype": "Datetime"
+                  },
+                  "period_end_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "column_break_3": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "posting_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "section_break_5": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "company": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "pos_profile": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_7": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "user": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "section_break_9": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "amended_from": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "set_posting_date": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "status": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "pos_closing_entry": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "opening_balance_details_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "balance_details": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  }
+                },
+                "required": [
+                  "period_start_date",
+                  "posting_date",
+                  "company",
+                  "pos_profile",
+                  "user",
+                  "balance_details"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/POS Opening Entry/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get POS Opening Entry",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update POS Opening Entry",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "period_start_date": {
+                    "type": "string",
+                    "x-fieldtype": "Datetime"
+                  },
+                  "period_end_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "column_break_3": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "posting_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "section_break_5": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "company": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "pos_profile": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_7": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "user": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "section_break_9": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "amended_from": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "set_posting_date": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "status": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "pos_closing_entry": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "opening_balance_details_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "balance_details": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  }
+                },
+                "required": [
+                  "period_start_date",
+                  "posting_date",
+                  "company",
+                  "pos_profile",
+                  "user",
+                  "balance_details"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete POS Opening Entry",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

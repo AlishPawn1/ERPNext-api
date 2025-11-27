@@ -1,0 +1,206 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Loyalty Point Entry": {
+      "get": {
+        "summary": "List Loyalty Point Entry",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Loyalty Point Entry",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "loyalty_program": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "loyalty_program_tier": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "customer": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "redeem_against": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "loyalty_points": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "purchase_amount": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "expiry_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "posting_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "company": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "invoice_type": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "invoice": {
+                    "type": "string",
+                    "x-fieldtype": "Dynamic Link"
+                  },
+                  "discretionary_reason": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  }
+                },
+                "required": [
+                  "loyalty_program",
+                  "customer",
+                  "loyalty_points",
+                  "expiry_date",
+                  "posting_date",
+                  "company",
+                  "invoice_type"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Loyalty Point Entry/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Loyalty Point Entry",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Loyalty Point Entry",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "loyalty_program": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "loyalty_program_tier": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "customer": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "redeem_against": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "loyalty_points": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "purchase_amount": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "expiry_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "posting_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "company": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "invoice_type": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "invoice": {
+                    "type": "string",
+                    "x-fieldtype": "Dynamic Link"
+                  },
+                  "discretionary_reason": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  }
+                },
+                "required": [
+                  "loyalty_program",
+                  "customer",
+                  "loyalty_points",
+                  "expiry_date",
+                  "posting_date",
+                  "company",
+                  "invoice_type"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Loyalty Point Entry",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,150 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Item Tax Template": {
+      "get": {
+        "summary": "List Item Tax Template",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Item Tax Template",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "title": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "taxes": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "company": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_3": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "disabled": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "section_break_5": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  }
+                },
+                "required": [
+                  "title",
+                  "taxes",
+                  "company"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Item Tax Template/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Item Tax Template",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Item Tax Template",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "title": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "taxes": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "company": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_3": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "disabled": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "section_break_5": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  }
+                },
+                "required": [
+                  "title",
+                  "taxes",
+                  "company"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Item Tax Template",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

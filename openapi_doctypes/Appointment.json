@@ -1,0 +1,216 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Appointment": {
+      "get": {
+        "summary": "List Appointment",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Appointment",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "customer_details_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "customer_name": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "customer_phone_number": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "customer_skype": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "customer_details": {
+                    "type": "string",
+                    "x-fieldtype": "Long Text"
+                  },
+                  "scheduled_time": {
+                    "type": "string",
+                    "x-fieldtype": "Datetime"
+                  },
+                  "status": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "calendar_event": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "col_br_2": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "customer_email": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "linked_docs_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "col_br_3": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "appointment_with": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "party": {
+                    "type": "string",
+                    "x-fieldtype": "Dynamic Link"
+                  }
+                },
+                "required": [
+                  "customer_name",
+                  "scheduled_time",
+                  "status",
+                  "customer_email"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Appointment/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Appointment",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Appointment",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "customer_details_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "customer_name": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "customer_phone_number": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "customer_skype": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "customer_details": {
+                    "type": "string",
+                    "x-fieldtype": "Long Text"
+                  },
+                  "scheduled_time": {
+                    "type": "string",
+                    "x-fieldtype": "Datetime"
+                  },
+                  "status": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "calendar_event": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "col_br_2": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "customer_email": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "linked_docs_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "col_br_3": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "appointment_with": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "party": {
+                    "type": "string",
+                    "x-fieldtype": "Dynamic Link"
+                  }
+                },
+                "required": [
+                  "customer_name",
+                  "scheduled_time",
+                  "status",
+                  "customer_email"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Appointment",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

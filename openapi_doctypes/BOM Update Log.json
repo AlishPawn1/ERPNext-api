@@ -1,0 +1,180 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/BOM Update Log": {
+      "get": {
+        "summary": "List BOM Update Log",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create BOM Update Log",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "current_bom": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "new_bom": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_3": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "update_type": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "status": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "amended_from": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "error_log": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "progress_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "processed_boms": {
+                    "type": "string",
+                    "x-fieldtype": "Long Text"
+                  },
+                  "bom_batches": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "current_level": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/BOM Update Log/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get BOM Update Log",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update BOM Update Log",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "current_bom": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "new_bom": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_3": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "update_type": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "status": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "amended_from": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "error_log": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "progress_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "processed_boms": {
+                    "type": "string",
+                    "x-fieldtype": "Long Text"
+                  },
+                  "bom_batches": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "current_level": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete BOM Update Log",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

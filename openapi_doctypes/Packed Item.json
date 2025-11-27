@@ -1,0 +1,372 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Packed Item": {
+      "get": {
+        "summary": "List Packed Item",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Packed Item",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "parent_item": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "item_code": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "item_name": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "column_break_5": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "description": {
+                    "type": "string",
+                    "x-fieldtype": "Text Editor"
+                  },
+                  "section_break_6": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "warehouse": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "target_warehouse": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_9": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "section_break_9": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "serial_no": {
+                    "type": "string",
+                    "x-fieldtype": "Text"
+                  },
+                  "column_break_11": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "batch_no": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "section_break_13": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "actual_qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "projected_qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "column_break_16": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "uom": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "page_break": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "prevdoc_doctype": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "parent_detail_docname": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "actual_batch_qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "incoming_rate": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "conversion_factor": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "rate": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "ordered_qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "picked_qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "packed_qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "serial_and_batch_bundle": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "pick_serial_and_batch": {
+                    "type": "string",
+                    "x-fieldtype": "Button"
+                  },
+                  "use_serial_batch_fields": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "section_break_bgys": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_qlha": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "delivered_by_supplier": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Packed Item/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Packed Item",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Packed Item",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "parent_item": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "item_code": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "item_name": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "column_break_5": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "description": {
+                    "type": "string",
+                    "x-fieldtype": "Text Editor"
+                  },
+                  "section_break_6": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "warehouse": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "target_warehouse": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_9": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "section_break_9": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "serial_no": {
+                    "type": "string",
+                    "x-fieldtype": "Text"
+                  },
+                  "column_break_11": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "batch_no": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "section_break_13": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "actual_qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "projected_qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "column_break_16": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "uom": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "page_break": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "prevdoc_doctype": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "parent_detail_docname": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "actual_batch_qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "incoming_rate": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "conversion_factor": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "rate": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "ordered_qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "picked_qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "packed_qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "serial_and_batch_bundle": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "pick_serial_and_batch": {
+                    "type": "string",
+                    "x-fieldtype": "Button"
+                  },
+                  "use_serial_batch_fields": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "section_break_bgys": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_qlha": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "delivered_by_supplier": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Packed Item",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

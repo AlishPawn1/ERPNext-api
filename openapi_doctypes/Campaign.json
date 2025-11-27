@@ -1,0 +1,154 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Campaign": {
+      "get": {
+        "summary": "List Campaign",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Campaign",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "campaign": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "campaign_name": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "naming_series": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "campaign_schedules_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "campaign_schedules": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "description_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "description": {
+                    "type": "string",
+                    "x-fieldtype": "Text"
+                  }
+                },
+                "required": [
+                  "campaign_name"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Campaign/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Campaign",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Campaign",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "campaign": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "campaign_name": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "naming_series": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "campaign_schedules_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "campaign_schedules": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "description_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "description": {
+                    "type": "string",
+                    "x-fieldtype": "Text"
+                  }
+                },
+                "required": [
+                  "campaign_name"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Campaign",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

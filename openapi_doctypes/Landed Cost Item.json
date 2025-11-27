@@ -1,0 +1,220 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Landed Cost Item": {
+      "get": {
+        "summary": "List Landed Cost Item",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Landed Cost Item",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "item_code": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "description": {
+                    "type": "string",
+                    "x-fieldtype": "Text Editor"
+                  },
+                  "receipt_document_type": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "receipt_document": {
+                    "type": "string",
+                    "x-fieldtype": "Dynamic Link"
+                  },
+                  "col_break2": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "rate": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "amount": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "applicable_charges": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "purchase_receipt_item": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "cost_center": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "accounting_dimensions_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "dimension_col_break": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "is_fixed_asset": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "stock_entry_item": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  }
+                },
+                "required": [
+                  "item_code",
+                  "amount"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Landed Cost Item/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Landed Cost Item",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Landed Cost Item",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "item_code": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "description": {
+                    "type": "string",
+                    "x-fieldtype": "Text Editor"
+                  },
+                  "receipt_document_type": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "receipt_document": {
+                    "type": "string",
+                    "x-fieldtype": "Dynamic Link"
+                  },
+                  "col_break2": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "rate": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "amount": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "applicable_charges": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "purchase_receipt_item": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "cost_center": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "accounting_dimensions_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "dimension_col_break": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "is_fixed_asset": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "stock_entry_item": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  }
+                },
+                "required": [
+                  "item_code",
+                  "amount"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Landed Cost Item",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

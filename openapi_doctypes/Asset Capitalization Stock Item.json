@@ -1,0 +1,286 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Asset Capitalization Stock Item": {
+      "get": {
+        "summary": "List Asset Capitalization Stock Item",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Asset Capitalization Stock Item",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "column_break_3": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "warehouse": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "batch_no": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "section_break_6": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "stock_qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "stock_uom": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_9": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "valuation_rate": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "amount": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "batch_and_serial_no_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_13": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "serial_no": {
+                    "type": "string",
+                    "x-fieldtype": "Text"
+                  },
+                  "item_code": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "item_name": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "actual_qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "accounting_dimensions_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "cost_center": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "dimension_col_break": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "serial_and_batch_bundle": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "use_serial_batch_fields": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "section_break_bfqc": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_mbuv": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "purchase_receipt_item": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  }
+                },
+                "required": [
+                  "warehouse",
+                  "stock_uom",
+                  "item_code"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Asset Capitalization Stock Item/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Asset Capitalization Stock Item",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Asset Capitalization Stock Item",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "column_break_3": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "warehouse": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "batch_no": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "section_break_6": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "stock_qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "stock_uom": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_9": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "valuation_rate": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "amount": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "batch_and_serial_no_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_13": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "serial_no": {
+                    "type": "string",
+                    "x-fieldtype": "Text"
+                  },
+                  "item_code": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "item_name": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "actual_qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "accounting_dimensions_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "cost_center": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "dimension_col_break": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "serial_and_batch_bundle": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "use_serial_batch_fields": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "section_break_bfqc": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_mbuv": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "purchase_receipt_item": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  }
+                },
+                "required": [
+                  "warehouse",
+                  "stock_uom",
+                  "item_code"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Asset Capitalization Stock Item",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,358 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Contract": {
+      "get": {
+        "summary": "List Contract",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Contract",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "party_type": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "is_signed": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "cb_party": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "party_name": {
+                    "type": "string",
+                    "x-fieldtype": "Dynamic Link"
+                  },
+                  "party_user": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "status": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "fulfilment_status": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "sb_terms": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "start_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "cb_date": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "end_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "sb_signee": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "signee": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "signed_on": {
+                    "type": "string",
+                    "x-fieldtype": "Datetime"
+                  },
+                  "cb_user": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "ip_address": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "sb_contract": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "contract_template": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "contract_terms": {
+                    "type": "string",
+                    "x-fieldtype": "Text Editor"
+                  },
+                  "sb_fulfilment": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "requires_fulfilment": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "fulfilment_deadline": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "fulfilment_terms": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "sb_references": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "document_type": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "cb_links": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "document_name": {
+                    "type": "string",
+                    "x-fieldtype": "Dynamic Link"
+                  },
+                  "amended_from": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "signee_company": {
+                    "type": "string",
+                    "x-fieldtype": "Signature"
+                  },
+                  "signed_by_company": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "authorised_by_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "party_full_name": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  }
+                },
+                "required": [
+                  "party_type",
+                  "party_name",
+                  "contract_terms"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Contract/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Contract",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Contract",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "party_type": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "is_signed": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "cb_party": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "party_name": {
+                    "type": "string",
+                    "x-fieldtype": "Dynamic Link"
+                  },
+                  "party_user": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "status": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "fulfilment_status": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "sb_terms": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "start_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "cb_date": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "end_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "sb_signee": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "signee": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "signed_on": {
+                    "type": "string",
+                    "x-fieldtype": "Datetime"
+                  },
+                  "cb_user": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "ip_address": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "sb_contract": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "contract_template": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "contract_terms": {
+                    "type": "string",
+                    "x-fieldtype": "Text Editor"
+                  },
+                  "sb_fulfilment": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "requires_fulfilment": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "fulfilment_deadline": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "fulfilment_terms": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "sb_references": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "document_type": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "cb_links": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "document_name": {
+                    "type": "string",
+                    "x-fieldtype": "Dynamic Link"
+                  },
+                  "amended_from": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "signee_company": {
+                    "type": "string",
+                    "x-fieldtype": "Signature"
+                  },
+                  "signed_by_company": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "authorised_by_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "party_full_name": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  }
+                },
+                "required": [
+                  "party_type",
+                  "party_name",
+                  "contract_terms"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Contract",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

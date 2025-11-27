@@ -1,0 +1,388 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Pick List Item": {
+      "get": {
+        "summary": "List Pick List Item",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Pick List Item",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "picked_qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "warehouse": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "item_name": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "description": {
+                    "type": "string",
+                    "x-fieldtype": "Text"
+                  },
+                  "serial_no": {
+                    "type": "string",
+                    "x-fieldtype": "Small Text"
+                  },
+                  "batch_no": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_2": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "section_break_5": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "stock_uom": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_11": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "uom": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "conversion_factor": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "stock_qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "item_code": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "quantity_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_15": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "sales_order": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "sales_order_item": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "serial_no_and_batch_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_20": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "material_request": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "material_request_item": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "item_group": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "product_bundle_item": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "serial_and_batch_bundle": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "pick_serial_and_batch": {
+                    "type": "string",
+                    "x-fieldtype": "Button"
+                  },
+                  "stock_reserved_qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "use_serial_batch_fields": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "section_break_ecxc": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_belw": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "delivered_qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "available_quantity_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "actual_qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "column_break_kyek": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "company_total_stock": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  }
+                },
+                "required": [
+                  "qty",
+                  "item_code"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Pick List Item/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Pick List Item",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Pick List Item",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "picked_qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "warehouse": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "item_name": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "description": {
+                    "type": "string",
+                    "x-fieldtype": "Text"
+                  },
+                  "serial_no": {
+                    "type": "string",
+                    "x-fieldtype": "Small Text"
+                  },
+                  "batch_no": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_2": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "section_break_5": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "stock_uom": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_11": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "uom": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "conversion_factor": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "stock_qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "item_code": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "quantity_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_15": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "sales_order": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "sales_order_item": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "serial_no_and_batch_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_20": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "material_request": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "material_request_item": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "item_group": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "product_bundle_item": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "serial_and_batch_bundle": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "pick_serial_and_batch": {
+                    "type": "string",
+                    "x-fieldtype": "Button"
+                  },
+                  "stock_reserved_qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "use_serial_batch_fields": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "section_break_ecxc": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_belw": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "delivered_qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "available_quantity_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "actual_qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "column_break_kyek": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "company_total_stock": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  }
+                },
+                "required": [
+                  "qty",
+                  "item_code"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Pick List Item",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

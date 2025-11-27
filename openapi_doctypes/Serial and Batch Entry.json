@@ -1,0 +1,260 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Serial and Batch Entry": {
+      "get": {
+        "summary": "List Serial and Batch Entry",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Serial and Batch Entry",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "serial_no": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "batch_no": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "warehouse": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_2": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "section_break_6": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "incoming_rate": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "outgoing_rate": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "column_break_8": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "stock_value_difference": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "is_outward": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "stock_queue": {
+                    "type": "string",
+                    "x-fieldtype": "Small Text"
+                  },
+                  "delivered_qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "section_break_gmim": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "reference_for_reservation": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "posting_datetime": {
+                    "type": "string",
+                    "x-fieldtype": "Datetime"
+                  },
+                  "voucher_type": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "voucher_no": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "voucher_detail_no": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "type_of_transaction": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "column_break_eykr": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Serial and Batch Entry/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Serial and Batch Entry",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Serial and Batch Entry",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "serial_no": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "batch_no": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "warehouse": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_2": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "section_break_6": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "incoming_rate": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "outgoing_rate": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "column_break_8": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "stock_value_difference": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "is_outward": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "stock_queue": {
+                    "type": "string",
+                    "x-fieldtype": "Small Text"
+                  },
+                  "delivered_qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "section_break_gmim": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "reference_for_reservation": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "posting_datetime": {
+                    "type": "string",
+                    "x-fieldtype": "Datetime"
+                  },
+                  "voucher_type": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "voucher_no": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "voucher_detail_no": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "type_of_transaction": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "column_break_eykr": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Serial and Batch Entry",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

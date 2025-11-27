@@ -1,0 +1,278 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Sales Forecast": {
+      "get": {
+        "summary": "List Sales Forecast",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Sales Forecast",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "naming_series": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "company": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_xdcy": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "posting_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "section_break_rrrx": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_klws": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "selected_items": {
+                    "type": "string",
+                    "x-fieldtype": "Table MultiSelect"
+                  },
+                  "column_break_mtqw": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "parent_warehouse": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "section_break_cmgo": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "items": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "from_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "generate_demand": {
+                    "type": "string",
+                    "x-fieldtype": "Button"
+                  },
+                  "amended_from": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "demand_number": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "connections_tab": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "section_break_kuzf": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_laqr": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "status": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "forecasting_method": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "frequency": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  }
+                },
+                "required": [
+                  "naming_series",
+                  "company",
+                  "selected_items",
+                  "parent_warehouse",
+                  "from_date",
+                  "demand_number",
+                  "frequency"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Sales Forecast/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Sales Forecast",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Sales Forecast",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "naming_series": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "company": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_xdcy": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "posting_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "section_break_rrrx": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_klws": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "selected_items": {
+                    "type": "string",
+                    "x-fieldtype": "Table MultiSelect"
+                  },
+                  "column_break_mtqw": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "parent_warehouse": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "section_break_cmgo": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "items": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "from_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "generate_demand": {
+                    "type": "string",
+                    "x-fieldtype": "Button"
+                  },
+                  "amended_from": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "demand_number": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "connections_tab": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "section_break_kuzf": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_laqr": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "status": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "forecasting_method": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "frequency": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  }
+                },
+                "required": [
+                  "naming_series",
+                  "company",
+                  "selected_items",
+                  "parent_warehouse",
+                  "from_date",
+                  "demand_number",
+                  "frequency"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Sales Forecast",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

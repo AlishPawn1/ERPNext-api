@@ -1,0 +1,396 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Buying Settings": {
+      "get": {
+        "summary": "List Buying Settings",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Buying Settings",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "supp_master_name": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "supplier_group": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "buying_price_list": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "po_required": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "pr_required": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "maintain_same_rate": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "allow_multiple_items": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "subcontract": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "backflush_raw_materials_of_subcontract_based_on": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "over_transfer_allowance": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "column_break_11": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "maintain_same_rate_action": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "role_to_override_stop_action": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "bill_for_rejected_quantity_in_purchase_invoice": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "supplier_and_price_defaults_section": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "column_break_4": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "transaction_settings_section": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "column_break_12": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "disable_last_purchase_rate": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "show_pay_button": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "set_landed_cost_based_on_purchase_invoice_rate": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "use_transaction_date_exchange_rate": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "blanket_order_allowance": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "section_break_xcug": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_izrr": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "auto_create_subcontracting_order": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "auto_create_purchase_receipt": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "project_update_frequency": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "allow_zero_qty_in_purchase_order": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "allow_zero_qty_in_request_for_quotation": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "allow_zero_qty_in_supplier_quotation": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "section_break_xmlt": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_sbwq": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "column_break_fcyl": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "set_valuation_rate_for_rejected_materials": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "request_for_quotation_tab": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "fixed_email": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "validate_consumed_qty": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Buying Settings/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Buying Settings",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Buying Settings",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "supp_master_name": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "supplier_group": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "buying_price_list": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "po_required": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "pr_required": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "maintain_same_rate": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "allow_multiple_items": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "subcontract": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "backflush_raw_materials_of_subcontract_based_on": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "over_transfer_allowance": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "column_break_11": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "maintain_same_rate_action": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "role_to_override_stop_action": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "bill_for_rejected_quantity_in_purchase_invoice": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "supplier_and_price_defaults_section": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "column_break_4": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "transaction_settings_section": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "column_break_12": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "disable_last_purchase_rate": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "show_pay_button": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "set_landed_cost_based_on_purchase_invoice_rate": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "use_transaction_date_exchange_rate": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "blanket_order_allowance": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "section_break_xcug": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_izrr": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "auto_create_subcontracting_order": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "auto_create_purchase_receipt": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "project_update_frequency": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "allow_zero_qty_in_purchase_order": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "allow_zero_qty_in_request_for_quotation": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "allow_zero_qty_in_supplier_quotation": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "section_break_xmlt": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_sbwq": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "column_break_fcyl": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "set_valuation_rate_for_rejected_materials": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "request_for_quotation_tab": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "fixed_email": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "validate_consumed_qty": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Buying Settings",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

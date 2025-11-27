@@ -1,0 +1,140 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Item Wise Tax Detail": {
+      "get": {
+        "summary": "List Item Wise Tax Detail",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Item Wise Tax Detail",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "item_row": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "tax_row": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "rate": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "amount": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "taxable_amount": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  }
+                },
+                "required": [
+                  "item_row",
+                  "tax_row"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Item Wise Tax Detail/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Item Wise Tax Detail",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Item Wise Tax Detail",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "item_row": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "tax_row": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "rate": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "amount": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "taxable_amount": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  }
+                },
+                "required": [
+                  "item_row",
+                  "tax_row"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Item Wise Tax Detail",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

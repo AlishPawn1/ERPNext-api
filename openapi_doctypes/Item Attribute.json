@@ -1,0 +1,186 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Item Attribute": {
+      "get": {
+        "summary": "List Item Attribute",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Item Attribute",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "attribute_name": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "numeric_values": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "section_break_4": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "from_range": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "increment": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "column_break_8": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "to_range": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "section_break_5": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "item_attribute_values": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "column_break_vbik": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "disabled": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  }
+                },
+                "required": [
+                  "attribute_name"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Item Attribute/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Item Attribute",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Item Attribute",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "attribute_name": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "numeric_values": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "section_break_4": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "from_range": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "increment": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "column_break_8": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "to_range": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "section_break_5": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "item_attribute_values": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "column_break_vbik": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "disabled": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  }
+                },
+                "required": [
+                  "attribute_name"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Item Attribute",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

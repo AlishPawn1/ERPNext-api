@@ -1,0 +1,212 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Supplier Scorecard Scoring Standing": {
+      "get": {
+        "summary": "List Supplier Scorecard Scoring Standing",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Supplier Scorecard Scoring Standing",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "standing_name": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_2": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "standing_color": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "section_break_4": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "min_grade": {
+                    "type": "number",
+                    "x-fieldtype": "Percent"
+                  },
+                  "max_grade": {
+                    "type": "number",
+                    "x-fieldtype": "Percent"
+                  },
+                  "actions": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "warn_rfqs": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "warn_pos": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "prevent_rfqs": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "prevent_pos": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "column_break_10": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "notify_supplier": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "notify_employee": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "employee_link": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Supplier Scorecard Scoring Standing/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Supplier Scorecard Scoring Standing",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Supplier Scorecard Scoring Standing",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "standing_name": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_2": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "standing_color": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "section_break_4": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "min_grade": {
+                    "type": "number",
+                    "x-fieldtype": "Percent"
+                  },
+                  "max_grade": {
+                    "type": "number",
+                    "x-fieldtype": "Percent"
+                  },
+                  "actions": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "warn_rfqs": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "warn_pos": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "prevent_rfqs": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "prevent_pos": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "column_break_10": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "notify_supplier": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "notify_employee": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "employee_link": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Supplier Scorecard Scoring Standing",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

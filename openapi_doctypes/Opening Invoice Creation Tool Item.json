@@ -1,0 +1,220 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Opening Invoice Creation Tool Item": {
+      "get": {
+        "summary": "List Opening Invoice Creation Tool Item",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Opening Invoice Creation Tool Item",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "party_type": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "party": {
+                    "type": "string",
+                    "x-fieldtype": "Dynamic Link"
+                  },
+                  "temporary_opening_account": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_3": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "posting_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "due_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "section_break_5": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "item_name": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "outstanding_amount": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "column_break_4": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "qty": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "cost_center": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "accounting_dimensions_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "dimension_col_break": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "invoice_number": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  }
+                },
+                "required": [
+                  "party",
+                  "outstanding_amount"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Opening Invoice Creation Tool Item/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Opening Invoice Creation Tool Item",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Opening Invoice Creation Tool Item",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "party_type": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "party": {
+                    "type": "string",
+                    "x-fieldtype": "Dynamic Link"
+                  },
+                  "temporary_opening_account": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_3": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "posting_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "due_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "section_break_5": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "item_name": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "outstanding_amount": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "column_break_4": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "qty": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "cost_center": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "accounting_dimensions_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "dimension_col_break": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "invoice_number": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  }
+                },
+                "required": [
+                  "party",
+                  "outstanding_amount"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Opening Invoice Creation Tool Item",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

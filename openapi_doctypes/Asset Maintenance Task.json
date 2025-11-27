@@ -1,0 +1,264 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Asset Maintenance Task": {
+      "get": {
+        "summary": "List Asset Maintenance Task",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Asset Maintenance Task",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "maintenance_task": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "maintenance_type": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "column_break_2": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "maintenance_status": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "section_break_2": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "start_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "periodicity": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "column_break_4": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "end_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "certificate_required": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "section_break_9": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "assign_to": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_10": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "assign_to_name": {
+                    "type": "string",
+                    "x-fieldtype": "Read Only"
+                  },
+                  "section_break_10": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "next_due_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "column_break_14": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "last_completion_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "section_break_7": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "description": {
+                    "type": "string",
+                    "x-fieldtype": "Text Editor"
+                  }
+                },
+                "required": [
+                  "maintenance_task",
+                  "maintenance_status",
+                  "start_date",
+                  "periodicity"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Asset Maintenance Task/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Asset Maintenance Task",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Asset Maintenance Task",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "maintenance_task": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "maintenance_type": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "column_break_2": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "maintenance_status": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "section_break_2": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "start_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "periodicity": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "column_break_4": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "end_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "certificate_required": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "section_break_9": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "assign_to": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_10": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "assign_to_name": {
+                    "type": "string",
+                    "x-fieldtype": "Read Only"
+                  },
+                  "section_break_10": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "next_due_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "column_break_14": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "last_completion_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "section_break_7": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "description": {
+                    "type": "string",
+                    "x-fieldtype": "Text Editor"
+                  }
+                },
+                "required": [
+                  "maintenance_task",
+                  "maintenance_status",
+                  "start_date",
+                  "periodicity"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Asset Maintenance Task",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

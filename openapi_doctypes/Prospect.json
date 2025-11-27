@@ -1,0 +1,346 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Prospect": {
+      "get": {
+        "summary": "List Prospect",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Prospect",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "company_name": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "industry": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "market_segment": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "customer_group": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "territory": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_6": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "no_of_employees": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "annual_revenue": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "fax": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "website": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "prospect_owner": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "leads_section": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "address_html": {
+                    "type": "string",
+                    "x-fieldtype": "HTML"
+                  },
+                  "contact_html": {
+                    "type": "string",
+                    "x-fieldtype": "HTML"
+                  },
+                  "notes_section": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "address_and_contact_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "company": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_4": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "opportunities_tab": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "activities_tab": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "notes_html": {
+                    "type": "string",
+                    "x-fieldtype": "HTML"
+                  },
+                  "opportunities": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "contacts_tab": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "column_break_18": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "leads": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "column_break_16": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "overview_tab": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "open_activities_html": {
+                    "type": "string",
+                    "x-fieldtype": "HTML"
+                  },
+                  "all_activities_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "all_activities_html": {
+                    "type": "string",
+                    "x-fieldtype": "HTML"
+                  },
+                  "notes": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  }
+                },
+                "required": [
+                  "company"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Prospect/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Prospect",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Prospect",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "company_name": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "industry": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "market_segment": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "customer_group": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "territory": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_6": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "no_of_employees": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "annual_revenue": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "fax": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "website": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "prospect_owner": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "leads_section": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "address_html": {
+                    "type": "string",
+                    "x-fieldtype": "HTML"
+                  },
+                  "contact_html": {
+                    "type": "string",
+                    "x-fieldtype": "HTML"
+                  },
+                  "notes_section": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "address_and_contact_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "company": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_4": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "opportunities_tab": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "activities_tab": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "notes_html": {
+                    "type": "string",
+                    "x-fieldtype": "HTML"
+                  },
+                  "opportunities": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "contacts_tab": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "column_break_18": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "leads": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "column_break_16": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "overview_tab": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "open_activities_html": {
+                    "type": "string",
+                    "x-fieldtype": "HTML"
+                  },
+                  "all_activities_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "all_activities_html": {
+                    "type": "string",
+                    "x-fieldtype": "HTML"
+                  },
+                  "notes": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  }
+                },
+                "required": [
+                  "company"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Prospect",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

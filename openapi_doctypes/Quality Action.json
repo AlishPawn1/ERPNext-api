@@ -1,0 +1,178 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Quality Action": {
+      "get": {
+        "summary": "List Quality Action",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Quality Action",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "goal": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "procedure": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "status": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "corrective_preventive": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "cb_00": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "sb_00": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "resolutions": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "review": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "feedback": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  }
+                },
+                "required": [
+                  "corrective_preventive"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Quality Action/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Quality Action",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Quality Action",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "goal": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "procedure": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "status": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "corrective_preventive": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "cb_00": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "sb_00": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "resolutions": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "review": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "feedback": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  }
+                },
+                "required": [
+                  "corrective_preventive"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Quality Action",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

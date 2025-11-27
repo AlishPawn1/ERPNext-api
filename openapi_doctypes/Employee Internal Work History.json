@@ -1,0 +1,132 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Employee Internal Work History": {
+      "get": {
+        "summary": "List Employee Internal Work History",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Employee Internal Work History",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "branch": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "department": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "designation": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "from_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "to_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Employee Internal Work History/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Employee Internal Work History",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Employee Internal Work History",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "branch": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "department": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "designation": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "from_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "to_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Employee Internal Work History",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

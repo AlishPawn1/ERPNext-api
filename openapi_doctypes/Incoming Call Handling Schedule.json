@@ -1,0 +1,136 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Incoming Call Handling Schedule": {
+      "get": {
+        "summary": "List Incoming Call Handling Schedule",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Incoming Call Handling Schedule",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "day_of_week": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "from_time": {
+                    "type": "string",
+                    "x-fieldtype": "Time"
+                  },
+                  "to_time": {
+                    "type": "string",
+                    "x-fieldtype": "Time"
+                  },
+                  "agent_group": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  }
+                },
+                "required": [
+                  "day_of_week",
+                  "from_time",
+                  "to_time",
+                  "agent_group"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Incoming Call Handling Schedule/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Incoming Call Handling Schedule",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Incoming Call Handling Schedule",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "day_of_week": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "from_time": {
+                    "type": "string",
+                    "x-fieldtype": "Time"
+                  },
+                  "to_time": {
+                    "type": "string",
+                    "x-fieldtype": "Time"
+                  },
+                  "agent_group": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  }
+                },
+                "required": [
+                  "day_of_week",
+                  "from_time",
+                  "to_time",
+                  "agent_group"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Incoming Call Handling Schedule",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,972 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Employee": {
+      "get": {
+        "summary": "List Employee",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Employee",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "basic_information": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "employee": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "naming_series": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "salutation": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "first_name": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "middle_name": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "last_name": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "employee_name": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "image": {
+                    "type": "string",
+                    "x-fieldtype": "Attach Image"
+                  },
+                  "column_break1": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "company": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "status": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "employee_number": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "gender": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "date_of_birth": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "date_of_joining": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "emergency_contact_details": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "emergency_phone_number": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "person_to_be_contacted": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "relation": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "erpnext_user": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "user_id": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "create_user": {
+                    "type": "string",
+                    "x-fieldtype": "Button"
+                  },
+                  "create_user_permission": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "employment_details": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "scheduled_confirmation_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "final_confirmation_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "col_break_22": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "contract_end_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "notice_number_of_days": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "date_of_retirement": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "department": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "designation": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "reports_to": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "branch": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "holiday_list": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "salary_information": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "salary_mode": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "bank_name": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "bank_ac_no": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "contact_details": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "cell_number": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "prefered_contact_email": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "prefered_email": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "company_email": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "personal_email": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "unsubscribed": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "column_break4": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "permanent_accommodation_type": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "permanent_address": {
+                    "type": "string",
+                    "x-fieldtype": "Small Text"
+                  },
+                  "current_accommodation_type": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "current_address": {
+                    "type": "string",
+                    "x-fieldtype": "Small Text"
+                  },
+                  "bio": {
+                    "type": "string",
+                    "x-fieldtype": "Text Editor"
+                  },
+                  "personal_details": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "passport_number": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "date_of_issue": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "valid_upto": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "place_of_issue": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "column_break6": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "marital_status": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "blood_group": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "family_background": {
+                    "type": "string",
+                    "x-fieldtype": "Small Text"
+                  },
+                  "health_details": {
+                    "type": "string",
+                    "x-fieldtype": "Small Text"
+                  },
+                  "educational_qualification": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "education": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "previous_work_experience": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "external_work_history": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "history_in_company": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "internal_work_history": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "exit": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "resignation_letter_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "relieving_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "reason_for_leaving": {
+                    "type": "string",
+                    "x-fieldtype": "Small Text"
+                  },
+                  "leave_encashed": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "encashment_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "exit_interview_details": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "held_on": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "new_workplace": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "feedback": {
+                    "type": "string",
+                    "x-fieldtype": "Small Text"
+                  },
+                  "lft": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "rgt": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "old_parent": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "attendance_device_id": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "attendance_and_leave_details": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "column_break_44": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "column_break_19": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "salary_currency": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "ctc": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "basic_details_tab": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "company_details_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_18": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "address_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_46": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "profile_tab": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "passport_details_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_73": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "bank_details_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_9": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "column_break_25": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "connections_tab": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "column_break_32": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "column_break_40": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "column_break_55": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "column_break_99": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "feedback_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_104": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "column_break_heye": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "iban": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  }
+                },
+                "required": [
+                  "first_name",
+                  "company",
+                  "status",
+                  "gender",
+                  "date_of_birth",
+                  "date_of_joining"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Employee/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Employee",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Employee",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "basic_information": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "employee": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "naming_series": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "salutation": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "first_name": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "middle_name": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "last_name": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "employee_name": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "image": {
+                    "type": "string",
+                    "x-fieldtype": "Attach Image"
+                  },
+                  "column_break1": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "company": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "status": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "employee_number": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "gender": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "date_of_birth": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "date_of_joining": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "emergency_contact_details": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "emergency_phone_number": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "person_to_be_contacted": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "relation": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "erpnext_user": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "user_id": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "create_user": {
+                    "type": "string",
+                    "x-fieldtype": "Button"
+                  },
+                  "create_user_permission": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "employment_details": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "scheduled_confirmation_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "final_confirmation_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "col_break_22": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "contract_end_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "notice_number_of_days": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "date_of_retirement": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "department": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "designation": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "reports_to": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "branch": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "holiday_list": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "salary_information": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "salary_mode": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "bank_name": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "bank_ac_no": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "contact_details": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "cell_number": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "prefered_contact_email": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "prefered_email": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "company_email": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "personal_email": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "unsubscribed": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "column_break4": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "permanent_accommodation_type": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "permanent_address": {
+                    "type": "string",
+                    "x-fieldtype": "Small Text"
+                  },
+                  "current_accommodation_type": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "current_address": {
+                    "type": "string",
+                    "x-fieldtype": "Small Text"
+                  },
+                  "bio": {
+                    "type": "string",
+                    "x-fieldtype": "Text Editor"
+                  },
+                  "personal_details": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "passport_number": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "date_of_issue": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "valid_upto": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "place_of_issue": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "column_break6": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "marital_status": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "blood_group": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "family_background": {
+                    "type": "string",
+                    "x-fieldtype": "Small Text"
+                  },
+                  "health_details": {
+                    "type": "string",
+                    "x-fieldtype": "Small Text"
+                  },
+                  "educational_qualification": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "education": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "previous_work_experience": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "external_work_history": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "history_in_company": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "internal_work_history": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "exit": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "resignation_letter_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "relieving_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "reason_for_leaving": {
+                    "type": "string",
+                    "x-fieldtype": "Small Text"
+                  },
+                  "leave_encashed": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "encashment_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "exit_interview_details": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "held_on": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "new_workplace": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "feedback": {
+                    "type": "string",
+                    "x-fieldtype": "Small Text"
+                  },
+                  "lft": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "rgt": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "old_parent": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "attendance_device_id": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "attendance_and_leave_details": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "column_break_44": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "column_break_19": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "salary_currency": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "ctc": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "basic_details_tab": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "company_details_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_18": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "address_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_46": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "profile_tab": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "passport_details_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_73": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "bank_details_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_9": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "column_break_25": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "connections_tab": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "column_break_32": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "column_break_40": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "column_break_55": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "column_break_99": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "feedback_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_104": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "column_break_heye": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "iban": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  }
+                },
+                "required": [
+                  "first_name",
+                  "company",
+                  "status",
+                  "gender",
+                  "date_of_birth",
+                  "date_of_joining"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Employee",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

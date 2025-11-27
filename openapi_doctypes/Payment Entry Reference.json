@@ -1,0 +1,260 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Payment Entry Reference": {
+      "get": {
+        "summary": "List Payment Entry Reference",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Payment Entry Reference",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "reference_doctype": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "reference_name": {
+                    "type": "string",
+                    "x-fieldtype": "Dynamic Link"
+                  },
+                  "due_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "bill_no": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "column_break_4": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "total_amount": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "outstanding_amount": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "allocated_amount": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "exchange_rate": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "payment_term": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "exchange_gain_loss": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "account": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "account_type": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "payment_type": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "payment_request": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "payment_term_outstanding": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "payment_request_outstanding": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "reconcile_effect_on": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "advance_voucher_type": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "advance_voucher_no": {
+                    "type": "string",
+                    "x-fieldtype": "Dynamic Link"
+                  }
+                },
+                "required": [
+                  "reference_doctype",
+                  "reference_name"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Payment Entry Reference/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Payment Entry Reference",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Payment Entry Reference",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "reference_doctype": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "reference_name": {
+                    "type": "string",
+                    "x-fieldtype": "Dynamic Link"
+                  },
+                  "due_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "bill_no": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "column_break_4": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "total_amount": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "outstanding_amount": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "allocated_amount": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "exchange_rate": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "payment_term": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "exchange_gain_loss": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "account": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "account_type": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "payment_type": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "payment_request": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "payment_term_outstanding": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "payment_request_outstanding": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "reconcile_effect_on": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "advance_voucher_type": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "advance_voucher_no": {
+                    "type": "string",
+                    "x-fieldtype": "Dynamic Link"
+                  }
+                },
+                "required": [
+                  "reference_doctype",
+                  "reference_name"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Payment Entry Reference",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

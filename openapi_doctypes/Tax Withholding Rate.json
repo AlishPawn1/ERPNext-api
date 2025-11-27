@@ -1,0 +1,150 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Tax Withholding Rate": {
+      "get": {
+        "summary": "List Tax Withholding Rate",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Tax Withholding Rate",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "tax_withholding_rate": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "column_break_3": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "single_threshold": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "cumulative_threshold": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "from_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "to_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  }
+                },
+                "required": [
+                  "tax_withholding_rate",
+                  "from_date",
+                  "to_date"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Tax Withholding Rate/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Tax Withholding Rate",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Tax Withholding Rate",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "tax_withholding_rate": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "column_break_3": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "single_threshold": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "cumulative_threshold": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "from_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "to_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  }
+                },
+                "required": [
+                  "tax_withholding_rate",
+                  "from_date",
+                  "to_date"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Tax Withholding Rate",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,220 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Account Closing Balance": {
+      "get": {
+        "summary": "List Account Closing Balance",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Account Closing Balance",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "closing_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "account": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "cost_center": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "debit": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "credit": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "account_currency": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "debit_in_account_currency": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "credit_in_account_currency": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "project": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "company": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "finance_book": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "period_closing_voucher": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "is_period_closing_voucher_entry": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "debit_in_reporting_currency": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "credit_in_reporting_currency": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "reporting_currency_exchange_rate": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Account Closing Balance/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Account Closing Balance",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Account Closing Balance",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "closing_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "account": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "cost_center": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "debit": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "credit": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "account_currency": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "debit_in_account_currency": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "credit_in_account_currency": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "project": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "company": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "finance_book": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "period_closing_voucher": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "is_period_closing_voucher_entry": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "debit_in_reporting_currency": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "credit_in_reporting_currency": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "reporting_currency_exchange_rate": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Account Closing Balance",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

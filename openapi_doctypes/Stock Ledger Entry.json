@@ -1,0 +1,380 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Stock Ledger Entry": {
+      "get": {
+        "summary": "List Stock Ledger Entry",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Stock Ledger Entry",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "item_code": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "serial_no": {
+                    "type": "string",
+                    "x-fieldtype": "Long Text"
+                  },
+                  "batch_no": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "warehouse": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "posting_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "posting_time": {
+                    "type": "string",
+                    "x-fieldtype": "Time"
+                  },
+                  "voucher_type": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "voucher_no": {
+                    "type": "string",
+                    "x-fieldtype": "Dynamic Link"
+                  },
+                  "voucher_detail_no": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "actual_qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "incoming_rate": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "outgoing_rate": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "stock_uom": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "qty_after_transaction": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "valuation_rate": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "stock_value": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "stock_value_difference": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "stock_queue": {
+                    "type": "string",
+                    "x-fieldtype": "Long Text"
+                  },
+                  "project": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "company": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "fiscal_year": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "is_cancelled": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "to_rename": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "dependant_sle_voucher_detail_no": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "column_break_6": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "section_break_11": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_17": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "section_break_21": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_26": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "recalculate_rate": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "serial_and_batch_bundle": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "has_batch_no": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "has_serial_no": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "is_adjustment_entry": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "auto_created_serial_and_batch_bundle": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "posting_datetime": {
+                    "type": "string",
+                    "x-fieldtype": "Datetime"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Stock Ledger Entry/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Stock Ledger Entry",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Stock Ledger Entry",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "item_code": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "serial_no": {
+                    "type": "string",
+                    "x-fieldtype": "Long Text"
+                  },
+                  "batch_no": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "warehouse": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "posting_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "posting_time": {
+                    "type": "string",
+                    "x-fieldtype": "Time"
+                  },
+                  "voucher_type": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "voucher_no": {
+                    "type": "string",
+                    "x-fieldtype": "Dynamic Link"
+                  },
+                  "voucher_detail_no": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "actual_qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "incoming_rate": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "outgoing_rate": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "stock_uom": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "qty_after_transaction": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "valuation_rate": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "stock_value": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "stock_value_difference": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "stock_queue": {
+                    "type": "string",
+                    "x-fieldtype": "Long Text"
+                  },
+                  "project": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "company": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "fiscal_year": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "is_cancelled": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "to_rename": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "dependant_sle_voucher_detail_no": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "column_break_6": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "section_break_11": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_17": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "section_break_21": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_26": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "recalculate_rate": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "serial_and_batch_bundle": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "has_batch_no": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "has_serial_no": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "is_adjustment_entry": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "auto_created_serial_and_batch_bundle": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "posting_datetime": {
+                    "type": "string",
+                    "x-fieldtype": "Datetime"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Stock Ledger Entry",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

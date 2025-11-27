@@ -1,0 +1,196 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Operation": {
+      "get": {
+        "summary": "List Operation",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Operation",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "workstation": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "section_break_4": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "description": {
+                    "type": "string",
+                    "x-fieldtype": "Text"
+                  },
+                  "sub_operations_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "sub_operations": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "total_operation_time": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "data_2": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "batch_size": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "create_job_card_based_on_batch_size": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "job_card_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_6": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "is_corrective_operation": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "quality_inspection_template": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Operation/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Operation",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Operation",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "workstation": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "section_break_4": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "description": {
+                    "type": "string",
+                    "x-fieldtype": "Text"
+                  },
+                  "sub_operations_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "sub_operations": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "total_operation_time": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "data_2": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "batch_size": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "create_job_card_based_on_batch_size": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "job_card_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_6": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "is_corrective_operation": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "quality_inspection_template": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Operation",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

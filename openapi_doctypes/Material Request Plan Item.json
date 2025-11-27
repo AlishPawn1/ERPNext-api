@@ -1,0 +1,358 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Material Request Plan Item": {
+      "get": {
+        "summary": "List Material Request Plan Item",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Material Request Plan Item",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "item_code": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "item_name": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "warehouse": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "material_request_type": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "column_break_4": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "quantity": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "projected_qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "actual_qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "min_order_qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "section_break_8": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "sales_order": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "requested_qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "item_details": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "description": {
+                    "type": "string",
+                    "x-fieldtype": "Text Editor"
+                  },
+                  "uom": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "from_warehouse": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "safety_stock": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "ordered_qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "reserved_qty_for_production": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "required_bom_qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "conversion_factor": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "schedule_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "bin_qty_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_yhelv": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "section_break_azee": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_wack": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "stock_reserved_qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "from_bom": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "sub_assembly_item_reference": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "section_break_qnpt": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "main_item_code": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_scnz": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  }
+                },
+                "required": [
+                  "item_code",
+                  "warehouse",
+                  "quantity"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Material Request Plan Item/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Material Request Plan Item",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Material Request Plan Item",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "item_code": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "item_name": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "warehouse": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "material_request_type": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "column_break_4": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "quantity": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "projected_qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "actual_qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "min_order_qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "section_break_8": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "sales_order": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "requested_qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "item_details": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "description": {
+                    "type": "string",
+                    "x-fieldtype": "Text Editor"
+                  },
+                  "uom": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "from_warehouse": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "safety_stock": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "ordered_qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "reserved_qty_for_production": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "required_bom_qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "conversion_factor": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "schedule_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "bin_qty_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_yhelv": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "section_break_azee": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_wack": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "stock_reserved_qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "from_bom": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "sub_assembly_item_reference": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "section_break_qnpt": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "main_item_code": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_scnz": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  }
+                },
+                "required": [
+                  "item_code",
+                  "warehouse",
+                  "quantity"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Material Request Plan Item",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

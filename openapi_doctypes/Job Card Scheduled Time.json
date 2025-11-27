@@ -1,0 +1,116 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Job Card Scheduled Time": {
+      "get": {
+        "summary": "List Job Card Scheduled Time",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Job Card Scheduled Time",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "from_time": {
+                    "type": "string",
+                    "x-fieldtype": "Datetime"
+                  },
+                  "to_time": {
+                    "type": "string",
+                    "x-fieldtype": "Datetime"
+                  },
+                  "time_in_mins": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Job Card Scheduled Time/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Job Card Scheduled Time",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Job Card Scheduled Time",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "from_time": {
+                    "type": "string",
+                    "x-fieldtype": "Datetime"
+                  },
+                  "to_time": {
+                    "type": "string",
+                    "x-fieldtype": "Datetime"
+                  },
+                  "time_in_mins": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Job Card Scheduled Time",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

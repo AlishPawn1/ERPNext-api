@@ -1,0 +1,134 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Bank Transaction Payments": {
+      "get": {
+        "summary": "List Bank Transaction Payments",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Bank Transaction Payments",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "payment_document": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "payment_entry": {
+                    "type": "string",
+                    "x-fieldtype": "Dynamic Link"
+                  },
+                  "allocated_amount": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "clearance_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  }
+                },
+                "required": [
+                  "payment_document",
+                  "payment_entry",
+                  "allocated_amount"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Bank Transaction Payments/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Bank Transaction Payments",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Bank Transaction Payments",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "payment_document": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "payment_entry": {
+                    "type": "string",
+                    "x-fieldtype": "Dynamic Link"
+                  },
+                  "allocated_amount": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "clearance_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  }
+                },
+                "required": [
+                  "payment_document",
+                  "payment_entry",
+                  "allocated_amount"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Bank Transaction Payments",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

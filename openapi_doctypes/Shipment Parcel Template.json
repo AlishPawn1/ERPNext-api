@@ -1,0 +1,146 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Shipment Parcel Template": {
+      "get": {
+        "summary": "List Shipment Parcel Template",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Shipment Parcel Template",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "length": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "width": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "height": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "weight": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "parcel_template_name": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  }
+                },
+                "required": [
+                  "length",
+                  "width",
+                  "height",
+                  "weight",
+                  "parcel_template_name"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Shipment Parcel Template/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Shipment Parcel Template",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Shipment Parcel Template",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "length": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "width": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "height": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "weight": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "parcel_template_name": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  }
+                },
+                "required": [
+                  "length",
+                  "width",
+                  "height",
+                  "weight",
+                  "parcel_template_name"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Shipment Parcel Template",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

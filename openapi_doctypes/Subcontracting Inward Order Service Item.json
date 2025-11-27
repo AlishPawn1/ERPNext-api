@@ -1,0 +1,224 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Subcontracting Inward Order Service Item": {
+      "get": {
+        "summary": "List Subcontracting Inward Order Service Item",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Subcontracting Inward Order Service Item",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "item_code": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "item_name": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "rate": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "amount": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "fg_item": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "fg_item_qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "column_break_2": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "section_break_4": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_6": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "section_break_10": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_12": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "sales_order_item": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "uom": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  }
+                },
+                "required": [
+                  "item_code",
+                  "item_name",
+                  "qty",
+                  "rate",
+                  "amount",
+                  "fg_item",
+                  "fg_item_qty",
+                  "uom"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Subcontracting Inward Order Service Item/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Subcontracting Inward Order Service Item",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Subcontracting Inward Order Service Item",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "item_code": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "item_name": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "rate": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "amount": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "fg_item": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "fg_item_qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "column_break_2": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "section_break_4": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_6": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "section_break_10": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_12": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "sales_order_item": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "uom": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  }
+                },
+                "required": [
+                  "item_code",
+                  "item_name",
+                  "qty",
+                  "rate",
+                  "amount",
+                  "fg_item",
+                  "fg_item_qty",
+                  "uom"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Subcontracting Inward Order Service Item",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

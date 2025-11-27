@@ -1,0 +1,208 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Asset Maintenance": {
+      "get": {
+        "summary": "List Asset Maintenance",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Asset Maintenance",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "asset_name": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "asset_category": {
+                    "type": "string",
+                    "x-fieldtype": "Read Only"
+                  },
+                  "item_code": {
+                    "type": "string",
+                    "x-fieldtype": "Read Only"
+                  },
+                  "item_name": {
+                    "type": "string",
+                    "x-fieldtype": "Read Only"
+                  },
+                  "column_break_3": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "company": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "section_break_6": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "maintenance_team": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_9": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "maintenance_manager": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "maintenance_manager_name": {
+                    "type": "string",
+                    "x-fieldtype": "Read Only"
+                  },
+                  "section_break_8": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "asset_maintenance_tasks": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  }
+                },
+                "required": [
+                  "asset_name",
+                  "company",
+                  "maintenance_team",
+                  "asset_maintenance_tasks"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Asset Maintenance/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Asset Maintenance",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Asset Maintenance",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "asset_name": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "asset_category": {
+                    "type": "string",
+                    "x-fieldtype": "Read Only"
+                  },
+                  "item_code": {
+                    "type": "string",
+                    "x-fieldtype": "Read Only"
+                  },
+                  "item_name": {
+                    "type": "string",
+                    "x-fieldtype": "Read Only"
+                  },
+                  "column_break_3": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "company": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "section_break_6": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "maintenance_team": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_9": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "maintenance_manager": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "maintenance_manager_name": {
+                    "type": "string",
+                    "x-fieldtype": "Read Only"
+                  },
+                  "section_break_8": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "asset_maintenance_tasks": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  }
+                },
+                "required": [
+                  "asset_name",
+                  "company",
+                  "maintenance_team",
+                  "asset_maintenance_tasks"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Asset Maintenance",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

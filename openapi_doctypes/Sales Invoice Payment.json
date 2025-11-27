@@ -1,0 +1,172 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Sales Invoice Payment": {
+      "get": {
+        "summary": "List Sales Invoice Payment",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Sales Invoice Payment",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "mode_of_payment": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "amount": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "column_break_3": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "account": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "type": {
+                    "type": "string",
+                    "x-fieldtype": "Read Only"
+                  },
+                  "base_amount": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "clearance_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "default": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "reference_no": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  }
+                },
+                "required": [
+                  "mode_of_payment",
+                  "amount"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Sales Invoice Payment/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Sales Invoice Payment",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Sales Invoice Payment",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "mode_of_payment": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "amount": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "column_break_3": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "account": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "type": {
+                    "type": "string",
+                    "x-fieldtype": "Read Only"
+                  },
+                  "base_amount": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "clearance_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "default": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "reference_no": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  }
+                },
+                "required": [
+                  "mode_of_payment",
+                  "amount"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Sales Invoice Payment",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

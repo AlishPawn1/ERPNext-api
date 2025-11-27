@@ -1,0 +1,138 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Supplier Scorecard Scoring Variable": {
+      "get": {
+        "summary": "List Supplier Scorecard Scoring Variable",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Supplier Scorecard Scoring Variable",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "variable_label": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "description": {
+                    "type": "string",
+                    "x-fieldtype": "Small Text"
+                  },
+                  "value": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "param_name": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "path": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  }
+                },
+                "required": [
+                  "variable_label"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Supplier Scorecard Scoring Variable/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Supplier Scorecard Scoring Variable",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Supplier Scorecard Scoring Variable",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "variable_label": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "description": {
+                    "type": "string",
+                    "x-fieldtype": "Small Text"
+                  },
+                  "value": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "param_name": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "path": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  }
+                },
+                "required": [
+                  "variable_label"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Supplier Scorecard Scoring Variable",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

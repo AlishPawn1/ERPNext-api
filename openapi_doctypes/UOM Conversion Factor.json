@@ -1,0 +1,144 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/UOM Conversion Factor": {
+      "get": {
+        "summary": "List UOM Conversion Factor",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create UOM Conversion Factor",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "category": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "section_break_2": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "from_uom": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "to_uom": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "value": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  }
+                },
+                "required": [
+                  "category",
+                  "from_uom",
+                  "to_uom",
+                  "value"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/UOM Conversion Factor/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get UOM Conversion Factor",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update UOM Conversion Factor",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "category": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "section_break_2": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "from_uom": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "to_uom": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "value": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  }
+                },
+                "required": [
+                  "category",
+                  "from_uom",
+                  "to_uom",
+                  "value"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete UOM Conversion Factor",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

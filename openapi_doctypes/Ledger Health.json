@@ -1,0 +1,132 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Ledger Health": {
+      "get": {
+        "summary": "List Ledger Health",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Ledger Health",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "voucher_type": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "voucher_no": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "debit_credit_mismatch": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "checked_on": {
+                    "type": "string",
+                    "x-fieldtype": "Datetime"
+                  },
+                  "general_and_payment_ledger_mismatch": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Ledger Health/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Ledger Health",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Ledger Health",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "voucher_type": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "voucher_no": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "debit_credit_mismatch": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "checked_on": {
+                    "type": "string",
+                    "x-fieldtype": "Datetime"
+                  },
+                  "general_and_payment_ledger_mismatch": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Ledger Health",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,346 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Journal Entry Account": {
+      "get": {
+        "summary": "List Journal Entry Account",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Journal Entry Account",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "account": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "account_type": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "cost_center": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "col_break1": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "party_type": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "party": {
+                    "type": "string",
+                    "x-fieldtype": "Dynamic Link"
+                  },
+                  "currency_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "account_currency": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_10": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "exchange_rate": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "sec_break1": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "debit_in_account_currency": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "debit": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "col_break2": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "credit_in_account_currency": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "credit": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "reference": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "reference_type": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "reference_name": {
+                    "type": "string",
+                    "x-fieldtype": "Dynamic Link"
+                  },
+                  "reference_due_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "project": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "col_break3": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "is_advance": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "user_remark": {
+                    "type": "string",
+                    "x-fieldtype": "Small Text"
+                  },
+                  "against_account": {
+                    "type": "string",
+                    "x-fieldtype": "Text"
+                  },
+                  "accounting_dimensions_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "dimension_col_break": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "bank_account": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "reference_detail_no": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "advance_voucher_type": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "advance_voucher_no": {
+                    "type": "string",
+                    "x-fieldtype": "Dynamic Link"
+                  }
+                },
+                "required": [
+                  "account"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Journal Entry Account/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Journal Entry Account",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Journal Entry Account",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "account": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "account_type": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "cost_center": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "col_break1": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "party_type": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "party": {
+                    "type": "string",
+                    "x-fieldtype": "Dynamic Link"
+                  },
+                  "currency_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "account_currency": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_10": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "exchange_rate": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "sec_break1": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "debit_in_account_currency": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "debit": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "col_break2": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "credit_in_account_currency": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "credit": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "reference": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "reference_type": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "reference_name": {
+                    "type": "string",
+                    "x-fieldtype": "Dynamic Link"
+                  },
+                  "reference_due_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "project": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "col_break3": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "is_advance": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "user_remark": {
+                    "type": "string",
+                    "x-fieldtype": "Small Text"
+                  },
+                  "against_account": {
+                    "type": "string",
+                    "x-fieldtype": "Text"
+                  },
+                  "accounting_dimensions_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "dimension_col_break": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "bank_account": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "reference_detail_no": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "advance_voucher_type": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "advance_voucher_no": {
+                    "type": "string",
+                    "x-fieldtype": "Dynamic Link"
+                  }
+                },
+                "required": [
+                  "account"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Journal Entry Account",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,372 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/BOM Creator Item": {
+      "get": {
+        "summary": "List BOM Creator Item",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create BOM Creator Item",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "item_code": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "item_name": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "item_group": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_f63f": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "fg_item": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "is_expandable": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "description_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "description": {
+                    "type": "string",
+                    "x-fieldtype": "Small Text"
+                  },
+                  "quantity_and_rate_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "rate": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "uom": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_bgnb": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "stock_qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "conversion_factor": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "stock_uom": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "amount_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "amount": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "column_break_yuca": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "do_not_explode": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "instruction": {
+                    "type": "string",
+                    "x-fieldtype": "Small Text"
+                  },
+                  "base_amount": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "base_rate": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "sourced_by_supplier": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "section_break_wtld": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "fg_reference_id": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "column_break_sulm": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "parent_row_no": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "bom_created": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "operation_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "operation": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_cbnk": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "is_subcontracted": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "is_phantom_item": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  }
+                },
+                "required": [
+                  "item_code",
+                  "fg_item"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/BOM Creator Item/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get BOM Creator Item",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update BOM Creator Item",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "item_code": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "item_name": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "item_group": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_f63f": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "fg_item": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "is_expandable": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "description_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "description": {
+                    "type": "string",
+                    "x-fieldtype": "Small Text"
+                  },
+                  "quantity_and_rate_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "rate": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "uom": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_bgnb": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "stock_qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "conversion_factor": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "stock_uom": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "amount_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "amount": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "column_break_yuca": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "do_not_explode": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "instruction": {
+                    "type": "string",
+                    "x-fieldtype": "Small Text"
+                  },
+                  "base_amount": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "base_rate": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "sourced_by_supplier": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "section_break_wtld": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "fg_reference_id": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "column_break_sulm": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "parent_row_no": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "bom_created": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "operation_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "operation": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_cbnk": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "is_subcontracted": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "is_phantom_item": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  }
+                },
+                "required": [
+                  "item_code",
+                  "fg_item"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete BOM Creator Item",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

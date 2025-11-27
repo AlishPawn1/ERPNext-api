@@ -1,0 +1,724 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Stock Settings": {
+      "get": {
+        "summary": "List Stock Settings",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Stock Settings",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "item_naming_by": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "item_group": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "stock_uom": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "default_warehouse": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "sample_retention_warehouse": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_4": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "valuation_method": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "over_delivery_receipt_allowance": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "action_if_quality_inspection_is_not_submitted": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "show_barcode_field": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "clean_description_html": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "section_break_7": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "auto_insert_price_list_rate_if_missing": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "allow_negative_stock": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "auto_material_request": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "auto_indent": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "reorder_email_notify": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "stock_frozen_upto": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "stock_frozen_upto_days": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "stock_auth_role": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "use_naming_series": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "naming_series_prefix": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "inter_warehouse_transfer_settings_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "allow_from_dn": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "allow_from_pr": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "role_allowed_to_create_edit_back_dated_transactions": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_26": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "control_historical_stock_transactions_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "disable_serial_no_and_batch_selector": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "role_allowed_to_over_deliver_receive": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "item_defaults_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "section_break_9": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_12": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "column_break_27": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "column_break_31": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "quality_inspection_settings_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "action_if_quality_inspection_is_rejected": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "mr_qty_allowance": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "update_existing_price_list_rate": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "defaults_tab": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "stock_validations_tab": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "stock_planning_tab": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "stock_closing_tab": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "serial_and_batch_item_settings_tab": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "column_break_23": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "price_list_defaults_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_121": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "stock_reservation_tab": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "enable_stock_reservation": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "column_break_rx3e": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "allow_partial_reservation": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "column_break_mhzc": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "pick_serial_and_batch_based_on": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "auto_create_serial_and_batch_bundle_for_outward": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "auto_reserve_serial_and_batch": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "serial_and_batch_reservation_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "conversion_factor_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_lznj": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "allow_to_edit_stock_uom_qty_for_sales": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "allow_to_edit_stock_uom_qty_for_purchase": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "auto_reserve_stock_for_sales_order_on_purchase": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "use_serial_batch_fields": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "do_not_update_serial_batch_on_creation_of_auto_bundle": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "allow_internal_transfer_at_arms_length_price": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "do_not_use_batchwise_valuation": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "over_picking_allowance": {
+                    "type": "number",
+                    "x-fieldtype": "Percent"
+                  },
+                  "allow_existing_serial_no": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "auto_reserve_stock": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "serial_and_batch_bundle_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "set_serial_and_batch_bundle_naming_based_on_naming_series": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "section_break_gnhq": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_wslv": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "section_break_ylhd": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "allow_uom_with_conversion_rate_defined_in_item": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "quality_tab": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "section_break_uiau": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "allow_to_make_quality_inspection_after_purchase_or_delivery": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "update_price_list_based_on": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "validate_material_transfer_warehouses": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Stock Settings/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Stock Settings",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Stock Settings",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "item_naming_by": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "item_group": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "stock_uom": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "default_warehouse": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "sample_retention_warehouse": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_4": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "valuation_method": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "over_delivery_receipt_allowance": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "action_if_quality_inspection_is_not_submitted": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "show_barcode_field": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "clean_description_html": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "section_break_7": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "auto_insert_price_list_rate_if_missing": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "allow_negative_stock": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "auto_material_request": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "auto_indent": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "reorder_email_notify": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "stock_frozen_upto": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "stock_frozen_upto_days": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "stock_auth_role": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "use_naming_series": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "naming_series_prefix": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "inter_warehouse_transfer_settings_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "allow_from_dn": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "allow_from_pr": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "role_allowed_to_create_edit_back_dated_transactions": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_26": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "control_historical_stock_transactions_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "disable_serial_no_and_batch_selector": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "role_allowed_to_over_deliver_receive": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "item_defaults_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "section_break_9": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_12": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "column_break_27": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "column_break_31": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "quality_inspection_settings_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "action_if_quality_inspection_is_rejected": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "mr_qty_allowance": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "update_existing_price_list_rate": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "defaults_tab": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "stock_validations_tab": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "stock_planning_tab": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "stock_closing_tab": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "serial_and_batch_item_settings_tab": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "column_break_23": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "price_list_defaults_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_121": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "stock_reservation_tab": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "enable_stock_reservation": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "column_break_rx3e": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "allow_partial_reservation": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "column_break_mhzc": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "pick_serial_and_batch_based_on": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "auto_create_serial_and_batch_bundle_for_outward": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "auto_reserve_serial_and_batch": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "serial_and_batch_reservation_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "conversion_factor_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_lznj": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "allow_to_edit_stock_uom_qty_for_sales": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "allow_to_edit_stock_uom_qty_for_purchase": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "auto_reserve_stock_for_sales_order_on_purchase": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "use_serial_batch_fields": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "do_not_update_serial_batch_on_creation_of_auto_bundle": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "allow_internal_transfer_at_arms_length_price": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "do_not_use_batchwise_valuation": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "over_picking_allowance": {
+                    "type": "number",
+                    "x-fieldtype": "Percent"
+                  },
+                  "allow_existing_serial_no": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "auto_reserve_stock": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "serial_and_batch_bundle_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "set_serial_and_batch_bundle_naming_based_on_naming_series": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "section_break_gnhq": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_wslv": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "section_break_ylhd": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "allow_uom_with_conversion_rate_defined_in_item": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "quality_tab": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "section_break_uiau": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "allow_to_make_quality_inspection_after_purchase_or_delivery": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "update_price_list_based_on": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "validate_material_transfer_warehouses": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Stock Settings",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

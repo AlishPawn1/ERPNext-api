@@ -1,0 +1,174 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Common Code": {
+      "get": {
+        "summary": "List Common Code",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Common Code",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "code_list": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "title": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "column_break_wxsw": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "section_break_rhgh": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "applies_to": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "common_code": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "additional_data": {
+                    "type": "string",
+                    "x-fieldtype": "Code"
+                  },
+                  "description": {
+                    "type": "string",
+                    "x-fieldtype": "Small Text"
+                  },
+                  "canonical_uri": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  }
+                },
+                "required": [
+                  "code_list",
+                  "title",
+                  "common_code"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Common Code/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Common Code",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Common Code",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "code_list": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "title": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "column_break_wxsw": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "section_break_rhgh": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "applies_to": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "common_code": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "additional_data": {
+                    "type": "string",
+                    "x-fieldtype": "Code"
+                  },
+                  "description": {
+                    "type": "string",
+                    "x-fieldtype": "Small Text"
+                  },
+                  "canonical_uri": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  }
+                },
+                "required": [
+                  "code_list",
+                  "title",
+                  "common_code"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Common Code",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

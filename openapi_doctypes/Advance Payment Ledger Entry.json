@@ -1,0 +1,180 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Advance Payment Ledger Entry": {
+      "get": {
+        "summary": "List Advance Payment Ledger Entry",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Advance Payment Ledger Entry",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "voucher_type": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "voucher_no": {
+                    "type": "string",
+                    "x-fieldtype": "Dynamic Link"
+                  },
+                  "against_voucher_type": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "against_voucher_no": {
+                    "type": "string",
+                    "x-fieldtype": "Dynamic Link"
+                  },
+                  "amount": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "currency": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "event": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "company": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "delinked": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "base_amount": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "exchange_rate": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Advance Payment Ledger Entry/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Advance Payment Ledger Entry",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Advance Payment Ledger Entry",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "voucher_type": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "voucher_no": {
+                    "type": "string",
+                    "x-fieldtype": "Dynamic Link"
+                  },
+                  "against_voucher_type": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "against_voucher_no": {
+                    "type": "string",
+                    "x-fieldtype": "Dynamic Link"
+                  },
+                  "amount": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "currency": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "event": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "company": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "delinked": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "base_amount": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "exchange_rate": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Advance Payment Ledger Entry",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

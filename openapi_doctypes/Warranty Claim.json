@@ -1,0 +1,412 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Warranty Claim": {
+      "get": {
+        "summary": "List Warranty Claim",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Warranty Claim",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "naming_series": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "status": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "complaint_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "column_break0": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "serial_no": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "customer": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "section_break_7": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "complaint": {
+                    "type": "string",
+                    "x-fieldtype": "Text Editor"
+                  },
+                  "issue_details": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "item_code": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "item_name": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "description": {
+                    "type": "string",
+                    "x-fieldtype": "Small Text"
+                  },
+                  "column_break1": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "warranty_amc_status": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "warranty_expiry_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "amc_expiry_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "resolution_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "resolution_date": {
+                    "type": "string",
+                    "x-fieldtype": "Datetime"
+                  },
+                  "resolved_by": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "resolution_details": {
+                    "type": "string",
+                    "x-fieldtype": "Text"
+                  },
+                  "contact_info": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "customer_name": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "contact_person": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "contact_display": {
+                    "type": "string",
+                    "x-fieldtype": "Small Text"
+                  },
+                  "contact_mobile": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "contact_email": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "territory": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "customer_group": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "col_break4": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "customer_address": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "address_display": {
+                    "type": "string",
+                    "x-fieldtype": "Text Editor"
+                  },
+                  "service_address": {
+                    "type": "string",
+                    "x-fieldtype": "Small Text"
+                  },
+                  "more_info": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "company": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "col_break6": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "complaint_raised_by": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "from_company": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "amended_from": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  }
+                },
+                "required": [
+                  "naming_series",
+                  "status",
+                  "complaint_date",
+                  "customer",
+                  "complaint",
+                  "company"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Warranty Claim/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Warranty Claim",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Warranty Claim",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "naming_series": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "status": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "complaint_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "column_break0": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "serial_no": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "customer": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "section_break_7": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "complaint": {
+                    "type": "string",
+                    "x-fieldtype": "Text Editor"
+                  },
+                  "issue_details": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "item_code": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "item_name": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "description": {
+                    "type": "string",
+                    "x-fieldtype": "Small Text"
+                  },
+                  "column_break1": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "warranty_amc_status": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "warranty_expiry_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "amc_expiry_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "resolution_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "resolution_date": {
+                    "type": "string",
+                    "x-fieldtype": "Datetime"
+                  },
+                  "resolved_by": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "resolution_details": {
+                    "type": "string",
+                    "x-fieldtype": "Text"
+                  },
+                  "contact_info": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "customer_name": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "contact_person": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "contact_display": {
+                    "type": "string",
+                    "x-fieldtype": "Small Text"
+                  },
+                  "contact_mobile": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "contact_email": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "territory": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "customer_group": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "col_break4": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "customer_address": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "address_display": {
+                    "type": "string",
+                    "x-fieldtype": "Text Editor"
+                  },
+                  "service_address": {
+                    "type": "string",
+                    "x-fieldtype": "Small Text"
+                  },
+                  "more_info": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "company": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "col_break6": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "complaint_raised_by": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "from_company": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "amended_from": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  }
+                },
+                "required": [
+                  "naming_series",
+                  "status",
+                  "complaint_date",
+                  "customer",
+                  "complaint",
+                  "company"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Warranty Claim",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

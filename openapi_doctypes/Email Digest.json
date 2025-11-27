@@ -1,0 +1,446 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Email Digest": {
+      "get": {
+        "summary": "List Email Digest",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Email Digest",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "settings": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break0": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "enabled": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "company": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "frequency": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "next_send": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "column_break1": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "accounts": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "accounts_module": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "income": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "expenses_booked": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "income_year_to_date": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "expense_year_to_date": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "column_break_16": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "bank_balance": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "credit_balance": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "invoiced_amount": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "payables": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "work_in_progress": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "sales_orders_to_bill": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "purchase_orders_to_bill": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "operation": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_21": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "sales_order": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "purchase_order": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "sales_orders_to_deliver": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "purchase_orders_to_receive": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "sales_invoice": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "purchase_invoice": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "column_break_operation": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "new_quotations": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "pending_quotations": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "issue": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "project": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "purchase_orders_items_overdue": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "other": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "tools": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "calendar_events": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "todo_list": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "notifications": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "column_break_32": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "add_quote": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "recipients": {
+                    "type": "string",
+                    "x-fieldtype": "Table MultiSelect"
+                  }
+                },
+                "required": [
+                  "company",
+                  "frequency",
+                  "recipients"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Email Digest/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Email Digest",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Email Digest",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "settings": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break0": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "enabled": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "company": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "frequency": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "next_send": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "column_break1": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "accounts": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "accounts_module": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "income": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "expenses_booked": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "income_year_to_date": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "expense_year_to_date": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "column_break_16": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "bank_balance": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "credit_balance": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "invoiced_amount": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "payables": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "work_in_progress": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "sales_orders_to_bill": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "purchase_orders_to_bill": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "operation": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_21": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "sales_order": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "purchase_order": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "sales_orders_to_deliver": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "purchase_orders_to_receive": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "sales_invoice": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "purchase_invoice": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "column_break_operation": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "new_quotations": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "pending_quotations": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "issue": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "project": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "purchase_orders_items_overdue": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "other": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "tools": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "calendar_events": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "todo_list": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "notifications": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "column_break_32": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "add_quote": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "recipients": {
+                    "type": "string",
+                    "x-fieldtype": "Table MultiSelect"
+                  }
+                },
+                "required": [
+                  "company",
+                  "frequency",
+                  "recipients"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Email Digest",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

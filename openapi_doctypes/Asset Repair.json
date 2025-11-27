@@ -1,0 +1,390 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Asset Repair": {
+      "get": {
+        "summary": "List Asset Repair",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Asset Repair",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "naming_series": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "column_break_2": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "failure_date": {
+                    "type": "string",
+                    "x-fieldtype": "Datetime"
+                  },
+                  "completion_date": {
+                    "type": "string",
+                    "x-fieldtype": "Datetime"
+                  },
+                  "repair_status": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "section_break_9": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "description": {
+                    "type": "string",
+                    "x-fieldtype": "Long Text"
+                  },
+                  "column_break_9": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "actions_performed": {
+                    "type": "string",
+                    "x-fieldtype": "Long Text"
+                  },
+                  "downtime": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "repair_cost": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "amended_from": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "asset": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "asset_name": {
+                    "type": "string",
+                    "x-fieldtype": "Read Only"
+                  },
+                  "capitalize_repair_cost": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "accounting_details": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "stock_items": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "cost_center": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "project": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_14": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "stock_consumption_details_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "total_repair_cost": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "increase_in_asset_life": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "company": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "invoices": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "section_break_muyc": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_hkem": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "capitalizations_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_spre": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "column_break_ajbh": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "section_break_ltbb": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_ewor": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "column_break_ceuc": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "consumed_items_cost": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "column_break_xebe": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "accounting_dimensions_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  }
+                },
+                "required": [
+                  "naming_series",
+                  "failure_date",
+                  "asset"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Asset Repair/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Asset Repair",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Asset Repair",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "naming_series": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "column_break_2": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "failure_date": {
+                    "type": "string",
+                    "x-fieldtype": "Datetime"
+                  },
+                  "completion_date": {
+                    "type": "string",
+                    "x-fieldtype": "Datetime"
+                  },
+                  "repair_status": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "section_break_9": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "description": {
+                    "type": "string",
+                    "x-fieldtype": "Long Text"
+                  },
+                  "column_break_9": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "actions_performed": {
+                    "type": "string",
+                    "x-fieldtype": "Long Text"
+                  },
+                  "downtime": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "repair_cost": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "amended_from": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "asset": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "asset_name": {
+                    "type": "string",
+                    "x-fieldtype": "Read Only"
+                  },
+                  "capitalize_repair_cost": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "accounting_details": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "stock_items": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "cost_center": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "project": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_14": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "stock_consumption_details_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "total_repair_cost": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "increase_in_asset_life": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "company": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "invoices": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "section_break_muyc": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_hkem": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "capitalizations_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_spre": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "column_break_ajbh": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "section_break_ltbb": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_ewor": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "column_break_ceuc": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "consumed_items_cost": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "column_break_xebe": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "accounting_dimensions_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  }
+                },
+                "required": [
+                  "naming_series",
+                  "failure_date",
+                  "asset"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Asset Repair",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

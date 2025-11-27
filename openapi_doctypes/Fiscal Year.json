@@ -1,0 +1,158 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Fiscal Year": {
+      "get": {
+        "summary": "List Fiscal Year",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Fiscal Year",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "year": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "disabled": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "year_start_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "year_end_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "companies": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "auto_created": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "is_short_year": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  }
+                },
+                "required": [
+                  "year",
+                  "year_start_date",
+                  "year_end_date"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Fiscal Year/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Fiscal Year",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Fiscal Year",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "year": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "disabled": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "year_start_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "year_end_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "companies": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "auto_created": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "is_short_year": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  }
+                },
+                "required": [
+                  "year",
+                  "year_start_date",
+                  "year_end_date"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Fiscal Year",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

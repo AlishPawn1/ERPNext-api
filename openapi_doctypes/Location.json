@@ -1,0 +1,234 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Location": {
+      "get": {
+        "summary": "List Location",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Location",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "location_name": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "parent_location": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "cb_details": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "is_container": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "is_group": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "sb_location_details": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "latitude": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "longitude": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "cb_latlong": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "area": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "area_uom": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "sb_geolocation": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "location": {
+                    "type": "string",
+                    "x-fieldtype": "Geolocation"
+                  },
+                  "tree_details": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "lft": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "rgt": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "old_parent": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  }
+                },
+                "required": [
+                  "location_name"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Location/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Location",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Location",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "location_name": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "parent_location": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "cb_details": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "is_container": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "is_group": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "sb_location_details": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "latitude": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "longitude": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "cb_latlong": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "area": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "area_uom": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "sb_geolocation": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "location": {
+                    "type": "string",
+                    "x-fieldtype": "Geolocation"
+                  },
+                  "tree_details": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "lft": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "rgt": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "old_parent": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  }
+                },
+                "required": [
+                  "location_name"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Location",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

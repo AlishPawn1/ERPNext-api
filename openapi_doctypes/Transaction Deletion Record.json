@@ -1,0 +1,226 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Transaction Deletion Record": {
+      "get": {
+        "summary": "List Transaction Deletion Record",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Transaction Deletion Record",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "company": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "doctypes": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "doctypes_to_be_ignored": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "amended_from": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "status": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "section_break_tbej": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "tasks_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "delete_bin_data": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "delete_leads_and_addresses": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "clear_notifications": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "reset_company_default_values": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "delete_transactions": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "initialize_doctypes_table": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "error_log": {
+                    "type": "string",
+                    "x-fieldtype": "Long Text"
+                  },
+                  "section_break_qpwb": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "process_in_single_transaction": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  }
+                },
+                "required": [
+                  "company"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Transaction Deletion Record/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Transaction Deletion Record",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Transaction Deletion Record",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "company": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "doctypes": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "doctypes_to_be_ignored": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "amended_from": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "status": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "section_break_tbej": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "tasks_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "delete_bin_data": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "delete_leads_and_addresses": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "clear_notifications": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "reset_company_default_values": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "delete_transactions": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "initialize_doctypes_table": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "error_log": {
+                    "type": "string",
+                    "x-fieldtype": "Long Text"
+                  },
+                  "section_break_qpwb": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "process_in_single_transaction": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  }
+                },
+                "required": [
+                  "company"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Transaction Deletion Record",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

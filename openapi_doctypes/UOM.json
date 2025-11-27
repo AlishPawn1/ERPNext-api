@@ -1,0 +1,154 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/UOM": {
+      "get": {
+        "summary": "List UOM",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create UOM",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "uom_name": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "must_be_whole_number": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "enabled": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "symbol": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "common_code": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "description": {
+                    "type": "string",
+                    "x-fieldtype": "Small Text"
+                  },
+                  "column_break_obth": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  }
+                },
+                "required": [
+                  "uom_name"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/UOM/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get UOM",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update UOM",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "uom_name": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "must_be_whole_number": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "enabled": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "symbol": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "common_code": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "description": {
+                    "type": "string",
+                    "x-fieldtype": "Small Text"
+                  },
+                  "column_break_obth": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  }
+                },
+                "required": [
+                  "uom_name"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete UOM",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

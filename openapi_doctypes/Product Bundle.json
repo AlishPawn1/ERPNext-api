@@ -1,0 +1,172 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Product Bundle": {
+      "get": {
+        "summary": "List Product Bundle",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Product Bundle",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "basic_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "new_item_code": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "description": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "item_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "items": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "section_break_4": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "about": {
+                    "type": "string",
+                    "x-fieldtype": "HTML"
+                  },
+                  "disabled": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "column_break_eonk": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  }
+                },
+                "required": [
+                  "new_item_code",
+                  "items"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Product Bundle/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Product Bundle",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Product Bundle",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "basic_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "new_item_code": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "description": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "item_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "items": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "section_break_4": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "about": {
+                    "type": "string",
+                    "x-fieldtype": "HTML"
+                  },
+                  "disabled": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "column_break_eonk": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  }
+                },
+                "required": [
+                  "new_item_code",
+                  "items"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Product Bundle",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,260 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Exchange Rate Revaluation Account": {
+      "get": {
+        "summary": "List Exchange Rate Revaluation Account",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Exchange Rate Revaluation Account",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "account": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "party_type": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "party": {
+                    "type": "string",
+                    "x-fieldtype": "Dynamic Link"
+                  },
+                  "column_break_2": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "account_currency": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "balance_in_account_currency": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "balances": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "current_exchange_rate": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "balance_in_base_currency": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "column_break_9": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "new_exchange_rate": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "new_balance_in_base_currency": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "gain_loss": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "zero_balance": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "new_balance_in_account_currency": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "account_balances": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_46yz": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "column_break_xown": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "column_break_ukce": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "section_break_ngrs": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  }
+                },
+                "required": [
+                  "account",
+                  "new_exchange_rate"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Exchange Rate Revaluation Account/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Exchange Rate Revaluation Account",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Exchange Rate Revaluation Account",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "account": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "party_type": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "party": {
+                    "type": "string",
+                    "x-fieldtype": "Dynamic Link"
+                  },
+                  "column_break_2": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "account_currency": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "balance_in_account_currency": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "balances": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "current_exchange_rate": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "balance_in_base_currency": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "column_break_9": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "new_exchange_rate": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "new_balance_in_base_currency": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "gain_loss": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "zero_balance": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "new_balance_in_account_currency": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "account_balances": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_46yz": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "column_break_xown": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "column_break_ukce": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "section_break_ngrs": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  }
+                },
+                "required": [
+                  "account",
+                  "new_exchange_rate"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Exchange Rate Revaluation Account",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

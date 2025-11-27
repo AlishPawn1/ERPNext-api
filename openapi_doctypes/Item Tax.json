@@ -1,0 +1,138 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Item Tax": {
+      "get": {
+        "summary": "List Item Tax",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Item Tax",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "item_tax_template": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "tax_category": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "valid_from": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "maximum_net_rate": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "minimum_net_rate": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  }
+                },
+                "required": [
+                  "item_tax_template"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Item Tax/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Item Tax",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Item Tax",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "item_tax_template": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "tax_category": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "valid_from": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "maximum_net_rate": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "minimum_net_rate": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  }
+                },
+                "required": [
+                  "item_tax_template"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Item Tax",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

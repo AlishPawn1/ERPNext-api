@@ -1,0 +1,320 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Master Production Schedule": {
+      "get": {
+        "summary": "List Master Production Schedule",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Master Production Schedule",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "company": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_xdcy": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "section_break_rrrx": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_klws": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "column_break_mtqw": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "items": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "posting_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "section_break_cmgo": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "naming_series": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "parent_warehouse": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "from_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "to_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "sales_orders_and_material_requests_tab": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "sales_orders": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "mps_tab": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "material_requests": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "open_orders_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "section_break_xtby": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_vvys": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "amended_from": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "sales_forecast": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "get_sales_orders": {
+                    "type": "string",
+                    "x-fieldtype": "Button"
+                  },
+                  "get_material_requests": {
+                    "type": "string",
+                    "x-fieldtype": "Button"
+                  },
+                  "select_items": {
+                    "type": "string",
+                    "x-fieldtype": "Table MultiSelect"
+                  },
+                  "column_break_yhkr": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "get_actual_demand": {
+                    "type": "string",
+                    "x-fieldtype": "Button"
+                  },
+                  "forecast_demand_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  }
+                },
+                "required": [
+                  "company",
+                  "posting_date",
+                  "naming_series",
+                  "from_date"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Master Production Schedule/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Master Production Schedule",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Master Production Schedule",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "company": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_xdcy": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "section_break_rrrx": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_klws": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "column_break_mtqw": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "items": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "posting_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "section_break_cmgo": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "naming_series": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "parent_warehouse": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "from_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "to_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "sales_orders_and_material_requests_tab": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "sales_orders": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "mps_tab": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "material_requests": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "open_orders_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "section_break_xtby": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_vvys": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "amended_from": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "sales_forecast": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "get_sales_orders": {
+                    "type": "string",
+                    "x-fieldtype": "Button"
+                  },
+                  "get_material_requests": {
+                    "type": "string",
+                    "x-fieldtype": "Button"
+                  },
+                  "select_items": {
+                    "type": "string",
+                    "x-fieldtype": "Table MultiSelect"
+                  },
+                  "column_break_yhkr": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "get_actual_demand": {
+                    "type": "string",
+                    "x-fieldtype": "Button"
+                  },
+                  "forecast_demand_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  }
+                },
+                "required": [
+                  "company",
+                  "posting_date",
+                  "naming_series",
+                  "from_date"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Master Production Schedule",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,150 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Quality Feedback": {
+      "get": {
+        "summary": "List Quality Feedback",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Quality Feedback",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "template": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "cb_00": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "sb_00": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "parameters": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "document_type": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "document_name": {
+                    "type": "string",
+                    "x-fieldtype": "Dynamic Link"
+                  }
+                },
+                "required": [
+                  "template",
+                  "document_type",
+                  "document_name"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Quality Feedback/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Quality Feedback",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Quality Feedback",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "template": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "cb_00": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "sb_00": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "parameters": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "document_type": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "document_name": {
+                    "type": "string",
+                    "x-fieldtype": "Dynamic Link"
+                  }
+                },
+                "required": [
+                  "template",
+                  "document_type",
+                  "document_name"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Quality Feedback",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

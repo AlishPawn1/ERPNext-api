@@ -1,0 +1,196 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Maintenance Visit Purpose": {
+      "get": {
+        "summary": "List Maintenance Visit Purpose",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Maintenance Visit Purpose",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "item_code": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "item_name": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "serial_no": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "description": {
+                    "type": "string",
+                    "x-fieldtype": "Text Editor"
+                  },
+                  "work_details": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "service_person": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "work_done": {
+                    "type": "string",
+                    "x-fieldtype": "Small Text"
+                  },
+                  "prevdoc_doctype": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "prevdoc_docname": {
+                    "type": "string",
+                    "x-fieldtype": "Dynamic Link"
+                  },
+                  "column_break_3": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "section_break_6": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "maintenance_schedule_detail": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  }
+                },
+                "required": [
+                  "service_person",
+                  "work_done"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Maintenance Visit Purpose/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Maintenance Visit Purpose",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Maintenance Visit Purpose",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "item_code": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "item_name": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "serial_no": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "description": {
+                    "type": "string",
+                    "x-fieldtype": "Text Editor"
+                  },
+                  "work_details": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "service_person": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "work_done": {
+                    "type": "string",
+                    "x-fieldtype": "Small Text"
+                  },
+                  "prevdoc_doctype": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "prevdoc_docname": {
+                    "type": "string",
+                    "x-fieldtype": "Dynamic Link"
+                  },
+                  "column_break_3": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "section_break_6": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "maintenance_schedule_detail": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  }
+                },
+                "required": [
+                  "service_person",
+                  "work_done"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Maintenance Visit Purpose",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

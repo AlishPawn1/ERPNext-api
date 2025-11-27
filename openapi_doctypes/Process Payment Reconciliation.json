@@ -1,0 +1,266 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Process Payment Reconciliation": {
+      "get": {
+        "summary": "List Process Payment Reconciliation",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Process Payment Reconciliation",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "status": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "company": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "party_type": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_io6c": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "party": {
+                    "type": "string",
+                    "x-fieldtype": "Dynamic Link"
+                  },
+                  "receivable_payable_account": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "filter_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "from_invoice_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "to_invoice_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "column_break_kegk": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "from_payment_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "to_payment_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "column_break_uj04": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "cost_center": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "bank_cash_account": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "section_break_2n02": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "error_log": {
+                    "type": "string",
+                    "x-fieldtype": "Long Text"
+                  },
+                  "amended_from": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "section_break_a8yx": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "default_advance_account": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  }
+                },
+                "required": [
+                  "company",
+                  "party_type",
+                  "party",
+                  "receivable_payable_account",
+                  "default_advance_account"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Process Payment Reconciliation/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Process Payment Reconciliation",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Process Payment Reconciliation",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "status": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "company": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "party_type": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_io6c": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "party": {
+                    "type": "string",
+                    "x-fieldtype": "Dynamic Link"
+                  },
+                  "receivable_payable_account": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "filter_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "from_invoice_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "to_invoice_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "column_break_kegk": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "from_payment_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "to_payment_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "column_break_uj04": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "cost_center": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "bank_cash_account": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "section_break_2n02": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "error_log": {
+                    "type": "string",
+                    "x-fieldtype": "Long Text"
+                  },
+                  "amended_from": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "section_break_a8yx": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "default_advance_account": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  }
+                },
+                "required": [
+                  "company",
+                  "party_type",
+                  "party",
+                  "receivable_payable_account",
+                  "default_advance_account"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Process Payment Reconciliation",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

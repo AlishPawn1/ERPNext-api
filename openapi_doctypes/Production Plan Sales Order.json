@@ -1,0 +1,146 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Production Plan Sales Order": {
+      "get": {
+        "summary": "List Production Plan Sales Order",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Production Plan Sales Order",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "sales_order": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "sales_order_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "col_break1": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "customer": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "grand_total": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "status": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  }
+                },
+                "required": [
+                  "sales_order"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Production Plan Sales Order/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Production Plan Sales Order",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Production Plan Sales Order",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "sales_order": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "sales_order_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "col_break1": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "customer": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "grand_total": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "status": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  }
+                },
+                "required": [
+                  "sales_order"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Production Plan Sales Order",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

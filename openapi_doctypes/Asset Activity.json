@@ -1,0 +1,160 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Asset Activity": {
+      "get": {
+        "summary": "List Asset Activity",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Asset Activity",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "asset": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_vkdy": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "section_break_romx": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "subject": {
+                    "type": "string",
+                    "x-fieldtype": "Small Text"
+                  },
+                  "date": {
+                    "type": "string",
+                    "x-fieldtype": "Datetime"
+                  },
+                  "user": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_kkxv": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  }
+                },
+                "required": [
+                  "asset",
+                  "subject",
+                  "date",
+                  "user"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Asset Activity/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Asset Activity",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Asset Activity",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "asset": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_vkdy": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "section_break_romx": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "subject": {
+                    "type": "string",
+                    "x-fieldtype": "Small Text"
+                  },
+                  "date": {
+                    "type": "string",
+                    "x-fieldtype": "Datetime"
+                  },
+                  "user": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_kkxv": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  }
+                },
+                "required": [
+                  "asset",
+                  "subject",
+                  "date",
+                  "user"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Asset Activity",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

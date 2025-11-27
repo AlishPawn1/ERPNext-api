@@ -1,0 +1,172 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Asset Category": {
+      "get": {
+        "summary": "List Asset Category",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Asset Category",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "asset_category_name": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "column_break_3": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "finance_book_detail": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "finance_books": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "section_break_2": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "accounts": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "depreciation_options": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "enable_cwip_accounting": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "non_depreciable_category": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  }
+                },
+                "required": [
+                  "asset_category_name",
+                  "accounts"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Asset Category/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Asset Category",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Asset Category",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "asset_category_name": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "column_break_3": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "finance_book_detail": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "finance_books": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "section_break_2": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "accounts": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "depreciation_options": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "enable_cwip_accounting": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "non_depreciable_category": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  }
+                },
+                "required": [
+                  "asset_category_name",
+                  "accounts"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Asset Category",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

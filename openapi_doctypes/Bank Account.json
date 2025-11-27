@@ -1,0 +1,324 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Bank Account": {
+      "get": {
+        "summary": "List Bank Account",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Bank Account",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "account_name": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "account": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "bank": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "account_type": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "account_subtype": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_7": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "is_default": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "is_company_account": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "company": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "section_break_11": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "party_type": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_14": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "party": {
+                    "type": "string",
+                    "x-fieldtype": "Dynamic Link"
+                  },
+                  "account_details_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "iban": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "column_break_12": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "bank_account_no": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "address_and_contact": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "address_html": {
+                    "type": "string",
+                    "x-fieldtype": "HTML"
+                  },
+                  "column_break_13": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "contact_html": {
+                    "type": "string",
+                    "x-fieldtype": "HTML"
+                  },
+                  "integration_details_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "integration_id": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "last_integration_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "column_break_27": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "mask": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "branch_code": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "disabled": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  }
+                },
+                "required": [
+                  "account_name",
+                  "bank"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Bank Account/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Bank Account",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Bank Account",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "account_name": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "account": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "bank": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "account_type": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "account_subtype": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_7": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "is_default": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "is_company_account": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "company": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "section_break_11": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "party_type": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_14": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "party": {
+                    "type": "string",
+                    "x-fieldtype": "Dynamic Link"
+                  },
+                  "account_details_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "iban": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "column_break_12": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "bank_account_no": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "address_and_contact": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "address_html": {
+                    "type": "string",
+                    "x-fieldtype": "HTML"
+                  },
+                  "column_break_13": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "contact_html": {
+                    "type": "string",
+                    "x-fieldtype": "HTML"
+                  },
+                  "integration_details_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "integration_id": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "last_integration_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "column_break_27": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "mask": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "branch_code": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "disabled": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  }
+                },
+                "required": [
+                  "account_name",
+                  "bank"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Bank Account",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

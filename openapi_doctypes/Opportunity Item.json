@@ -1,0 +1,248 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Opportunity Item": {
+      "get": {
+        "summary": "List Opportunity Item",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Opportunity Item",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "item_code": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "col_break1": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "item_group": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "brand": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "section_break_6": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "uom": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "item_name": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "description": {
+                    "type": "string",
+                    "x-fieldtype": "Text Editor"
+                  },
+                  "column_break_8": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "image": {
+                    "type": "string",
+                    "x-fieldtype": "Attach"
+                  },
+                  "image_view": {
+                    "type": "string",
+                    "x-fieldtype": "Image"
+                  },
+                  "rate": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "quantity_and_rate_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "base_amount": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "column_break_16": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "amount": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "base_rate": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  }
+                },
+                "required": [
+                  "rate",
+                  "base_amount",
+                  "amount",
+                  "base_rate"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Opportunity Item/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Opportunity Item",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Opportunity Item",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "item_code": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "col_break1": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "item_group": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "brand": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "section_break_6": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "uom": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "item_name": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "description": {
+                    "type": "string",
+                    "x-fieldtype": "Text Editor"
+                  },
+                  "column_break_8": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "image": {
+                    "type": "string",
+                    "x-fieldtype": "Attach"
+                  },
+                  "image_view": {
+                    "type": "string",
+                    "x-fieldtype": "Image"
+                  },
+                  "rate": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "quantity_and_rate_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "base_amount": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "column_break_16": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "amount": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "base_rate": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  }
+                },
+                "required": [
+                  "rate",
+                  "base_amount",
+                  "amount",
+                  "base_rate"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Opportunity Item",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

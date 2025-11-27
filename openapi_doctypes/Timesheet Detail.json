@@ -1,0 +1,316 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Timesheet Detail": {
+      "get": {
+        "summary": "List Timesheet Detail",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Timesheet Detail",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "activity_type": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "from_time": {
+                    "type": "string",
+                    "x-fieldtype": "Datetime"
+                  },
+                  "section_break_3": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "expected_hours": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "hours": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "to_time": {
+                    "type": "string",
+                    "x-fieldtype": "Datetime"
+                  },
+                  "completed": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "project_details": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "project": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_2": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "task": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "section_break_6": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_8": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "billing_hours": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "section_break_11": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "billing_rate": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "billing_amount": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "column_break_14": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "costing_rate": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "costing_amount": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "sales_invoice": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "is_billable": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "project_name": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "description": {
+                    "type": "string",
+                    "x-fieldtype": "Small Text"
+                  },
+                  "base_billing_rate": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "base_billing_amount": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "base_costing_rate": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "base_costing_amount": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Timesheet Detail/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Timesheet Detail",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Timesheet Detail",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "activity_type": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "from_time": {
+                    "type": "string",
+                    "x-fieldtype": "Datetime"
+                  },
+                  "section_break_3": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "expected_hours": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "hours": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "to_time": {
+                    "type": "string",
+                    "x-fieldtype": "Datetime"
+                  },
+                  "completed": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "project_details": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "project": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_2": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "task": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "section_break_6": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_8": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "billing_hours": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "section_break_11": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "billing_rate": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "billing_amount": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "column_break_14": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "costing_rate": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "costing_amount": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "sales_invoice": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "is_billable": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "project_name": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "description": {
+                    "type": "string",
+                    "x-fieldtype": "Small Text"
+                  },
+                  "base_billing_rate": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "base_billing_amount": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "base_costing_rate": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "base_costing_amount": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Timesheet Detail",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

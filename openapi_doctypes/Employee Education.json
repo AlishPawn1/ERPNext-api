@@ -1,0 +1,140 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Employee Education": {
+      "get": {
+        "summary": "List Employee Education",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Employee Education",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "school_univ": {
+                    "type": "string",
+                    "x-fieldtype": "Small Text"
+                  },
+                  "qualification": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "level": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "year_of_passing": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "class_per": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "maj_opt_subj": {
+                    "type": "string",
+                    "x-fieldtype": "Text"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Employee Education/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Employee Education",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Employee Education",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "school_univ": {
+                    "type": "string",
+                    "x-fieldtype": "Small Text"
+                  },
+                  "qualification": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "level": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "year_of_passing": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "class_per": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "maj_opt_subj": {
+                    "type": "string",
+                    "x-fieldtype": "Text"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Employee Education",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,360 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/POS Closing Entry": {
+      "get": {
+        "summary": "List POS Closing Entry",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create POS Closing Entry",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "period_start_date": {
+                    "type": "string",
+                    "x-fieldtype": "Datetime"
+                  },
+                  "period_end_date": {
+                    "type": "string",
+                    "x-fieldtype": "Datetime"
+                  },
+                  "column_break_3": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "posting_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "section_break_5": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "company": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_7": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "pos_profile": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "user": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "section_break_11": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "payment_reconciliation": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "section_break_13": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "grand_total": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "net_total": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "total_quantity": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "column_break_16": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "taxes": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "section_break_12": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "section_break_14": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "amended_from": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "pos_opening_entry": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "status": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "period_details_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "failure_description_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "error_message": {
+                    "type": "string",
+                    "x-fieldtype": "Small Text"
+                  },
+                  "posting_time": {
+                    "type": "string",
+                    "x-fieldtype": "Time"
+                  },
+                  "pos_invoices": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "sales_invoices": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "taxes_and_charges_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_ywgl": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "total_taxes_and_charges": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  }
+                },
+                "required": [
+                  "period_start_date",
+                  "period_end_date",
+                  "posting_date",
+                  "company",
+                  "pos_profile",
+                  "user",
+                  "pos_opening_entry",
+                  "posting_time"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/POS Closing Entry/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get POS Closing Entry",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update POS Closing Entry",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "period_start_date": {
+                    "type": "string",
+                    "x-fieldtype": "Datetime"
+                  },
+                  "period_end_date": {
+                    "type": "string",
+                    "x-fieldtype": "Datetime"
+                  },
+                  "column_break_3": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "posting_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "section_break_5": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "company": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_7": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "pos_profile": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "user": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "section_break_11": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "payment_reconciliation": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "section_break_13": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "grand_total": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "net_total": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "total_quantity": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "column_break_16": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "taxes": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "section_break_12": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "section_break_14": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "amended_from": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "pos_opening_entry": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "status": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "period_details_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "failure_description_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "error_message": {
+                    "type": "string",
+                    "x-fieldtype": "Small Text"
+                  },
+                  "posting_time": {
+                    "type": "string",
+                    "x-fieldtype": "Time"
+                  },
+                  "pos_invoices": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "sales_invoices": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "taxes_and_charges_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_ywgl": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "total_taxes_and_charges": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  }
+                },
+                "required": [
+                  "period_start_date",
+                  "period_end_date",
+                  "posting_date",
+                  "company",
+                  "pos_profile",
+                  "user",
+                  "pos_opening_entry",
+                  "posting_time"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete POS Closing Entry",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

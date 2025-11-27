@@ -1,0 +1,474 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Task": {
+      "get": {
+        "summary": "List Task",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Task",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "subject": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "project": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "issue": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "type": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "is_group": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "column_break0": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "status": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "priority": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "color": {
+                    "type": "string",
+                    "x-fieldtype": "Color"
+                  },
+                  "parent_task": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "sb_timeline": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "exp_start_date": {
+                    "type": "string",
+                    "x-fieldtype": "Datetime"
+                  },
+                  "expected_time": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "task_weight": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "column_break_11": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "exp_end_date": {
+                    "type": "string",
+                    "x-fieldtype": "Datetime"
+                  },
+                  "progress": {
+                    "type": "number",
+                    "x-fieldtype": "Percent"
+                  },
+                  "is_milestone": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "sb_details": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "description": {
+                    "type": "string",
+                    "x-fieldtype": "Text Editor"
+                  },
+                  "sb_depends_on": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "depends_on": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "depends_on_tasks": {
+                    "type": "string",
+                    "x-fieldtype": "Code"
+                  },
+                  "sb_actual": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "act_start_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "actual_time": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "column_break_15": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "act_end_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "sb_costing": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "total_costing_amount": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "column_break_20": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "total_billing_amount": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "sb_more_info": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "review_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "closing_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "column_break_22": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "department": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "company": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "lft": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "rgt": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "old_parent": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "completed_by": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "is_template": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "start": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "duration": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "completed_on": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "template_task": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  }
+                },
+                "required": [
+                  "subject"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Task/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Task",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Task",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "subject": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "project": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "issue": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "type": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "is_group": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "column_break0": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "status": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "priority": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "color": {
+                    "type": "string",
+                    "x-fieldtype": "Color"
+                  },
+                  "parent_task": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "sb_timeline": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "exp_start_date": {
+                    "type": "string",
+                    "x-fieldtype": "Datetime"
+                  },
+                  "expected_time": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "task_weight": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "column_break_11": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "exp_end_date": {
+                    "type": "string",
+                    "x-fieldtype": "Datetime"
+                  },
+                  "progress": {
+                    "type": "number",
+                    "x-fieldtype": "Percent"
+                  },
+                  "is_milestone": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "sb_details": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "description": {
+                    "type": "string",
+                    "x-fieldtype": "Text Editor"
+                  },
+                  "sb_depends_on": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "depends_on": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "depends_on_tasks": {
+                    "type": "string",
+                    "x-fieldtype": "Code"
+                  },
+                  "sb_actual": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "act_start_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "actual_time": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "column_break_15": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "act_end_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "sb_costing": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "total_costing_amount": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "column_break_20": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "total_billing_amount": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "sb_more_info": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "review_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "closing_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "column_break_22": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "department": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "company": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "lft": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "rgt": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "old_parent": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "completed_by": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "is_template": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "start": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "duration": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "completed_on": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "template_task": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  }
+                },
+                "required": [
+                  "subject"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Task",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

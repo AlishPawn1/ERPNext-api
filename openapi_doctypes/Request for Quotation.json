@@ -1,0 +1,382 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Request for Quotation": {
+      "get": {
+        "summary": "List Request for Quotation",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Request for Quotation",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "naming_series": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "company": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "vendor": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break1": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "transaction_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "suppliers_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "suppliers": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "items_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "items": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "supplier_response_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "email_template": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "message_for_supplier": {
+                    "type": "string",
+                    "x-fieldtype": "Text Editor"
+                  },
+                  "terms_section_break": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "tc_name": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "terms": {
+                    "type": "string",
+                    "x-fieldtype": "Text Editor"
+                  },
+                  "printing_settings": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "select_print_heading": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "letter_head": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "more_info": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "opportunity": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "status": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "amended_from": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "col_break_email_1": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "preview": {
+                    "type": "string",
+                    "x-fieldtype": "Button"
+                  },
+                  "sec_break_email_2": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "schedule_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "incoterm": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "named_place": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "html_llwp": {
+                    "type": "string",
+                    "x-fieldtype": "HTML"
+                  },
+                  "send_attached_files": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "send_document_print": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "billing_address": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "billing_address_display": {
+                    "type": "string",
+                    "x-fieldtype": "Text Editor"
+                  },
+                  "has_unit_price_items": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  }
+                },
+                "required": [
+                  "naming_series",
+                  "company",
+                  "transaction_date",
+                  "suppliers",
+                  "items",
+                  "message_for_supplier",
+                  "status"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Request for Quotation/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Request for Quotation",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Request for Quotation",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "naming_series": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "company": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "vendor": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break1": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "transaction_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "suppliers_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "suppliers": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "items_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "items": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "supplier_response_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "email_template": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "message_for_supplier": {
+                    "type": "string",
+                    "x-fieldtype": "Text Editor"
+                  },
+                  "terms_section_break": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "tc_name": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "terms": {
+                    "type": "string",
+                    "x-fieldtype": "Text Editor"
+                  },
+                  "printing_settings": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "select_print_heading": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "letter_head": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "more_info": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "opportunity": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "status": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "amended_from": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "col_break_email_1": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "preview": {
+                    "type": "string",
+                    "x-fieldtype": "Button"
+                  },
+                  "sec_break_email_2": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "schedule_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "incoterm": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "named_place": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "html_llwp": {
+                    "type": "string",
+                    "x-fieldtype": "HTML"
+                  },
+                  "send_attached_files": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "send_document_print": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "billing_address": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "billing_address_display": {
+                    "type": "string",
+                    "x-fieldtype": "Text Editor"
+                  },
+                  "has_unit_price_items": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  }
+                },
+                "required": [
+                  "naming_series",
+                  "company",
+                  "transaction_date",
+                  "suppliers",
+                  "items",
+                  "message_for_supplier",
+                  "status"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Request for Quotation",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

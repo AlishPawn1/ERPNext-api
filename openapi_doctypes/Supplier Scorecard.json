@@ -1,0 +1,272 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Supplier Scorecard": {
+      "get": {
+        "summary": "List Supplier Scorecard",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Supplier Scorecard",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "supplier": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "supplier_score": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "indicator_color": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "status": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "column_break_2": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "period": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "scoring_setup": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "weighting_function": {
+                    "type": "string",
+                    "x-fieldtype": "Small Text"
+                  },
+                  "standings": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "criteria_setup": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "load_criteria": {
+                    "type": "string",
+                    "x-fieldtype": "Button"
+                  },
+                  "criteria": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "scorecard_actions": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "warn_rfqs": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "warn_pos": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "prevent_rfqs": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "prevent_pos": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "column_break_16": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "notify_supplier": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "notify_employee": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "employee": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  }
+                },
+                "required": [
+                  "period",
+                  "weighting_function",
+                  "standings",
+                  "criteria"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Supplier Scorecard/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Supplier Scorecard",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Supplier Scorecard",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "supplier": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "supplier_score": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "indicator_color": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "status": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "column_break_2": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "period": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "scoring_setup": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "weighting_function": {
+                    "type": "string",
+                    "x-fieldtype": "Small Text"
+                  },
+                  "standings": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "criteria_setup": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "load_criteria": {
+                    "type": "string",
+                    "x-fieldtype": "Button"
+                  },
+                  "criteria": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "scorecard_actions": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "warn_rfqs": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "warn_pos": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "prevent_rfqs": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "prevent_pos": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "column_break_16": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "notify_supplier": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "notify_employee": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "employee": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  }
+                },
+                "required": [
+                  "period",
+                  "weighting_function",
+                  "standings",
+                  "criteria"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Supplier Scorecard",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

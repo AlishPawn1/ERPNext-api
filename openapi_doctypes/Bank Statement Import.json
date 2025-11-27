@@ -1,0 +1,320 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Bank Statement Import": {
+      "get": {
+        "summary": "List Bank Statement Import",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Bank Statement Import",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "company": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "bank_account": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "bank": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "download_template": {
+                    "type": "string",
+                    "x-fieldtype": "Button"
+                  },
+                  "import_file": {
+                    "type": "string",
+                    "x-fieldtype": "Attach"
+                  },
+                  "import_preview": {
+                    "type": "string",
+                    "x-fieldtype": "HTML"
+                  },
+                  "section_import_preview": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "template_options": {
+                    "type": "string",
+                    "x-fieldtype": "Code"
+                  },
+                  "import_log_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "import_log_preview": {
+                    "type": "string",
+                    "x-fieldtype": "HTML"
+                  },
+                  "status": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "template_warnings": {
+                    "type": "string",
+                    "x-fieldtype": "Code"
+                  },
+                  "import_warnings_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "import_warnings": {
+                    "type": "string",
+                    "x-fieldtype": "HTML"
+                  },
+                  "show_failed_logs": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "html_5": {
+                    "type": "string",
+                    "x-fieldtype": "HTML"
+                  },
+                  "google_sheets_url": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "refresh_google_sheet": {
+                    "type": "string",
+                    "x-fieldtype": "Button"
+                  },
+                  "reference_doctype": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "import_type": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "submit_after_import": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "mute_emails": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "column_break_4": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "custom_delimiters": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "delimiter_options": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "use_csv_sniffer": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "import_mt940_fromat": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  }
+                },
+                "required": [
+                  "company",
+                  "bank_account",
+                  "reference_doctype",
+                  "import_type"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Bank Statement Import/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Bank Statement Import",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Bank Statement Import",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "company": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "bank_account": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "bank": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "download_template": {
+                    "type": "string",
+                    "x-fieldtype": "Button"
+                  },
+                  "import_file": {
+                    "type": "string",
+                    "x-fieldtype": "Attach"
+                  },
+                  "import_preview": {
+                    "type": "string",
+                    "x-fieldtype": "HTML"
+                  },
+                  "section_import_preview": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "template_options": {
+                    "type": "string",
+                    "x-fieldtype": "Code"
+                  },
+                  "import_log_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "import_log_preview": {
+                    "type": "string",
+                    "x-fieldtype": "HTML"
+                  },
+                  "status": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "template_warnings": {
+                    "type": "string",
+                    "x-fieldtype": "Code"
+                  },
+                  "import_warnings_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "import_warnings": {
+                    "type": "string",
+                    "x-fieldtype": "HTML"
+                  },
+                  "show_failed_logs": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "html_5": {
+                    "type": "string",
+                    "x-fieldtype": "HTML"
+                  },
+                  "google_sheets_url": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "refresh_google_sheet": {
+                    "type": "string",
+                    "x-fieldtype": "Button"
+                  },
+                  "reference_doctype": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "import_type": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "submit_after_import": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "mute_emails": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "column_break_4": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "custom_delimiters": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "delimiter_options": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "use_csv_sniffer": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "import_mt940_fromat": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  }
+                },
+                "required": [
+                  "company",
+                  "bank_account",
+                  "reference_doctype",
+                  "import_type"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Bank Statement Import",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,466 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Issue": {
+      "get": {
+        "summary": "List Issue",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Issue",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "subject_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "naming_series": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "subject": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "customer": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "raised_by": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "cb00": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "status": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "priority": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "issue_type": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "sb_details": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "description": {
+                    "type": "string",
+                    "x-fieldtype": "Text Editor"
+                  },
+                  "service_level_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "service_level_agreement": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "response_by": {
+                    "type": "string",
+                    "x-fieldtype": "Datetime"
+                  },
+                  "cb": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "response": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "first_responded_on": {
+                    "type": "string",
+                    "x-fieldtype": "Datetime"
+                  },
+                  "additional_info": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "lead": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "contact": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "email_account": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_16": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "customer_name": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "project": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "company": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "section_break_19": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "resolution_details": {
+                    "type": "string",
+                    "x-fieldtype": "Text Editor"
+                  },
+                  "column_break1": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "opening_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "opening_time": {
+                    "type": "string",
+                    "x-fieldtype": "Time"
+                  },
+                  "content_type": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "attachment": {
+                    "type": "string",
+                    "x-fieldtype": "Attach"
+                  },
+                  "via_customer_portal": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "service_level_agreement_creation": {
+                    "type": "string",
+                    "x-fieldtype": "Datetime"
+                  },
+                  "reset_service_level_agreement": {
+                    "type": "string",
+                    "x-fieldtype": "Button"
+                  },
+                  "issue_split_from": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_26": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "avg_response_time": {
+                    "type": "string",
+                    "x-fieldtype": "Duration"
+                  },
+                  "resolution_time": {
+                    "type": "string",
+                    "x-fieldtype": "Duration"
+                  },
+                  "user_resolution_time": {
+                    "type": "string",
+                    "x-fieldtype": "Duration"
+                  },
+                  "on_hold_since": {
+                    "type": "string",
+                    "x-fieldtype": "Datetime"
+                  },
+                  "total_hold_time": {
+                    "type": "string",
+                    "x-fieldtype": "Duration"
+                  },
+                  "agreement_status": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "first_response_time": {
+                    "type": "string",
+                    "x-fieldtype": "Duration"
+                  },
+                  "sla_resolution_by": {
+                    "type": "string",
+                    "x-fieldtype": "Datetime"
+                  },
+                  "sla_resolution_date": {
+                    "type": "string",
+                    "x-fieldtype": "Datetime"
+                  }
+                },
+                "required": [
+                  "subject"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Issue/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Issue",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Issue",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "subject_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "naming_series": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "subject": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "customer": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "raised_by": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "cb00": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "status": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "priority": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "issue_type": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "sb_details": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "description": {
+                    "type": "string",
+                    "x-fieldtype": "Text Editor"
+                  },
+                  "service_level_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "service_level_agreement": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "response_by": {
+                    "type": "string",
+                    "x-fieldtype": "Datetime"
+                  },
+                  "cb": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "response": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "first_responded_on": {
+                    "type": "string",
+                    "x-fieldtype": "Datetime"
+                  },
+                  "additional_info": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "lead": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "contact": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "email_account": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_16": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "customer_name": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "project": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "company": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "section_break_19": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "resolution_details": {
+                    "type": "string",
+                    "x-fieldtype": "Text Editor"
+                  },
+                  "column_break1": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "opening_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "opening_time": {
+                    "type": "string",
+                    "x-fieldtype": "Time"
+                  },
+                  "content_type": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "attachment": {
+                    "type": "string",
+                    "x-fieldtype": "Attach"
+                  },
+                  "via_customer_portal": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "service_level_agreement_creation": {
+                    "type": "string",
+                    "x-fieldtype": "Datetime"
+                  },
+                  "reset_service_level_agreement": {
+                    "type": "string",
+                    "x-fieldtype": "Button"
+                  },
+                  "issue_split_from": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_26": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "avg_response_time": {
+                    "type": "string",
+                    "x-fieldtype": "Duration"
+                  },
+                  "resolution_time": {
+                    "type": "string",
+                    "x-fieldtype": "Duration"
+                  },
+                  "user_resolution_time": {
+                    "type": "string",
+                    "x-fieldtype": "Duration"
+                  },
+                  "on_hold_since": {
+                    "type": "string",
+                    "x-fieldtype": "Datetime"
+                  },
+                  "total_hold_time": {
+                    "type": "string",
+                    "x-fieldtype": "Duration"
+                  },
+                  "agreement_status": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "first_response_time": {
+                    "type": "string",
+                    "x-fieldtype": "Duration"
+                  },
+                  "sla_resolution_by": {
+                    "type": "string",
+                    "x-fieldtype": "Datetime"
+                  },
+                  "sla_resolution_date": {
+                    "type": "string",
+                    "x-fieldtype": "Datetime"
+                  }
+                },
+                "required": [
+                  "subject"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Issue",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

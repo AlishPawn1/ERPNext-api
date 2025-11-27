@@ -1,0 +1,188 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Supplier Scorecard Standing": {
+      "get": {
+        "summary": "List Supplier Scorecard Standing",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Supplier Scorecard Standing",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "standing_name": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "standing_color": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "min_grade": {
+                    "type": "number",
+                    "x-fieldtype": "Percent"
+                  },
+                  "max_grade": {
+                    "type": "number",
+                    "x-fieldtype": "Percent"
+                  },
+                  "column_break_5": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "warn_rfqs": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "warn_pos": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "prevent_rfqs": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "prevent_pos": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "notify_supplier": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "notify_employee": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "employee_link": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Supplier Scorecard Standing/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Supplier Scorecard Standing",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Supplier Scorecard Standing",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "standing_name": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "standing_color": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "min_grade": {
+                    "type": "number",
+                    "x-fieldtype": "Percent"
+                  },
+                  "max_grade": {
+                    "type": "number",
+                    "x-fieldtype": "Percent"
+                  },
+                  "column_break_5": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "warn_rfqs": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "warn_pos": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "prevent_rfqs": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "prevent_pos": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "notify_supplier": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "notify_employee": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "employee_link": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Supplier Scorecard Standing",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

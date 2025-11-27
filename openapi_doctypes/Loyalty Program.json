@@ -1,0 +1,278 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Loyalty Program": {
+      "get": {
+        "summary": "List Loyalty Program",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Loyalty Program",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "loyalty_program_name": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "loyalty_program_type": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "from_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "to_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "column_break_7": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "customer_group": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "customer_territory": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "auto_opt_in": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "rules": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "collection_rules": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "redemption": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "conversion_factor": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "expiry_duration": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "column_break_10": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "expense_account": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "cost_center": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "company": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "help_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "loyalty_program_help": {
+                    "type": "string",
+                    "x-fieldtype": "HTML"
+                  },
+                  "accounting_dimensions_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "dimension_col_break": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "project": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  }
+                },
+                "required": [
+                  "loyalty_program_name",
+                  "from_date",
+                  "collection_rules"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Loyalty Program/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Loyalty Program",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Loyalty Program",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "loyalty_program_name": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "loyalty_program_type": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "from_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "to_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "column_break_7": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "customer_group": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "customer_territory": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "auto_opt_in": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "rules": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "collection_rules": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "redemption": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "conversion_factor": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "expiry_duration": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "column_break_10": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "expense_account": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "cost_center": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "company": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "help_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "loyalty_program_help": {
+                    "type": "string",
+                    "x-fieldtype": "HTML"
+                  },
+                  "accounting_dimensions_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "dimension_col_break": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "project": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  }
+                },
+                "required": [
+                  "loyalty_program_name",
+                  "from_date",
+                  "collection_rules"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Loyalty Program",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

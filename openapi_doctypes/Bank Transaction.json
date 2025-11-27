@@ -1,0 +1,354 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Bank Transaction": {
+      "get": {
+        "summary": "List Bank Transaction",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Bank Transaction",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "naming_series": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "column_break_2": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "status": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "bank_account": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "company": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "section_break_4": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_7": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "currency": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "section_break_10": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "description": {
+                    "type": "string",
+                    "x-fieldtype": "Small Text"
+                  },
+                  "section_break_14": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "reference_number": {
+                    "type": "string",
+                    "x-fieldtype": "Small Text"
+                  },
+                  "transaction_id": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "payment_entries": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "section_break_18": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "allocated_amount": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "amended_from": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_17": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "unallocated_amount": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "party_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "party_type": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "party": {
+                    "type": "string",
+                    "x-fieldtype": "Dynamic Link"
+                  },
+                  "deposit": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "withdrawal": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "column_break_10": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "transaction_type": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "column_break_3czf": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "bank_party_name": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "bank_party_iban": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "bank_party_account_number": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "column_break_oufv": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  }
+                },
+                "required": [
+                  "naming_series"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Bank Transaction/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Bank Transaction",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Bank Transaction",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "naming_series": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "column_break_2": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "status": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "bank_account": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "company": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "section_break_4": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_7": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "currency": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "section_break_10": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "description": {
+                    "type": "string",
+                    "x-fieldtype": "Small Text"
+                  },
+                  "section_break_14": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "reference_number": {
+                    "type": "string",
+                    "x-fieldtype": "Small Text"
+                  },
+                  "transaction_id": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "payment_entries": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "section_break_18": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "allocated_amount": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "amended_from": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_17": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "unallocated_amount": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "party_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "party_type": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "party": {
+                    "type": "string",
+                    "x-fieldtype": "Dynamic Link"
+                  },
+                  "deposit": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "withdrawal": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "column_break_10": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "transaction_type": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "column_break_3czf": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "bank_party_name": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "bank_party_iban": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "bank_party_account_number": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "column_break_oufv": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  }
+                },
+                "required": [
+                  "naming_series"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Bank Transaction",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

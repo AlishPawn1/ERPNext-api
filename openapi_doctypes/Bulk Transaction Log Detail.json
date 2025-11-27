@@ -1,0 +1,156 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Bulk Transaction Log Detail": {
+      "get": {
+        "summary": "List Bulk Transaction Log Detail",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Bulk Transaction Log Detail",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "transaction_name": {
+                    "type": "string",
+                    "x-fieldtype": "Dynamic Link"
+                  },
+                  "transaction_status": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "error_description": {
+                    "type": "string",
+                    "x-fieldtype": "Long Text"
+                  },
+                  "from_doctype": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "to_doctype": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "time": {
+                    "type": "string",
+                    "x-fieldtype": "Time"
+                  },
+                  "retried": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Bulk Transaction Log Detail/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Bulk Transaction Log Detail",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Bulk Transaction Log Detail",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "transaction_name": {
+                    "type": "string",
+                    "x-fieldtype": "Dynamic Link"
+                  },
+                  "transaction_status": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "error_description": {
+                    "type": "string",
+                    "x-fieldtype": "Long Text"
+                  },
+                  "from_doctype": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "to_doctype": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "time": {
+                    "type": "string",
+                    "x-fieldtype": "Time"
+                  },
+                  "retried": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Bulk Transaction Log Detail",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

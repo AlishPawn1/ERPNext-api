@@ -1,0 +1,396 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Promotional Scheme": {
+      "get": {
+        "summary": "List Promotional Scheme",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Promotional Scheme",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "section_break_1": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "apply_on": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "disable": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "column_break_3": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "items": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "item_groups": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "brands": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "mixed_conditions": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "is_cumulative": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "section_break_10": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "apply_rule_on_other": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "column_break_11": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "other_item_code": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "other_item_group": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "other_brand": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "section_break_8": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "selling": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "buying": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "column_break_12": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "applicable_for": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "customer": {
+                    "type": "string",
+                    "x-fieldtype": "Table MultiSelect"
+                  },
+                  "customer_group": {
+                    "type": "string",
+                    "x-fieldtype": "Table MultiSelect"
+                  },
+                  "territory": {
+                    "type": "string",
+                    "x-fieldtype": "Table MultiSelect"
+                  },
+                  "sales_partner": {
+                    "type": "string",
+                    "x-fieldtype": "Table MultiSelect"
+                  },
+                  "campaign": {
+                    "type": "string",
+                    "x-fieldtype": "Table MultiSelect"
+                  },
+                  "supplier": {
+                    "type": "string",
+                    "x-fieldtype": "Table MultiSelect"
+                  },
+                  "supplier_group": {
+                    "type": "string",
+                    "x-fieldtype": "Table MultiSelect"
+                  },
+                  "period_settings_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "valid_from": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "valid_upto": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "column_break_26": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "company": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "currency": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "section_break_14": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "price_discount_slabs": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "section_break_15": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "product_discount_slabs": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  }
+                },
+                "required": [
+                  "apply_on",
+                  "company"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Promotional Scheme/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Promotional Scheme",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Promotional Scheme",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "section_break_1": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "apply_on": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "disable": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "column_break_3": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "items": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "item_groups": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "brands": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "mixed_conditions": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "is_cumulative": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "section_break_10": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "apply_rule_on_other": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "column_break_11": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "other_item_code": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "other_item_group": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "other_brand": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "section_break_8": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "selling": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "buying": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "column_break_12": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "applicable_for": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "customer": {
+                    "type": "string",
+                    "x-fieldtype": "Table MultiSelect"
+                  },
+                  "customer_group": {
+                    "type": "string",
+                    "x-fieldtype": "Table MultiSelect"
+                  },
+                  "territory": {
+                    "type": "string",
+                    "x-fieldtype": "Table MultiSelect"
+                  },
+                  "sales_partner": {
+                    "type": "string",
+                    "x-fieldtype": "Table MultiSelect"
+                  },
+                  "campaign": {
+                    "type": "string",
+                    "x-fieldtype": "Table MultiSelect"
+                  },
+                  "supplier": {
+                    "type": "string",
+                    "x-fieldtype": "Table MultiSelect"
+                  },
+                  "supplier_group": {
+                    "type": "string",
+                    "x-fieldtype": "Table MultiSelect"
+                  },
+                  "period_settings_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "valid_from": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "valid_upto": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "column_break_26": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "company": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "currency": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "section_break_14": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "price_discount_slabs": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "section_break_15": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "product_discount_slabs": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  }
+                },
+                "required": [
+                  "apply_on",
+                  "company"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Promotional Scheme",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

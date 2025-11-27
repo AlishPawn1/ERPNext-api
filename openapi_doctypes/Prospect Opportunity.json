@@ -1,0 +1,164 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Prospect Opportunity": {
+      "get": {
+        "summary": "List Prospect Opportunity",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Prospect Opportunity",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "opportunity": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "amount": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "stage": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "probability": {
+                    "type": "number",
+                    "x-fieldtype": "Percent"
+                  },
+                  "expected_closing": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "currency": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_4": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "deal_owner": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "contact_person": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Prospect Opportunity/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Prospect Opportunity",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Prospect Opportunity",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "opportunity": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "amount": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "stage": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "probability": {
+                    "type": "number",
+                    "x-fieldtype": "Percent"
+                  },
+                  "expected_closing": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "currency": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_4": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "deal_owner": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "contact_person": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Prospect Opportunity",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

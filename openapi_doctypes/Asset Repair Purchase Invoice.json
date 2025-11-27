@@ -1,0 +1,124 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Asset Repair Purchase Invoice": {
+      "get": {
+        "summary": "List Asset Repair Purchase Invoice",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Asset Repair Purchase Invoice",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "purchase_invoice": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "expense_account": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "repair_cost": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  }
+                },
+                "required": [
+                  "expense_account",
+                  "repair_cost"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Asset Repair Purchase Invoice/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Asset Repair Purchase Invoice",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Asset Repair Purchase Invoice",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "purchase_invoice": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "expense_account": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "repair_cost": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  }
+                },
+                "required": [
+                  "expense_account",
+                  "repair_cost"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Asset Repair Purchase Invoice",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

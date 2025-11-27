@@ -1,0 +1,306 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Quality Inspection Reading": {
+      "get": {
+        "summary": "List Quality Inspection Reading",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Quality Inspection Reading",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "specification": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "value": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "reading_1": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "reading_2": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "reading_3": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "reading_4": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "reading_5": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "reading_6": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "reading_7": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "reading_8": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "reading_9": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "reading_10": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "status": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "section_break_3": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_4": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "acceptance_formula": {
+                    "type": "string",
+                    "x-fieldtype": "Code"
+                  },
+                  "column_break_10": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "column_break_14": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "formula_based_criteria": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "min_value": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "max_value": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "reading_value": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "section_break_14": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "manual_inspection": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "numeric": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "parameter_group": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  }
+                },
+                "required": [
+                  "specification"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Quality Inspection Reading/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Quality Inspection Reading",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Quality Inspection Reading",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "specification": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "value": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "reading_1": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "reading_2": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "reading_3": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "reading_4": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "reading_5": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "reading_6": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "reading_7": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "reading_8": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "reading_9": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "reading_10": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "status": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "section_break_3": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_4": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "acceptance_formula": {
+                    "type": "string",
+                    "x-fieldtype": "Code"
+                  },
+                  "column_break_10": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "column_break_14": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "formula_based_criteria": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "min_value": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "max_value": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "reading_value": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "section_break_14": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "manual_inspection": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "numeric": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "parameter_group": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  }
+                },
+                "required": [
+                  "specification"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Quality Inspection Reading",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

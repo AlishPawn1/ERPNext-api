@@ -1,0 +1,276 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Support Settings": {
+      "get": {
+        "summary": "List Support Settings",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Support Settings",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "issues_sb": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "close_issue_after_days": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "portal_sb": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "get_started_sections": {
+                    "type": "string",
+                    "x-fieldtype": "Code"
+                  },
+                  "show_latest_forum_posts": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "forum_sb": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "forum_url": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "get_latest_query": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "response_key_list": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "column_break_10": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "post_title_key": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "post_description_key": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "post_route_key": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "post_route_string": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "search_apis_sb": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "search_apis": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "sb_00": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "track_service_level_agreement": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "allow_resetting_service_level_agreement": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "greeting_title": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "column_break_19": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "greeting_subtitle": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "greetings_section_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Support Settings/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Support Settings",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Support Settings",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "issues_sb": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "close_issue_after_days": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "portal_sb": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "get_started_sections": {
+                    "type": "string",
+                    "x-fieldtype": "Code"
+                  },
+                  "show_latest_forum_posts": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "forum_sb": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "forum_url": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "get_latest_query": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "response_key_list": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "column_break_10": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "post_title_key": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "post_description_key": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "post_route_key": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "post_route_string": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "search_apis_sb": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "search_apis": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "sb_00": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "track_service_level_agreement": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "allow_resetting_service_level_agreement": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "greeting_title": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "column_break_19": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "greeting_subtitle": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "greetings_section_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Support Settings",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

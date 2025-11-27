@@ -1,0 +1,306 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Item Default": {
+      "get": {
+        "summary": "List Item Default",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Item Default",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "company": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "default_warehouse": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_3": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "default_price_list": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "purchase_defaults": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "buying_cost_center": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "default_supplier": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_8": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "expense_account": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "selling_defaults": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "selling_cost_center": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_12": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "income_account": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "default_discount_account": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "default_provisional_account": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "deferred_accounting_defaults_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "deferred_expense_account": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "deferred_revenue_account": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_kwad": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "column_break_cpif": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "cost_of_good_sold_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "default_cogs_account": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "purchase_expense_account": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "purchase_expense_contra_account": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "default_inventory_account": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "inventory_account_currency": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  }
+                },
+                "required": [
+                  "company"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Item Default/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Item Default",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Item Default",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "company": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "default_warehouse": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_3": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "default_price_list": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "purchase_defaults": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "buying_cost_center": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "default_supplier": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_8": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "expense_account": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "selling_defaults": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "selling_cost_center": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_12": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "income_account": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "default_discount_account": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "default_provisional_account": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "deferred_accounting_defaults_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "deferred_expense_account": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "deferred_revenue_account": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_kwad": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "column_break_cpif": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "cost_of_good_sold_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "default_cogs_account": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "purchase_expense_account": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "purchase_expense_contra_account": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "default_inventory_account": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "inventory_account_currency": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  }
+                },
+                "required": [
+                  "company"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Item Default",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

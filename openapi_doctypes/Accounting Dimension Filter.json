@@ -1,0 +1,208 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Accounting Dimension Filter": {
+      "get": {
+        "summary": "List Accounting Dimension Filter",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Accounting Dimension Filter",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "accounting_dimension": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "column_break_2": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "section_break_4": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_6": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "allow_or_restrict": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "accounts": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "dimensions": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "disabled": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "company": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "dimension_filter_help": {
+                    "type": "string",
+                    "x-fieldtype": "HTML"
+                  },
+                  "section_break_10": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "apply_restriction_on_values": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "fieldname": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  }
+                },
+                "required": [
+                  "accounting_dimension",
+                  "allow_or_restrict",
+                  "accounts",
+                  "company"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Accounting Dimension Filter/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Accounting Dimension Filter",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Accounting Dimension Filter",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "accounting_dimension": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "column_break_2": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "section_break_4": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_6": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "allow_or_restrict": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "accounts": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "dimensions": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "disabled": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "company": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "dimension_filter_help": {
+                    "type": "string",
+                    "x-fieldtype": "HTML"
+                  },
+                  "section_break_10": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "apply_restriction_on_values": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "fieldname": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  }
+                },
+                "required": [
+                  "accounting_dimension",
+                  "allow_or_restrict",
+                  "accounts",
+                  "company"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Accounting Dimension Filter",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

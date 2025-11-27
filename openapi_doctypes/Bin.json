@@ -1,0 +1,260 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Bin": {
+      "get": {
+        "summary": "List Bin",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Bin",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "warehouse": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "item_code": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "reserved_qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "actual_qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "ordered_qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "indented_qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "planned_qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "projected_qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "reserved_qty_for_production": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "reserved_qty_for_sub_contract": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "stock_uom": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "valuation_rate": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "stock_value": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "reserved_qty_for_production_plan": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "section_break_stag": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_yreo": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "column_break_xn5j": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "section_break_pmrs": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_0slj": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "reserved_stock": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  }
+                },
+                "required": [
+                  "warehouse",
+                  "item_code"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Bin/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Bin",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Bin",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "warehouse": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "item_code": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "reserved_qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "actual_qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "ordered_qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "indented_qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "planned_qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "projected_qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "reserved_qty_for_production": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "reserved_qty_for_sub_contract": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "stock_uom": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "valuation_rate": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "stock_value": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "reserved_qty_for_production_plan": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "section_break_stag": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_yreo": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "column_break_xn5j": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "section_break_pmrs": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_0slj": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "reserved_stock": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  }
+                },
+                "required": [
+                  "warehouse",
+                  "item_code"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Bin",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,164 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Bisect Nodes": {
+      "get": {
+        "summary": "List Bisect Nodes",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Bisect Nodes",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "root": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "left_child": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "right_child": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "period_from_date": {
+                    "type": "string",
+                    "x-fieldtype": "Datetime"
+                  },
+                  "period_to_date": {
+                    "type": "string",
+                    "x-fieldtype": "Datetime"
+                  },
+                  "difference": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "balance_sheet_summary": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "profit_loss_summary": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "generated": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Bisect Nodes/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Bisect Nodes",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Bisect Nodes",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "root": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "left_child": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "right_child": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "period_from_date": {
+                    "type": "string",
+                    "x-fieldtype": "Datetime"
+                  },
+                  "period_to_date": {
+                    "type": "string",
+                    "x-fieldtype": "Datetime"
+                  },
+                  "difference": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "balance_sheet_summary": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "profit_loss_summary": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "generated": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Bisect Nodes",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

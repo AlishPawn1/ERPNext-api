@@ -1,0 +1,290 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Payment Reconciliation Allocation": {
+      "get": {
+        "summary": "List Payment Reconciliation Allocation",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Payment Reconciliation Allocation",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "invoice_number": {
+                    "type": "string",
+                    "x-fieldtype": "Dynamic Link"
+                  },
+                  "allocated_amount": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "column_break_3": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "section_break_5": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "difference_account": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_7": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "difference_amount": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "reference_name": {
+                    "type": "string",
+                    "x-fieldtype": "Dynamic Link"
+                  },
+                  "is_advance": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "reference_type": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "invoice_type": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "section_break_6": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_8": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "unreconciled_amount": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "amount": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "reference_row": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "currency": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "exchange_rate": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "cost_center": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "gain_loss_posting_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "accounting_dimensions_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "dimension_col_break": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "debit_or_credit_note_posting_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  }
+                },
+                "required": [
+                  "invoice_number",
+                  "allocated_amount",
+                  "reference_name",
+                  "reference_type",
+                  "invoice_type"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Payment Reconciliation Allocation/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Payment Reconciliation Allocation",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Payment Reconciliation Allocation",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "invoice_number": {
+                    "type": "string",
+                    "x-fieldtype": "Dynamic Link"
+                  },
+                  "allocated_amount": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "column_break_3": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "section_break_5": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "difference_account": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_7": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "difference_amount": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "reference_name": {
+                    "type": "string",
+                    "x-fieldtype": "Dynamic Link"
+                  },
+                  "is_advance": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "reference_type": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "invoice_type": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "section_break_6": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_8": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "unreconciled_amount": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "amount": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "reference_row": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "currency": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "exchange_rate": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "cost_center": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "gain_loss_posting_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "accounting_dimensions_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "dimension_col_break": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "debit_or_credit_note_posting_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  }
+                },
+                "required": [
+                  "invoice_number",
+                  "allocated_amount",
+                  "reference_name",
+                  "reference_type",
+                  "invoice_type"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Payment Reconciliation Allocation",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

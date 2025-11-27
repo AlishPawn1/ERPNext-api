@@ -1,0 +1,780 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Opportunity": {
+      "get": {
+        "summary": "List Opportunity",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Opportunity",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "naming_series": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "opportunity_from": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "party_name": {
+                    "type": "string",
+                    "x-fieldtype": "Dynamic Link"
+                  },
+                  "customer_name": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "column_break0": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "title": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "opportunity_type": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "status": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "order_lost_reason": {
+                    "type": "string",
+                    "x-fieldtype": "Small Text"
+                  },
+                  "expected_closing": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "section_break_14": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "currency": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "opportunity_amount": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "column_break_17": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "sales_stage": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "probability": {
+                    "type": "number",
+                    "x-fieldtype": "Percent"
+                  },
+                  "items_section": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "items": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "contact_info": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "customer_address": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "address_display": {
+                    "type": "string",
+                    "x-fieldtype": "Text Editor"
+                  },
+                  "territory": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "customer_group": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break3": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "contact_person": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "contact_display": {
+                    "type": "string",
+                    "x-fieldtype": "Small Text"
+                  },
+                  "contact_email": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "contact_mobile": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "more_info": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break1": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "company": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "transaction_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "amended_from": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "lost_reasons": {
+                    "type": "string",
+                    "x-fieldtype": "Table MultiSelect"
+                  },
+                  "first_response_time": {
+                    "type": "string",
+                    "x-fieldtype": "Duration"
+                  },
+                  "language": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "base_opportunity_amount": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "section_break_32": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "base_total": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "total": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "conversion_rate": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "column_break_33": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "lost_detail_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_56": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "competitors": {
+                    "type": "string",
+                    "x-fieldtype": "Table MultiSelect"
+                  },
+                  "column_break_10": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "organization_details_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "no_of_employees": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "annual_revenue": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "industry": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "market_segment": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_23": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "address_contact_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_36": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "opportunity_owner": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "website": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "column_break_22": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "whatsapp": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "phone": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "phone_ext": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "column_break_31": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "primary_contact_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_54": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "dashboard_tab": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "notes_tab": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "notes_html": {
+                    "type": "string",
+                    "x-fieldtype": "HTML"
+                  },
+                  "activities_tab": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "job_title": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "address_html": {
+                    "type": "string",
+                    "x-fieldtype": "HTML"
+                  },
+                  "contact_html": {
+                    "type": "string",
+                    "x-fieldtype": "HTML"
+                  },
+                  "open_activities_html": {
+                    "type": "string",
+                    "x-fieldtype": "HTML"
+                  },
+                  "all_activities_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "all_activities_html": {
+                    "type": "string",
+                    "x-fieldtype": "HTML"
+                  },
+                  "notes": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "city": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "state": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "country": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_emai": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "utm_source": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "utm_campaign": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "section_break_analytics": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_whcu": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "utm_medium": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "utm_content": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  }
+                },
+                "required": [
+                  "naming_series",
+                  "opportunity_from",
+                  "party_name",
+                  "status",
+                  "company",
+                  "transaction_date"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Opportunity/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Opportunity",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Opportunity",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "naming_series": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "opportunity_from": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "party_name": {
+                    "type": "string",
+                    "x-fieldtype": "Dynamic Link"
+                  },
+                  "customer_name": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "column_break0": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "title": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "opportunity_type": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "status": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "order_lost_reason": {
+                    "type": "string",
+                    "x-fieldtype": "Small Text"
+                  },
+                  "expected_closing": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "section_break_14": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "currency": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "opportunity_amount": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "column_break_17": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "sales_stage": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "probability": {
+                    "type": "number",
+                    "x-fieldtype": "Percent"
+                  },
+                  "items_section": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "items": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "contact_info": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "customer_address": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "address_display": {
+                    "type": "string",
+                    "x-fieldtype": "Text Editor"
+                  },
+                  "territory": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "customer_group": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break3": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "contact_person": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "contact_display": {
+                    "type": "string",
+                    "x-fieldtype": "Small Text"
+                  },
+                  "contact_email": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "contact_mobile": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "more_info": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break1": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "company": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "transaction_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "amended_from": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "lost_reasons": {
+                    "type": "string",
+                    "x-fieldtype": "Table MultiSelect"
+                  },
+                  "first_response_time": {
+                    "type": "string",
+                    "x-fieldtype": "Duration"
+                  },
+                  "language": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "base_opportunity_amount": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "section_break_32": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "base_total": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "total": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "conversion_rate": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "column_break_33": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "lost_detail_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_56": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "competitors": {
+                    "type": "string",
+                    "x-fieldtype": "Table MultiSelect"
+                  },
+                  "column_break_10": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "organization_details_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "no_of_employees": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "annual_revenue": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "industry": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "market_segment": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_23": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "address_contact_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_36": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "opportunity_owner": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "website": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "column_break_22": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "whatsapp": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "phone": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "phone_ext": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "column_break_31": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "primary_contact_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_54": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "dashboard_tab": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "notes_tab": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "notes_html": {
+                    "type": "string",
+                    "x-fieldtype": "HTML"
+                  },
+                  "activities_tab": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "job_title": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "address_html": {
+                    "type": "string",
+                    "x-fieldtype": "HTML"
+                  },
+                  "contact_html": {
+                    "type": "string",
+                    "x-fieldtype": "HTML"
+                  },
+                  "open_activities_html": {
+                    "type": "string",
+                    "x-fieldtype": "HTML"
+                  },
+                  "all_activities_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "all_activities_html": {
+                    "type": "string",
+                    "x-fieldtype": "HTML"
+                  },
+                  "notes": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "city": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "state": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "country": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_emai": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "utm_source": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "utm_campaign": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "section_break_analytics": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_whcu": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "utm_medium": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "utm_content": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  }
+                },
+                "required": [
+                  "naming_series",
+                  "opportunity_from",
+                  "party_name",
+                  "status",
+                  "company",
+                  "transaction_date"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Opportunity",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

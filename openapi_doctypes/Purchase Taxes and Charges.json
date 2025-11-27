@@ -1,0 +1,330 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Purchase Taxes and Charges": {
+      "get": {
+        "summary": "List Purchase Taxes and Charges",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Purchase Taxes and Charges",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "category": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "add_deduct_tax": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "charge_type": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "row_id": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "included_in_print_rate": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "col_break1": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "account_head": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "cost_center": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "description": {
+                    "type": "string",
+                    "x-fieldtype": "Small Text"
+                  },
+                  "section_break_10": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "rate": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "section_break_9": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "tax_amount": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "tax_amount_after_discount_amount": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "total": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "column_break_14": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "base_tax_amount": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "base_total": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "base_tax_amount_after_discount_amount": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "accounting_dimensions_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "dimension_col_break": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "project": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "included_in_paid_amount": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "account_currency": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "is_tax_withholding_account": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "net_amount": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "base_net_amount": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "set_by_item_tax_template": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  }
+                },
+                "required": [
+                  "category",
+                  "add_deduct_tax",
+                  "charge_type",
+                  "account_head",
+                  "description"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Purchase Taxes and Charges/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Purchase Taxes and Charges",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Purchase Taxes and Charges",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "category": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "add_deduct_tax": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "charge_type": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "row_id": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "included_in_print_rate": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "col_break1": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "account_head": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "cost_center": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "description": {
+                    "type": "string",
+                    "x-fieldtype": "Small Text"
+                  },
+                  "section_break_10": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "rate": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "section_break_9": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "tax_amount": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "tax_amount_after_discount_amount": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "total": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "column_break_14": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "base_tax_amount": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "base_total": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "base_tax_amount_after_discount_amount": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "accounting_dimensions_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "dimension_col_break": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "project": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "included_in_paid_amount": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "account_currency": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "is_tax_withholding_account": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "net_amount": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "base_net_amount": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "set_by_item_tax_template": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  }
+                },
+                "required": [
+                  "category",
+                  "add_deduct_tax",
+                  "charge_type",
+                  "account_head",
+                  "description"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Purchase Taxes and Charges",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

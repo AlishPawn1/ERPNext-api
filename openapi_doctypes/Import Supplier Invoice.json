@@ -1,0 +1,196 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Import Supplier Invoice": {
+      "get": {
+        "summary": "List Import Supplier Invoice",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Import Supplier Invoice",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "company": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "item_code": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "supplier_group": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "tax_account": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_5": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "zip_file": {
+                    "type": "string",
+                    "x-fieldtype": "Attach"
+                  },
+                  "import_invoices": {
+                    "type": "string",
+                    "x-fieldtype": "Button"
+                  },
+                  "status": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "invoice_series": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "default_buying_price_list": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "upload_xml_invoices_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  }
+                },
+                "required": [
+                  "company",
+                  "item_code",
+                  "supplier_group",
+                  "tax_account",
+                  "invoice_series",
+                  "default_buying_price_list"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Import Supplier Invoice/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Import Supplier Invoice",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Import Supplier Invoice",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "company": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "item_code": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "supplier_group": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "tax_account": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_5": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "zip_file": {
+                    "type": "string",
+                    "x-fieldtype": "Attach"
+                  },
+                  "import_invoices": {
+                    "type": "string",
+                    "x-fieldtype": "Button"
+                  },
+                  "status": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "invoice_series": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "default_buying_price_list": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "upload_xml_invoices_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  }
+                },
+                "required": [
+                  "company",
+                  "item_code",
+                  "supplier_group",
+                  "tax_account",
+                  "invoice_series",
+                  "default_buying_price_list"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Import Supplier Invoice",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

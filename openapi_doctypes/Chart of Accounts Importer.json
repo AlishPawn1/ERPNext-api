@@ -1,0 +1,132 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Chart of Accounts Importer": {
+      "get": {
+        "summary": "List Chart of Accounts Importer",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Chart of Accounts Importer",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "company": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "import_file": {
+                    "type": "string",
+                    "x-fieldtype": "Attach"
+                  },
+                  "chart_preview": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "chart_tree": {
+                    "type": "string",
+                    "x-fieldtype": "HTML"
+                  },
+                  "download_template": {
+                    "type": "string",
+                    "x-fieldtype": "Button"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Chart of Accounts Importer/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Chart of Accounts Importer",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Chart of Accounts Importer",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "company": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "import_file": {
+                    "type": "string",
+                    "x-fieldtype": "Attach"
+                  },
+                  "chart_preview": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "chart_tree": {
+                    "type": "string",
+                    "x-fieldtype": "HTML"
+                  },
+                  "download_template": {
+                    "type": "string",
+                    "x-fieldtype": "Button"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Chart of Accounts Importer",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,186 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Manufacturer": {
+      "get": {
+        "summary": "List Manufacturer",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Manufacturer",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "short_name": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "full_name": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "website": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "country": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "logo": {
+                    "type": "string",
+                    "x-fieldtype": "Attach Image"
+                  },
+                  "notes": {
+                    "type": "string",
+                    "x-fieldtype": "Small Text"
+                  },
+                  "address_contacts": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "address_html": {
+                    "type": "string",
+                    "x-fieldtype": "HTML"
+                  },
+                  "column_break_8": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "contact_html": {
+                    "type": "string",
+                    "x-fieldtype": "HTML"
+                  },
+                  "section_break_10": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  }
+                },
+                "required": [
+                  "short_name"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Manufacturer/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Manufacturer",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Manufacturer",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "short_name": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "full_name": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "website": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "country": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "logo": {
+                    "type": "string",
+                    "x-fieldtype": "Attach Image"
+                  },
+                  "notes": {
+                    "type": "string",
+                    "x-fieldtype": "Small Text"
+                  },
+                  "address_contacts": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "address_html": {
+                    "type": "string",
+                    "x-fieldtype": "HTML"
+                  },
+                  "column_break_8": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "contact_html": {
+                    "type": "string",
+                    "x-fieldtype": "HTML"
+                  },
+                  "section_break_10": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  }
+                },
+                "required": [
+                  "short_name"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Manufacturer",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

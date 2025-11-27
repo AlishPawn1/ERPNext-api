@@ -1,0 +1,258 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Support Search Source": {
+      "get": {
+        "summary": "List Support Search Source",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Support Search Source",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "source_name": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "source_type": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "api_sb": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "base_url": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "query_options_sb": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "query_route": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "cb_1": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "search_term_param_name": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "response_options_sb": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "response_result_key_path": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "post_route": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "post_route_key_list": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "response_post_cb": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "post_title_key": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "post_description_key": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "link_options_sb": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "source_doctype": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "result_title_field": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "result_preview_field": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "result_route_field": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  }
+                },
+                "required": [
+                  "source_type"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Support Search Source/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Support Search Source",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Support Search Source",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "source_name": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "source_type": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "api_sb": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "base_url": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "query_options_sb": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "query_route": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "cb_1": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "search_term_param_name": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "response_options_sb": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "response_result_key_path": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "post_route": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "post_route_key_list": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "response_post_cb": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "post_title_key": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "post_description_key": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "link_options_sb": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "source_doctype": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "result_title_field": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "result_preview_field": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "result_route_field": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  }
+                },
+                "required": [
+                  "source_type"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Support Search Source",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

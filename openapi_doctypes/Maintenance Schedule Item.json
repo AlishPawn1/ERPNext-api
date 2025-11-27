@@ -1,0 +1,232 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Maintenance Schedule Item": {
+      "get": {
+        "summary": "List Maintenance Schedule Item",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Maintenance Schedule Item",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "item_code": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "item_name": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "description": {
+                    "type": "string",
+                    "x-fieldtype": "Text Editor"
+                  },
+                  "schedule_details": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "start_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "end_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "periodicity": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "no_of_visits": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "sales_person": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "reference": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "serial_no": {
+                    "type": "string",
+                    "x-fieldtype": "Small Text"
+                  },
+                  "sales_order": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_4": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "column_break_10": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "column_break_ugqr": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "serial_and_batch_bundle": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  }
+                },
+                "required": [
+                  "item_code",
+                  "start_date",
+                  "end_date",
+                  "no_of_visits"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Maintenance Schedule Item/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Maintenance Schedule Item",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Maintenance Schedule Item",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "item_code": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "item_name": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "description": {
+                    "type": "string",
+                    "x-fieldtype": "Text Editor"
+                  },
+                  "schedule_details": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "start_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "end_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "periodicity": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "no_of_visits": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "sales_person": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "reference": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "serial_no": {
+                    "type": "string",
+                    "x-fieldtype": "Small Text"
+                  },
+                  "sales_order": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_4": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "column_break_10": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "column_break_ugqr": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "serial_and_batch_bundle": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  }
+                },
+                "required": [
+                  "item_code",
+                  "start_date",
+                  "end_date",
+                  "no_of_visits"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Maintenance Schedule Item",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

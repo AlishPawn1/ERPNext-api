@@ -1,0 +1,132 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Projects Settings": {
+      "get": {
+        "summary": "List Projects Settings",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Projects Settings",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "timesheet_sb": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "ignore_workstation_time_overlap": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "ignore_user_time_overlap": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "ignore_employee_time_overlap": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "fetch_timesheet_in_sales_invoice": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Projects Settings/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Projects Settings",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Projects Settings",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "timesheet_sb": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "ignore_workstation_time_overlap": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "ignore_user_time_overlap": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "ignore_employee_time_overlap": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "fetch_timesheet_in_sales_invoice": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Projects Settings",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,290 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Delivery Stop": {
+      "get": {
+        "summary": "List Delivery Stop",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Delivery Stop",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "customer": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "address": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "locked": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "column_break_6": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "customer_address": {
+                    "type": "string",
+                    "x-fieldtype": "Small Text"
+                  },
+                  "visited": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "order_information_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "delivery_note": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "cb_order": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "grand_total": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "section_break_7": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "contact": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "email_sent_to": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "column_break_7": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "customer_contact": {
+                    "type": "string",
+                    "x-fieldtype": "Small Text"
+                  },
+                  "section_break_9": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "distance": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "estimated_arrival": {
+                    "type": "string",
+                    "x-fieldtype": "Datetime"
+                  },
+                  "lat": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "column_break_19": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "uom": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "lng": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "more_information_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "details": {
+                    "type": "string",
+                    "x-fieldtype": "Text Editor"
+                  }
+                },
+                "required": [
+                  "address"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Delivery Stop/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Delivery Stop",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Delivery Stop",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "customer": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "address": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "locked": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "column_break_6": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "customer_address": {
+                    "type": "string",
+                    "x-fieldtype": "Small Text"
+                  },
+                  "visited": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "order_information_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "delivery_note": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "cb_order": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "grand_total": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "section_break_7": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "contact": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "email_sent_to": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "column_break_7": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "customer_contact": {
+                    "type": "string",
+                    "x-fieldtype": "Small Text"
+                  },
+                  "section_break_9": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "distance": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "estimated_arrival": {
+                    "type": "string",
+                    "x-fieldtype": "Datetime"
+                  },
+                  "lat": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "column_break_19": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "uom": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "lng": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "more_information_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "details": {
+                    "type": "string",
+                    "x-fieldtype": "Text Editor"
+                  }
+                },
+                "required": [
+                  "address"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Delivery Stop",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

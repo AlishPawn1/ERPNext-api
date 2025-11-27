@@ -1,0 +1,130 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Transaction Deletion Record Details": {
+      "get": {
+        "summary": "List Transaction Deletion Record Details",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Transaction Deletion Record Details",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "doctype_name": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "docfield_name": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "no_of_docs": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "done": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  }
+                },
+                "required": [
+                  "doctype_name"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Transaction Deletion Record Details/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Transaction Deletion Record Details",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Transaction Deletion Record Details",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "doctype_name": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "docfield_name": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "no_of_docs": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "done": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  }
+                },
+                "required": [
+                  "doctype_name"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Transaction Deletion Record Details",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

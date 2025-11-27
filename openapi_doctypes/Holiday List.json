@@ -1,0 +1,254 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Holiday List": {
+      "get": {
+        "summary": "List Holiday List",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Holiday List",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "holiday_list_name": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "from_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "to_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "column_break_4": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "total_holidays": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "add_weekly_holidays": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "weekly_off": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "get_weekly_off_dates": {
+                    "type": "string",
+                    "x-fieldtype": "Button"
+                  },
+                  "holidays_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "holidays": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "clear_table": {
+                    "type": "string",
+                    "x-fieldtype": "Button"
+                  },
+                  "section_break_9": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "color": {
+                    "type": "string",
+                    "x-fieldtype": "Color"
+                  },
+                  "country": {
+                    "type": "string",
+                    "x-fieldtype": "Autocomplete"
+                  },
+                  "subdivision": {
+                    "type": "string",
+                    "x-fieldtype": "Autocomplete"
+                  },
+                  "add_local_holidays": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "get_local_holidays": {
+                    "type": "string",
+                    "x-fieldtype": "Button"
+                  },
+                  "column_break_euok": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "is_half_day": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  }
+                },
+                "required": [
+                  "holiday_list_name",
+                  "from_date",
+                  "to_date"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Holiday List/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Holiday List",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Holiday List",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "holiday_list_name": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "from_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "to_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "column_break_4": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "total_holidays": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "add_weekly_holidays": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "weekly_off": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "get_weekly_off_dates": {
+                    "type": "string",
+                    "x-fieldtype": "Button"
+                  },
+                  "holidays_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "holidays": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "clear_table": {
+                    "type": "string",
+                    "x-fieldtype": "Button"
+                  },
+                  "section_break_9": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "color": {
+                    "type": "string",
+                    "x-fieldtype": "Color"
+                  },
+                  "country": {
+                    "type": "string",
+                    "x-fieldtype": "Autocomplete"
+                  },
+                  "subdivision": {
+                    "type": "string",
+                    "x-fieldtype": "Autocomplete"
+                  },
+                  "add_local_holidays": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "get_local_holidays": {
+                    "type": "string",
+                    "x-fieldtype": "Button"
+                  },
+                  "column_break_euok": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "is_half_day": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  }
+                },
+                "required": [
+                  "holiday_list_name",
+                  "from_date",
+                  "to_date"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Holiday List",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

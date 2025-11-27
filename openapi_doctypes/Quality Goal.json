@@ -1,0 +1,162 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Quality Goal": {
+      "get": {
+        "summary": "List Quality Goal",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Quality Goal",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "frequency": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "procedure": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "date": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "weekday": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "cb_00": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "sb_01": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "objectives": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "goal": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  }
+                },
+                "required": [
+                  "goal"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Quality Goal/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Quality Goal",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Quality Goal",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "frequency": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "procedure": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "date": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "weekday": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "cb_00": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "sb_01": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "objectives": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "goal": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  }
+                },
+                "required": [
+                  "goal"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Quality Goal",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

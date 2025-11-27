@@ -1,0 +1,220 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Shareholder": {
+      "get": {
+        "summary": "List Shareholder",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Shareholder",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "title": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "column_break_2": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "naming_series": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "section_break_2": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "folio_no": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "column_break_4": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "company": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "is_company": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "address_contacts": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "address_html": {
+                    "type": "string",
+                    "x-fieldtype": "HTML"
+                  },
+                  "column_break_9": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "contact_html": {
+                    "type": "string",
+                    "x-fieldtype": "HTML"
+                  },
+                  "section_break_3": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "share_balance": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "contact_list": {
+                    "type": "string",
+                    "x-fieldtype": "Code"
+                  }
+                },
+                "required": [
+                  "title",
+                  "company"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Shareholder/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Shareholder",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Shareholder",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "title": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "column_break_2": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "naming_series": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "section_break_2": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "folio_no": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "column_break_4": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "company": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "is_company": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "address_contacts": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "address_html": {
+                    "type": "string",
+                    "x-fieldtype": "HTML"
+                  },
+                  "column_break_9": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "contact_html": {
+                    "type": "string",
+                    "x-fieldtype": "HTML"
+                  },
+                  "section_break_3": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "share_balance": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "contact_list": {
+                    "type": "string",
+                    "x-fieldtype": "Code"
+                  }
+                },
+                "required": [
+                  "title",
+                  "company"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Shareholder",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

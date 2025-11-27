@@ -1,0 +1,360 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Payment Reconciliation": {
+      "get": {
+        "summary": "List Payment Reconciliation",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Payment Reconciliation",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "company": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "party_type": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "party": {
+                    "type": "string",
+                    "x-fieldtype": "Dynamic Link"
+                  },
+                  "receivable_payable_account": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "bank_cash_account": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "col_break1": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "sec_break1": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "payments": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "sec_break2": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "invoices": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "column_break_15": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "allocation": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "column_break_4": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "from_invoice_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "to_invoice_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "minimum_invoice_amount": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "invoice_limit": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "column_break_13": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "from_payment_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "to_payment_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "minimum_payment_amount": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "maximum_payment_amount": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "payment_limit": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "maximum_invoice_amount": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "column_break_11": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "cost_center": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "project": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "default_advance_account": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "invoice_name": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "payment_name": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "accounting_dimensions_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "dimension_col_break": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  }
+                },
+                "required": [
+                  "company",
+                  "party_type",
+                  "party",
+                  "receivable_payable_account"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Payment Reconciliation/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Payment Reconciliation",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Payment Reconciliation",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "company": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "party_type": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "party": {
+                    "type": "string",
+                    "x-fieldtype": "Dynamic Link"
+                  },
+                  "receivable_payable_account": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "bank_cash_account": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "col_break1": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "sec_break1": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "payments": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "sec_break2": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "invoices": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "column_break_15": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "allocation": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "column_break_4": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "from_invoice_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "to_invoice_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "minimum_invoice_amount": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "invoice_limit": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "column_break_13": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "from_payment_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "to_payment_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "minimum_payment_amount": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "maximum_payment_amount": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "payment_limit": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "maximum_invoice_amount": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "column_break_11": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "cost_center": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "project": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "default_advance_account": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "invoice_name": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "payment_name": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "accounting_dimensions_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "dimension_col_break": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  }
+                },
+                "required": [
+                  "company",
+                  "party_type",
+                  "party",
+                  "receivable_payable_account"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Payment Reconciliation",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

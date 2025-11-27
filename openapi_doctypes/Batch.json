@@ -1,0 +1,308 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Batch": {
+      "get": {
+        "summary": "List Batch",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Batch",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "disabled": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "batch_id": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "item": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "image": {
+                    "type": "string",
+                    "x-fieldtype": "Attach Image"
+                  },
+                  "parent_batch": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "manufacturing_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "column_break_3": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "expiry_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "source": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "supplier": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_9": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "reference_doctype": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "reference_name": {
+                    "type": "string",
+                    "x-fieldtype": "Dynamic Link"
+                  },
+                  "section_break_7": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "description": {
+                    "type": "string",
+                    "x-fieldtype": "Small Text"
+                  },
+                  "sb_disabled": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "sb_batch": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "item_name": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "batch_qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "stock_uom": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "manufacturing_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "qty_to_produce": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "column_break_23": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "produced_qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "column_break_24": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "use_batchwise_valuation": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  }
+                },
+                "required": [
+                  "batch_id",
+                  "item"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Batch/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Batch",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Batch",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "disabled": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "batch_id": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "item": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "image": {
+                    "type": "string",
+                    "x-fieldtype": "Attach Image"
+                  },
+                  "parent_batch": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "manufacturing_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "column_break_3": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "expiry_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "source": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "supplier": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_9": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "reference_doctype": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "reference_name": {
+                    "type": "string",
+                    "x-fieldtype": "Dynamic Link"
+                  },
+                  "section_break_7": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "description": {
+                    "type": "string",
+                    "x-fieldtype": "Small Text"
+                  },
+                  "sb_disabled": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "sb_batch": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "item_name": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "batch_qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "stock_uom": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "manufacturing_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "qty_to_produce": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "column_break_23": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "produced_qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "column_break_24": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "use_batchwise_valuation": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  }
+                },
+                "required": [
+                  "batch_id",
+                  "item"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Batch",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

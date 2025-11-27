@@ -1,0 +1,182 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Payment Gateway Account": {
+      "get": {
+        "summary": "List Payment Gateway Account",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Payment Gateway Account",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "payment_gateway": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "is_default": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "column_break_4": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "payment_account": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "currency": {
+                    "type": "string",
+                    "x-fieldtype": "Read Only"
+                  },
+                  "payment_request_message": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "message": {
+                    "type": "string",
+                    "x-fieldtype": "Small Text"
+                  },
+                  "message_examples": {
+                    "type": "string",
+                    "x-fieldtype": "HTML"
+                  },
+                  "payment_channel": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "company": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  }
+                },
+                "required": [
+                  "payment_gateway",
+                  "payment_account",
+                  "company"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Payment Gateway Account/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Payment Gateway Account",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Payment Gateway Account",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "payment_gateway": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "is_default": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "column_break_4": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "payment_account": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "currency": {
+                    "type": "string",
+                    "x-fieldtype": "Read Only"
+                  },
+                  "payment_request_message": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "message": {
+                    "type": "string",
+                    "x-fieldtype": "Small Text"
+                  },
+                  "message_examples": {
+                    "type": "string",
+                    "x-fieldtype": "HTML"
+                  },
+                  "payment_channel": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "company": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  }
+                },
+                "required": [
+                  "payment_gateway",
+                  "payment_account",
+                  "company"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Payment Gateway Account",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

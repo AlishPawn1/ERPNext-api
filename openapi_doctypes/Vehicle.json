@@ -1,0 +1,332 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Vehicle": {
+      "get": {
+        "summary": "List Vehicle",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Vehicle",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "license_plate": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "make": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "column_break_3": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "model": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "vehicle_details": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "last_odometer": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "acquisition_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "location": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "column_break_8": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "chassis_no": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "vehicle_value": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "employee": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "insurance_details": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "insurance_company": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "policy_no": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "column_break_15": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "start_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "end_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "additional_details": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "fuel_type": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "uom": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "carbon_check_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "column_break_21": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "color": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "wheels": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "doors": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "amended_from": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "company": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  }
+                },
+                "required": [
+                  "license_plate",
+                  "make",
+                  "model",
+                  "last_odometer",
+                  "fuel_type",
+                  "uom"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Vehicle/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Vehicle",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Vehicle",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "license_plate": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "make": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "column_break_3": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "model": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "vehicle_details": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "last_odometer": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "acquisition_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "location": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "column_break_8": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "chassis_no": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "vehicle_value": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "employee": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "insurance_details": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "insurance_company": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "policy_no": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "column_break_15": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "start_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "end_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "additional_details": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "fuel_type": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "uom": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "carbon_check_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "column_break_21": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "color": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "wheels": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "doors": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "amended_from": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "company": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  }
+                },
+                "required": [
+                  "license_plate",
+                  "make",
+                  "model",
+                  "last_odometer",
+                  "fuel_type",
+                  "uom"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Vehicle",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

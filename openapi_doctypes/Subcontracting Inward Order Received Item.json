@@ -1,0 +1,266 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Subcontracting Inward Order Received Item": {
+      "get": {
+        "summary": "List Subcontracting Inward Order Received Item",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Subcontracting Inward Order Received Item",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "main_item_code": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "rm_item_code": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_3": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "stock_uom": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_6": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "bom_detail_no": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "reference_name": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "section_break_13": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "required_qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "received_qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "column_break_16": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "consumed_qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "returned_qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "work_order_qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "is_customer_provided_item": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "warehouse": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "billed_qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "is_additional_item": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "section_break_yhve": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "rate": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  }
+                },
+                "required": [
+                  "main_item_code",
+                  "rm_item_code",
+                  "stock_uom",
+                  "reference_name",
+                  "is_customer_provided_item"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Subcontracting Inward Order Received Item/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Subcontracting Inward Order Received Item",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Subcontracting Inward Order Received Item",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "main_item_code": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "rm_item_code": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_3": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "stock_uom": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_6": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "bom_detail_no": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "reference_name": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "section_break_13": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "required_qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "received_qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "column_break_16": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "consumed_qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "returned_qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "work_order_qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "is_customer_provided_item": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "warehouse": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "billed_qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "is_additional_item": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "section_break_yhve": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "rate": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  }
+                },
+                "required": [
+                  "main_item_code",
+                  "rm_item_code",
+                  "stock_uom",
+                  "reference_name",
+                  "is_customer_provided_item"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Subcontracting Inward Order Received Item",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

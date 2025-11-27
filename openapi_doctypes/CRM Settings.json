@@ -1,0 +1,204 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/CRM Settings": {
+      "get": {
+        "summary": "List CRM Settings",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create CRM Settings",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "campaign_naming_by": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "column_break_9": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "default_valid_till": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "section_break_5": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "allow_lead_duplication_based_on_emails": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "auto_creation_of_contact": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "opportunity_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "close_opportunity_after_days": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "column_break_4": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "quotation_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "section_break_13": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "carry_forward_communication_and_comments": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "column_break_junk": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "update_timestamp_on_new_communication": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/CRM Settings/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get CRM Settings",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update CRM Settings",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "campaign_naming_by": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "column_break_9": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "default_valid_till": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "section_break_5": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "allow_lead_duplication_based_on_emails": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "auto_creation_of_contact": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "opportunity_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "close_opportunity_after_days": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "column_break_4": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "quotation_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "section_break_13": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "carry_forward_communication_and_comments": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "column_break_junk": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "update_timestamp_on_new_communication": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete CRM Settings",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

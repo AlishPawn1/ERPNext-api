@@ -1,0 +1,534 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Dunning": {
+      "get": {
+        "summary": "List Dunning",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Dunning",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "company": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "naming_series": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "customer_name": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "column_break_3": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "posting_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "section_break_6": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "dunning_type": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_8": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "dunning_fee": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "section_break_12": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_17": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "language": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "letter_head": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_22": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "amended_from": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "body_text": {
+                    "type": "string",
+                    "x-fieldtype": "Text Editor"
+                  },
+                  "closing_text": {
+                    "type": "string",
+                    "x-fieldtype": "Text Editor"
+                  },
+                  "posting_time": {
+                    "type": "string",
+                    "x-fieldtype": "Time"
+                  },
+                  "rate_of_interest": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "address_and_contact_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "address_display": {
+                    "type": "string",
+                    "x-fieldtype": "Text Editor"
+                  },
+                  "contact_display": {
+                    "type": "string",
+                    "x-fieldtype": "Small Text"
+                  },
+                  "contact_mobile": {
+                    "type": "string",
+                    "x-fieldtype": "Small Text"
+                  },
+                  "company_address_display": {
+                    "type": "string",
+                    "x-fieldtype": "Text Editor"
+                  },
+                  "contact_email": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "customer": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "grand_total": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "status": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "income_account": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "overdue_payments": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "section_break_28": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "total_interest": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "total_outstanding": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "customer_address": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "contact_person": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "dunning_amount": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "accounting_details_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "cost_center": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "printing_settings_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "section_break_32": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_33": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "spacer": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "column_break_16": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "company_address": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "section_break_9": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "currency": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_11": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "conversion_rate": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "base_dunning_amount": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "column_break_48": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "address_and_contact_tab": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "column_break_vodj": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "section_break_xban": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_lqmf": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  }
+                },
+                "required": [
+                  "company",
+                  "posting_date",
+                  "customer"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Dunning/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Dunning",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Dunning",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "company": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "naming_series": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "customer_name": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "column_break_3": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "posting_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "section_break_6": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "dunning_type": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_8": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "dunning_fee": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "section_break_12": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_17": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "language": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "letter_head": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_22": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "amended_from": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "body_text": {
+                    "type": "string",
+                    "x-fieldtype": "Text Editor"
+                  },
+                  "closing_text": {
+                    "type": "string",
+                    "x-fieldtype": "Text Editor"
+                  },
+                  "posting_time": {
+                    "type": "string",
+                    "x-fieldtype": "Time"
+                  },
+                  "rate_of_interest": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "address_and_contact_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "address_display": {
+                    "type": "string",
+                    "x-fieldtype": "Text Editor"
+                  },
+                  "contact_display": {
+                    "type": "string",
+                    "x-fieldtype": "Small Text"
+                  },
+                  "contact_mobile": {
+                    "type": "string",
+                    "x-fieldtype": "Small Text"
+                  },
+                  "company_address_display": {
+                    "type": "string",
+                    "x-fieldtype": "Text Editor"
+                  },
+                  "contact_email": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "customer": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "grand_total": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "status": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "income_account": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "overdue_payments": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "section_break_28": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "total_interest": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "total_outstanding": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "customer_address": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "contact_person": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "dunning_amount": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "accounting_details_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "cost_center": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "printing_settings_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "section_break_32": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_33": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "spacer": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "column_break_16": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "company_address": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "section_break_9": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "currency": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_11": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "conversion_rate": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "base_dunning_amount": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "column_break_48": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "address_and_contact_tab": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "column_break_vodj": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "section_break_xban": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_lqmf": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  }
+                },
+                "required": [
+                  "company",
+                  "posting_date",
+                  "customer"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Dunning",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

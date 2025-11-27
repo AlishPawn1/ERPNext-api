@@ -1,0 +1,260 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Call Log": {
+      "get": {
+        "summary": "List Call Log",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Call Log",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "id": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "from": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "to": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "status": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "duration": {
+                    "type": "string",
+                    "x-fieldtype": "Duration"
+                  },
+                  "recording_url": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "medium": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "type": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "recording_html": {
+                    "type": "string",
+                    "x-fieldtype": "HTML"
+                  },
+                  "section_break_19": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "links": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "column_break_4": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "summary": {
+                    "type": "string",
+                    "x-fieldtype": "Small Text"
+                  },
+                  "section_break_11": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "start_time": {
+                    "type": "string",
+                    "x-fieldtype": "Datetime"
+                  },
+                  "end_time": {
+                    "type": "string",
+                    "x-fieldtype": "Datetime"
+                  },
+                  "customer": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "call_details_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "employee_user_id": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "type_of_call": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "call_received_by": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Call Log/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Call Log",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Call Log",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "id": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "from": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "to": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "status": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "duration": {
+                    "type": "string",
+                    "x-fieldtype": "Duration"
+                  },
+                  "recording_url": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "medium": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "type": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "recording_html": {
+                    "type": "string",
+                    "x-fieldtype": "HTML"
+                  },
+                  "section_break_19": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "links": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "column_break_4": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "summary": {
+                    "type": "string",
+                    "x-fieldtype": "Small Text"
+                  },
+                  "section_break_11": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "start_time": {
+                    "type": "string",
+                    "x-fieldtype": "Datetime"
+                  },
+                  "end_time": {
+                    "type": "string",
+                    "x-fieldtype": "Datetime"
+                  },
+                  "customer": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "call_details_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "employee_user_id": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "type_of_call": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "call_received_by": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Call Log",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

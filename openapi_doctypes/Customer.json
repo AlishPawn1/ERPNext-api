@@ -1,0 +1,732 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Customer": {
+      "get": {
+        "summary": "List Customer",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Customer",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "basic_info": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "naming_series": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "salutation": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "customer_name": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "gender": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "customer_type": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "default_bank_account": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "lead_name": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "image": {
+                    "type": "string",
+                    "x-fieldtype": "Attach Image"
+                  },
+                  "column_break0": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "account_manager": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "customer_group": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "territory": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "tax_id": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "tax_category": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "disabled": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "is_internal_customer": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "represents_company": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "companies": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "default_currency": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "default_price_list": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_14": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "language": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "address_contacts": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "address_html": {
+                    "type": "string",
+                    "x-fieldtype": "HTML"
+                  },
+                  "website": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "column_break1": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "contact_html": {
+                    "type": "string",
+                    "x-fieldtype": "HTML"
+                  },
+                  "primary_address_and_contact_detail": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "customer_primary_contact": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "mobile_no": {
+                    "type": "string",
+                    "x-fieldtype": "Read Only"
+                  },
+                  "email_id": {
+                    "type": "string",
+                    "x-fieldtype": "Read Only"
+                  },
+                  "column_break_26": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "customer_primary_address": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "primary_address": {
+                    "type": "string",
+                    "x-fieldtype": "Text"
+                  },
+                  "default_receivable_accounts": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "accounts": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "credit_limit_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "payment_terms": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "more_info": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "customer_details": {
+                    "type": "string",
+                    "x-fieldtype": "Text"
+                  },
+                  "column_break_45": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "market_segment": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "industry": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "is_frozen": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "loyalty_program": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "loyalty_program_tier": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "default_sales_partner": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "default_commission_rate": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "sales_team_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "sales_team": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "customer_pos_id": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "credit_limits": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "so_required": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "dn_required": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "tax_withholding_category": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "opportunity_name": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "contact_and_address_tab": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "defaults_tab": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "settings_tab": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "sales_team_tab": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "column_break_66": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "column_break_21": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "dashboard_tab": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "column_break_53": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "loyalty_points_tab": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "taxation_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "accounting_tab": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "tax_tab": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "internal_customer_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_70": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "column_break_54": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "portal_users_tab": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "portal_users": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "column_break_nwor": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "prospect_name": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "first_name": {
+                    "type": "string",
+                    "x-fieldtype": "Read Only"
+                  },
+                  "last_name": {
+                    "type": "string",
+                    "x-fieldtype": "Read Only"
+                  },
+                  "supplier_numbers": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  }
+                },
+                "required": [
+                  "customer_name",
+                  "customer_type"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Customer/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Customer",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Customer",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "basic_info": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "naming_series": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "salutation": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "customer_name": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "gender": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "customer_type": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "default_bank_account": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "lead_name": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "image": {
+                    "type": "string",
+                    "x-fieldtype": "Attach Image"
+                  },
+                  "column_break0": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "account_manager": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "customer_group": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "territory": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "tax_id": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "tax_category": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "disabled": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "is_internal_customer": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "represents_company": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "companies": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "default_currency": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "default_price_list": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_14": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "language": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "address_contacts": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "address_html": {
+                    "type": "string",
+                    "x-fieldtype": "HTML"
+                  },
+                  "website": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "column_break1": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "contact_html": {
+                    "type": "string",
+                    "x-fieldtype": "HTML"
+                  },
+                  "primary_address_and_contact_detail": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "customer_primary_contact": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "mobile_no": {
+                    "type": "string",
+                    "x-fieldtype": "Read Only"
+                  },
+                  "email_id": {
+                    "type": "string",
+                    "x-fieldtype": "Read Only"
+                  },
+                  "column_break_26": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "customer_primary_address": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "primary_address": {
+                    "type": "string",
+                    "x-fieldtype": "Text"
+                  },
+                  "default_receivable_accounts": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "accounts": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "credit_limit_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "payment_terms": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "more_info": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "customer_details": {
+                    "type": "string",
+                    "x-fieldtype": "Text"
+                  },
+                  "column_break_45": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "market_segment": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "industry": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "is_frozen": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "loyalty_program": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "loyalty_program_tier": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "default_sales_partner": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "default_commission_rate": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "sales_team_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "sales_team": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "customer_pos_id": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "credit_limits": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "so_required": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "dn_required": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "tax_withholding_category": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "opportunity_name": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "contact_and_address_tab": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "defaults_tab": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "settings_tab": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "sales_team_tab": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "column_break_66": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "column_break_21": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "dashboard_tab": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "column_break_53": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "loyalty_points_tab": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "taxation_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "accounting_tab": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "tax_tab": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "internal_customer_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_70": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "column_break_54": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "portal_users_tab": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "portal_users": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "column_break_nwor": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "prospect_name": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "first_name": {
+                    "type": "string",
+                    "x-fieldtype": "Read Only"
+                  },
+                  "last_name": {
+                    "type": "string",
+                    "x-fieldtype": "Read Only"
+                  },
+                  "supplier_numbers": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  }
+                },
+                "required": [
+                  "customer_name",
+                  "customer_type"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Customer",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

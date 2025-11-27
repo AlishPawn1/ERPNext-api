@@ -1,0 +1,140 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Unreconcile Payment": {
+      "get": {
+        "summary": "List Unreconcile Payment",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Unreconcile Payment",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "amended_from": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "company": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "voucher_type": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "voucher_no": {
+                    "type": "string",
+                    "x-fieldtype": "Dynamic Link"
+                  },
+                  "get_allocations": {
+                    "type": "string",
+                    "x-fieldtype": "Button"
+                  },
+                  "allocations": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Unreconcile Payment/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Unreconcile Payment",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Unreconcile Payment",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "amended_from": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "company": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "voucher_type": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "voucher_no": {
+                    "type": "string",
+                    "x-fieldtype": "Dynamic Link"
+                  },
+                  "get_allocations": {
+                    "type": "string",
+                    "x-fieldtype": "Button"
+                  },
+                  "allocations": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Unreconcile Payment",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

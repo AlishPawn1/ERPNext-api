@@ -1,0 +1,340 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Workstation": {
+      "get": {
+        "summary": "List Workstation",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Workstation",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "workstation_name": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "description": {
+                    "type": "string",
+                    "x-fieldtype": "Text"
+                  },
+                  "over_heads": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "hour_rate": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "working_hours_section": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "working_hours": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "holiday_list": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "production_capacity": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "column_break_3": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "workstaion_description": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "workstation_type": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "section_break_11": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "plant_floor": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "workstation_status_tab": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "illustration_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_etmc": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "status": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "column_break_glcv": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "on_status_image": {
+                    "type": "string",
+                    "x-fieldtype": "Attach Image"
+                  },
+                  "off_status_image": {
+                    "type": "string",
+                    "x-fieldtype": "Attach Image"
+                  },
+                  "warehouse": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "total_working_hours": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "dashboard_tab": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "details_tab": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "connections_tab": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "workstation_dashboard": {
+                    "type": "string",
+                    "x-fieldtype": "HTML"
+                  },
+                  "section_break_mqqv": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "disabled": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "section_break_auzm": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "workstation_costs": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  }
+                },
+                "required": [
+                  "workstation_name",
+                  "production_capacity"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Workstation/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Workstation",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Workstation",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "workstation_name": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "description": {
+                    "type": "string",
+                    "x-fieldtype": "Text"
+                  },
+                  "over_heads": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "hour_rate": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "working_hours_section": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "working_hours": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "holiday_list": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "production_capacity": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "column_break_3": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "workstaion_description": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "workstation_type": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "section_break_11": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "plant_floor": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "workstation_status_tab": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "illustration_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_etmc": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "status": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "column_break_glcv": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "on_status_image": {
+                    "type": "string",
+                    "x-fieldtype": "Attach Image"
+                  },
+                  "off_status_image": {
+                    "type": "string",
+                    "x-fieldtype": "Attach Image"
+                  },
+                  "warehouse": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "total_working_hours": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "dashboard_tab": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "details_tab": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "connections_tab": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "workstation_dashboard": {
+                    "type": "string",
+                    "x-fieldtype": "HTML"
+                  },
+                  "section_break_mqqv": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "disabled": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "section_break_auzm": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "workstation_costs": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  }
+                },
+                "required": [
+                  "workstation_name",
+                  "production_capacity"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Workstation",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

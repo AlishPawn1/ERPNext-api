@@ -1,0 +1,156 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Stock Reposting Settings": {
+      "get": {
+        "summary": "List Stock Reposting Settings",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Stock Reposting Settings",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "scheduling_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "start_time": {
+                    "type": "string",
+                    "x-fieldtype": "Time"
+                  },
+                  "end_time": {
+                    "type": "string",
+                    "x-fieldtype": "Time"
+                  },
+                  "limits_dont_apply_on": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "limit_reposting_timeslot": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "item_based_reposting": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "notify_reposting_error_to_role": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "errors_notification_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Stock Reposting Settings/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Stock Reposting Settings",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Stock Reposting Settings",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "scheduling_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "start_time": {
+                    "type": "string",
+                    "x-fieldtype": "Time"
+                  },
+                  "end_time": {
+                    "type": "string",
+                    "x-fieldtype": "Time"
+                  },
+                  "limits_dont_apply_on": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "limit_reposting_timeslot": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "item_based_reposting": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "notify_reposting_error_to_role": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "errors_notification_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Stock Reposting Settings",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

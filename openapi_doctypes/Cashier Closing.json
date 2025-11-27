@@ -1,0 +1,198 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Cashier Closing": {
+      "get": {
+        "summary": "List Cashier Closing",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Cashier Closing",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "naming_series": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "user": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "from_time": {
+                    "type": "string",
+                    "x-fieldtype": "Time"
+                  },
+                  "time": {
+                    "type": "string",
+                    "x-fieldtype": "Time"
+                  },
+                  "expense": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "custody": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "returns": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "outstanding_amount": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "payments": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "net_amount": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "amended_from": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  }
+                },
+                "required": [
+                  "user",
+                  "from_time",
+                  "time"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Cashier Closing/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Cashier Closing",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Cashier Closing",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "naming_series": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "user": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "from_time": {
+                    "type": "string",
+                    "x-fieldtype": "Time"
+                  },
+                  "time": {
+                    "type": "string",
+                    "x-fieldtype": "Time"
+                  },
+                  "expense": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "custody": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "returns": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "outstanding_amount": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "payments": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "net_amount": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "amended_from": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  }
+                },
+                "required": [
+                  "user",
+                  "from_time",
+                  "time"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Cashier Closing",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,342 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Bank Guarantee": {
+      "get": {
+        "summary": "List Bank Guarantee",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Bank Guarantee",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "bg_type": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "reference_doctype": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "reference_docname": {
+                    "type": "string",
+                    "x-fieldtype": "Dynamic Link"
+                  },
+                  "customer": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "supplier": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "project": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_6": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "amount": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "start_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "validity": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "end_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "bank_account_info": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "bank": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "bank_account": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "account": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "bank_account_no": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "column_break_17": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "iban": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "branch_code": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "swift_number": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "section_break_14": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "more_information": {
+                    "type": "string",
+                    "x-fieldtype": "Text Editor"
+                  },
+                  "margin_details": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "bank_guarantee_number": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "name_of_beneficiary": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "column_break_19": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "margin_money": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "charges": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "fixed_deposit_number": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "amended_from": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  }
+                },
+                "required": [
+                  "bg_type",
+                  "amount",
+                  "start_date"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Bank Guarantee/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Bank Guarantee",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Bank Guarantee",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "bg_type": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "reference_doctype": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "reference_docname": {
+                    "type": "string",
+                    "x-fieldtype": "Dynamic Link"
+                  },
+                  "customer": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "supplier": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "project": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_6": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "amount": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "start_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "validity": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "end_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "bank_account_info": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "bank": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "bank_account": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "account": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "bank_account_no": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "column_break_17": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "iban": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "branch_code": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "swift_number": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "section_break_14": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "more_information": {
+                    "type": "string",
+                    "x-fieldtype": "Text Editor"
+                  },
+                  "margin_details": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "bank_guarantee_number": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "name_of_beneficiary": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "column_break_19": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "margin_money": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "charges": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "fixed_deposit_number": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "amended_from": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  }
+                },
+                "required": [
+                  "bg_type",
+                  "amount",
+                  "start_date"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Bank Guarantee",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

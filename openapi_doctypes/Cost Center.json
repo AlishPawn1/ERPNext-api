@@ -1,0 +1,190 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Cost Center": {
+      "get": {
+        "summary": "List Cost Center",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Cost Center",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "sb0": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "cost_center_name": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "cost_center_number": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "parent_cost_center": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "company": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "cb0": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "is_group": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "lft": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "rgt": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "old_parent": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "disabled": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  }
+                },
+                "required": [
+                  "cost_center_name",
+                  "parent_cost_center",
+                  "company"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Cost Center/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Cost Center",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Cost Center",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "sb0": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "cost_center_name": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "cost_center_number": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "parent_cost_center": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "company": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "cb0": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "is_group": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "lft": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "rgt": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "old_parent": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "disabled": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  }
+                },
+                "required": [
+                  "cost_center_name",
+                  "parent_cost_center",
+                  "company"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Cost Center",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

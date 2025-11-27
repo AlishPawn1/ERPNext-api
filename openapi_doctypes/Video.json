@@ -1,0 +1,232 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Video": {
+      "get": {
+        "summary": "List Video",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Video",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "title": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "provider": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "url": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "column_break_4": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "publish_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "duration": {
+                    "type": "string",
+                    "x-fieldtype": "Duration"
+                  },
+                  "section_break_7": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "description": {
+                    "type": "string",
+                    "x-fieldtype": "Text Editor"
+                  },
+                  "like_count": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "view_count": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "col_break": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "dislike_count": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "comment_count": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "image": {
+                    "type": "string",
+                    "x-fieldtype": "Attach Image"
+                  },
+                  "youtube_tracking_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "youtube_video_id": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  }
+                },
+                "required": [
+                  "title",
+                  "provider",
+                  "url",
+                  "description"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Video/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Video",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Video",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "title": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "provider": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "url": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "column_break_4": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "publish_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "duration": {
+                    "type": "string",
+                    "x-fieldtype": "Duration"
+                  },
+                  "section_break_7": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "description": {
+                    "type": "string",
+                    "x-fieldtype": "Text Editor"
+                  },
+                  "like_count": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "view_count": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "col_break": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "dislike_count": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "comment_count": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "image": {
+                    "type": "string",
+                    "x-fieldtype": "Attach Image"
+                  },
+                  "youtube_tracking_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "youtube_video_id": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  }
+                },
+                "required": [
+                  "title",
+                  "provider",
+                  "url",
+                  "description"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Video",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

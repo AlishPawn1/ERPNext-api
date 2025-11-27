@@ -1,0 +1,364 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Stock Reservation Entry": {
+      "get": {
+        "summary": "List Stock Reservation Entry",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Stock Reservation Entry",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "item_code": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "warehouse": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "voucher_type": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "voucher_no": {
+                    "type": "string",
+                    "x-fieldtype": "Dynamic Link"
+                  },
+                  "voucher_detail_no": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "stock_uom": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "project": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "company": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "reserved_qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "status": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "delivered_qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "amended_from": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "available_qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "voucher_qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "column_break_elik": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "section_break_xt4m": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_o6ex": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "section_break_3vb3": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "column_break_jbyr": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "has_serial_no": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "has_batch_no": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "sb_entries": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "serial_and_batch_reservation_section": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "reservation_based_on": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "column_break_7dxj": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "column_break_grdt": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "from_voucher_type": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "from_voucher_detail_no": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "from_voucher_no": {
+                    "type": "string",
+                    "x-fieldtype": "Dynamic Link"
+                  },
+                  "production_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_qdwj": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "consumed_qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "item_information_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "transferred_qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Stock Reservation Entry/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Stock Reservation Entry",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Stock Reservation Entry",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "item_code": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "warehouse": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "voucher_type": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "voucher_no": {
+                    "type": "string",
+                    "x-fieldtype": "Dynamic Link"
+                  },
+                  "voucher_detail_no": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "stock_uom": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "project": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "company": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "reserved_qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "status": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "delivered_qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "amended_from": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "available_qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "voucher_qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "column_break_elik": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "section_break_xt4m": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_o6ex": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "section_break_3vb3": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "column_break_jbyr": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "has_serial_no": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "has_batch_no": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "sb_entries": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "serial_and_batch_reservation_section": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "reservation_based_on": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "column_break_7dxj": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "column_break_grdt": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "from_voucher_type": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "from_voucher_detail_no": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "from_voucher_no": {
+                    "type": "string",
+                    "x-fieldtype": "Dynamic Link"
+                  },
+                  "production_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_qdwj": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "consumed_qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "item_information_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "transferred_qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Stock Reservation Entry",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

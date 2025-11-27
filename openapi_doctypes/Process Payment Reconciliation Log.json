@@ -1,0 +1,202 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Process Payment Reconciliation Log": {
+      "get": {
+        "summary": "List Process Payment Reconciliation Log",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Process Payment Reconciliation Log",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "allocations": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "reconciled": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "total_allocations": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "allocated": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "reconciled_entries": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "tasks_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "allocations_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_yhin": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "section_break_4ywv": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "error_log": {
+                    "type": "string",
+                    "x-fieldtype": "Long Text"
+                  },
+                  "process_pr": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "section_break_fvdw": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "status": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  }
+                },
+                "required": [
+                  "process_pr"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Process Payment Reconciliation Log/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Process Payment Reconciliation Log",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Process Payment Reconciliation Log",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "allocations": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "reconciled": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "total_allocations": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "allocated": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "reconciled_entries": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "tasks_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "allocations_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_yhin": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "section_break_4ywv": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "error_log": {
+                    "type": "string",
+                    "x-fieldtype": "Long Text"
+                  },
+                  "process_pr": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "section_break_fvdw": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "status": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  }
+                },
+                "required": [
+                  "process_pr"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Process Payment Reconciliation Log",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

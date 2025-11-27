@@ -1,0 +1,558 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Process Statement Of Accounts": {
+      "get": {
+        "summary": "List Process Statement Of Accounts",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Process Statement Of Accounts",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "frequency": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "company": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "from_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "to_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "cost_center": {
+                    "type": "string",
+                    "x-fieldtype": "Table MultiSelect"
+                  },
+                  "project": {
+                    "type": "string",
+                    "x-fieldtype": "Table MultiSelect"
+                  },
+                  "section_break_3": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_6": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "section_break_11": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_14": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "column_break_17": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "customer_collection": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "collection_name": {
+                    "type": "string",
+                    "x-fieldtype": "Dynamic Link"
+                  },
+                  "section_break_1": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "account": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "finance_book": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "preferences": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "orientation": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "start_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "currency": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "include_ageing": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "ageing_based_on": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "enable_auto_email": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "section_break_14": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "section_break_18": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_21": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "fetch_customers": {
+                    "type": "string",
+                    "x-fieldtype": "Button"
+                  },
+                  "primary_mandatory": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "cc_to": {
+                    "type": "string",
+                    "x-fieldtype": "Table MultiSelect"
+                  },
+                  "filter_duration": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "customers": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "column_break_28": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "section_break_30": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "section_break_33": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "help_text": {
+                    "type": "string",
+                    "x-fieldtype": "HTML"
+                  },
+                  "subject": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "body": {
+                    "type": "string",
+                    "x-fieldtype": "Text Editor"
+                  },
+                  "letter_head": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "terms_and_conditions": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "include_break": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "show_net_values_in_party_account": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "sender": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_ocfq": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "report": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "posting_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "payment_terms_template": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "sales_partner": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "sales_person": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "territory": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "based_on_payment_terms": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "pdf_name": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "ignore_exchange_rate_revaluation_journals": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "ignore_cr_dr_notes": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "show_remarks": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "categorize_by": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "show_future_payments": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "print_format": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  }
+                },
+                "required": [
+                  "company",
+                  "customers",
+                  "report"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Process Statement Of Accounts/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Process Statement Of Accounts",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Process Statement Of Accounts",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "frequency": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "company": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "from_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "to_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "cost_center": {
+                    "type": "string",
+                    "x-fieldtype": "Table MultiSelect"
+                  },
+                  "project": {
+                    "type": "string",
+                    "x-fieldtype": "Table MultiSelect"
+                  },
+                  "section_break_3": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_6": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "section_break_11": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_14": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "column_break_17": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "customer_collection": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "collection_name": {
+                    "type": "string",
+                    "x-fieldtype": "Dynamic Link"
+                  },
+                  "section_break_1": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "account": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "finance_book": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "preferences": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "orientation": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "start_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "currency": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "include_ageing": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "ageing_based_on": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "enable_auto_email": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "section_break_14": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "section_break_18": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_21": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "fetch_customers": {
+                    "type": "string",
+                    "x-fieldtype": "Button"
+                  },
+                  "primary_mandatory": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "cc_to": {
+                    "type": "string",
+                    "x-fieldtype": "Table MultiSelect"
+                  },
+                  "filter_duration": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "customers": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "column_break_28": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "section_break_30": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "section_break_33": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "help_text": {
+                    "type": "string",
+                    "x-fieldtype": "HTML"
+                  },
+                  "subject": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "body": {
+                    "type": "string",
+                    "x-fieldtype": "Text Editor"
+                  },
+                  "letter_head": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "terms_and_conditions": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "include_break": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "show_net_values_in_party_account": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "sender": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_ocfq": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "report": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "posting_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "payment_terms_template": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "sales_partner": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "sales_person": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "territory": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "based_on_payment_terms": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "pdf_name": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "ignore_exchange_rate_revaluation_journals": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "ignore_cr_dr_notes": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "show_remarks": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "categorize_by": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "show_future_payments": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "print_format": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  }
+                },
+                "required": [
+                  "company",
+                  "customers",
+                  "report"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Process Statement Of Accounts",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

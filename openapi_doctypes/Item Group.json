@@ -1,0 +1,202 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Item Group": {
+      "get": {
+        "summary": "List Item Group",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Item Group",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "gs": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "item_group_name": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "parent_item_group": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "is_group": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "image": {
+                    "type": "string",
+                    "x-fieldtype": "Attach Image"
+                  },
+                  "column_break_5": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "defaults": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "item_group_defaults": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "sec_break_taxes": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "taxes": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "lft": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "rgt": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "old_parent": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  }
+                },
+                "required": [
+                  "item_group_name"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Item Group/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Item Group",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Item Group",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "gs": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "item_group_name": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "parent_item_group": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "is_group": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "image": {
+                    "type": "string",
+                    "x-fieldtype": "Attach Image"
+                  },
+                  "column_break_5": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "defaults": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "item_group_defaults": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "sec_break_taxes": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "taxes": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "lft": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "rgt": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "old_parent": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  }
+                },
+                "required": [
+                  "item_group_name"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Item Group",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

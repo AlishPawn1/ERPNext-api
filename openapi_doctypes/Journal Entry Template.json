@@ -1,0 +1,184 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Journal Entry Template": {
+      "get": {
+        "summary": "List Journal Entry Template",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Journal Entry Template",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "section_break_1": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "voucher_type": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "company": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_3": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "is_opening": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "accounts": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "naming_series": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "template_title": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "section_break_3": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "multi_currency": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  }
+                },
+                "required": [
+                  "voucher_type",
+                  "company",
+                  "naming_series",
+                  "template_title"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Journal Entry Template/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Journal Entry Template",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Journal Entry Template",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "section_break_1": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "voucher_type": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "company": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_3": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "is_opening": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "accounts": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "naming_series": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "template_title": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "section_break_3": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "multi_currency": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  }
+                },
+                "required": [
+                  "voucher_type",
+                  "company",
+                  "naming_series",
+                  "template_title"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Journal Entry Template",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,302 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Sales Partner": {
+      "get": {
+        "summary": "List Sales Partner",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Sales Partner",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "partner_name": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "partner_type": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "territory": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break0": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "commission_rate": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "address_contacts": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "address_desc": {
+                    "type": "string",
+                    "x-fieldtype": "HTML"
+                  },
+                  "address_html": {
+                    "type": "string",
+                    "x-fieldtype": "HTML"
+                  },
+                  "column_break1": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "contact_desc": {
+                    "type": "string",
+                    "x-fieldtype": "HTML"
+                  },
+                  "contact_html": {
+                    "type": "string",
+                    "x-fieldtype": "HTML"
+                  },
+                  "partner_target_details_section_break": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "targets": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "website": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "show_in_website": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "column_break_16": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "referral_code": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "section_break_17": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "route": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "column_break_20": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "logo": {
+                    "type": "string",
+                    "x-fieldtype": "Attach"
+                  },
+                  "partner_website": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "section_break_22": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "introduction": {
+                    "type": "string",
+                    "x-fieldtype": "Text"
+                  },
+                  "description": {
+                    "type": "string",
+                    "x-fieldtype": "Text Editor"
+                  }
+                },
+                "required": [
+                  "partner_name",
+                  "territory",
+                  "commission_rate"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Sales Partner/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Sales Partner",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Sales Partner",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "partner_name": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "partner_type": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "territory": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break0": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "commission_rate": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "address_contacts": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "address_desc": {
+                    "type": "string",
+                    "x-fieldtype": "HTML"
+                  },
+                  "address_html": {
+                    "type": "string",
+                    "x-fieldtype": "HTML"
+                  },
+                  "column_break1": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "contact_desc": {
+                    "type": "string",
+                    "x-fieldtype": "HTML"
+                  },
+                  "contact_html": {
+                    "type": "string",
+                    "x-fieldtype": "HTML"
+                  },
+                  "partner_target_details_section_break": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "targets": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "website": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "show_in_website": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "column_break_16": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "referral_code": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "section_break_17": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "route": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "column_break_20": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "logo": {
+                    "type": "string",
+                    "x-fieldtype": "Attach"
+                  },
+                  "partner_website": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "section_break_22": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "introduction": {
+                    "type": "string",
+                    "x-fieldtype": "Text"
+                  },
+                  "description": {
+                    "type": "string",
+                    "x-fieldtype": "Text Editor"
+                  }
+                },
+                "required": [
+                  "partner_name",
+                  "territory",
+                  "commission_rate"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Sales Partner",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

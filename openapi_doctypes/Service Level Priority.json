@@ -1,0 +1,156 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Service Level Priority": {
+      "get": {
+        "summary": "List Service Level Priority",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Service Level Priority",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "priority": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "sb_00": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "resolution_time": {
+                    "type": "string",
+                    "x-fieldtype": "Duration"
+                  },
+                  "cb_00": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "cb_01": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "default_priority": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "response_time": {
+                    "type": "string",
+                    "x-fieldtype": "Duration"
+                  }
+                },
+                "required": [
+                  "priority",
+                  "response_time"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Service Level Priority/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Service Level Priority",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Service Level Priority",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "priority": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "sb_00": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "resolution_time": {
+                    "type": "string",
+                    "x-fieldtype": "Duration"
+                  },
+                  "cb_00": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "cb_01": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "default_priority": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "response_time": {
+                    "type": "string",
+                    "x-fieldtype": "Duration"
+                  }
+                },
+                "required": [
+                  "priority",
+                  "response_time"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Service Level Priority",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

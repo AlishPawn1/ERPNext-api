@@ -1,0 +1,212 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Sales Invoice Timesheet": {
+      "get": {
+        "summary": "List Sales Invoice Timesheet",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Sales Invoice Timesheet",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "time_sheet": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "billing_hours": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "billing_amount": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "timesheet_detail": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "activity_type": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "description": {
+                    "type": "string",
+                    "x-fieldtype": "Small Text"
+                  },
+                  "from_time": {
+                    "type": "string",
+                    "x-fieldtype": "Datetime"
+                  },
+                  "to_time": {
+                    "type": "string",
+                    "x-fieldtype": "Datetime"
+                  },
+                  "section_break_3": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_5": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "section_break_7": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_9": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "section_break_11": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "project_name": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "column_break_13": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Sales Invoice Timesheet/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Sales Invoice Timesheet",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Sales Invoice Timesheet",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "time_sheet": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "billing_hours": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "billing_amount": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "timesheet_detail": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "activity_type": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "description": {
+                    "type": "string",
+                    "x-fieldtype": "Small Text"
+                  },
+                  "from_time": {
+                    "type": "string",
+                    "x-fieldtype": "Datetime"
+                  },
+                  "to_time": {
+                    "type": "string",
+                    "x-fieldtype": "Datetime"
+                  },
+                  "section_break_3": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_5": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "section_break_7": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_9": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "section_break_11": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "project_name": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "column_break_13": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Sales Invoice Timesheet",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

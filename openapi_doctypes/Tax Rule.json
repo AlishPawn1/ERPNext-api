@@ -1,0 +1,348 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Tax Rule": {
+      "get": {
+        "summary": "List Tax Rule",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Tax Rule",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "tax_type": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "use_for_shopping_cart": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "column_break_1": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "sales_tax_template": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "purchase_tax_template": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "filters": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "customer": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "supplier": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "item": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "billing_city": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "billing_county": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "billing_state": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "billing_zipcode": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "billing_country": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "tax_category": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_2": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "customer_group": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "supplier_group": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "item_group": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "shipping_city": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "shipping_county": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "shipping_state": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "shipping_zipcode": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "shipping_country": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "section_break_4": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "from_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "column_break_7": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "to_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "section_break_6": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "priority": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "column_break_20": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "company": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Tax Rule/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Tax Rule",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Tax Rule",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "tax_type": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "use_for_shopping_cart": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "column_break_1": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "sales_tax_template": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "purchase_tax_template": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "filters": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "customer": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "supplier": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "item": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "billing_city": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "billing_county": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "billing_state": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "billing_zipcode": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "billing_country": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "tax_category": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_2": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "customer_group": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "supplier_group": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "item_group": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "shipping_city": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "shipping_county": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "shipping_state": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "shipping_zipcode": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "shipping_country": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "section_break_4": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "from_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "column_break_7": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "to_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "section_break_6": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "priority": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "column_break_20": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "company": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Tax Rule",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

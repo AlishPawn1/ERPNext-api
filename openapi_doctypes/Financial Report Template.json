@@ -1,0 +1,154 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Financial Report Template": {
+      "get": {
+        "summary": "List Financial Report Template",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Financial Report Template",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "template_name": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "report_type": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "module": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_lvnq": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "section_break_fvlw": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "rows": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "disabled": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  }
+                },
+                "required": [
+                  "template_name"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Financial Report Template/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Financial Report Template",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Financial Report Template",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "template_name": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "report_type": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "module": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_lvnq": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "section_break_fvlw": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "rows": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "disabled": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  }
+                },
+                "required": [
+                  "template_name"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Financial Report Template",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

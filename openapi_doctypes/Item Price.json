@@ -1,0 +1,320 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Item Price": {
+      "get": {
+        "summary": "List Item Price",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Item Price",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "item_code": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "uom": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "packing_unit": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "column_break_17": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "item_name": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "brand": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "item_description": {
+                    "type": "string",
+                    "x-fieldtype": "Text"
+                  },
+                  "price_list_details": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "price_list": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "customer": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "supplier": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_3": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "buying": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "selling": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "item_details": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "currency": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "col_br_1": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "price_list_rate": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "section_break_15": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "valid_from": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "lead_time_days": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "column_break_18": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "valid_upto": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "section_break_24": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "note": {
+                    "type": "string",
+                    "x-fieldtype": "Text"
+                  },
+                  "reference": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "batch_no": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  }
+                },
+                "required": [
+                  "item_code",
+                  "uom",
+                  "price_list",
+                  "price_list_rate"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Item Price/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Item Price",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Item Price",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "item_code": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "uom": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "packing_unit": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "column_break_17": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "item_name": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "brand": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "item_description": {
+                    "type": "string",
+                    "x-fieldtype": "Text"
+                  },
+                  "price_list_details": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "price_list": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "customer": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "supplier": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_3": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "buying": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "selling": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "item_details": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "currency": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "col_br_1": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "price_list_rate": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "section_break_15": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "valid_from": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "lead_time_days": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "column_break_18": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "valid_upto": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "section_break_24": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "note": {
+                    "type": "string",
+                    "x-fieldtype": "Text"
+                  },
+                  "reference": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "batch_no": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  }
+                },
+                "required": [
+                  "item_code",
+                  "uom",
+                  "price_list",
+                  "price_list_rate"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Item Price",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,206 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Appointment Booking Settings": {
+      "get": {
+        "summary": "List Appointment Booking Settings",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Appointment Booking Settings",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "availability_of_slots": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "number_of_agents": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "holiday_list": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "appointment_duration": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "email_reminders": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "advance_booking_days": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "agent_list": {
+                    "type": "string",
+                    "x-fieldtype": "Table MultiSelect"
+                  },
+                  "enable_scheduling": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "agent_detail_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "appointment_details_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "success_details": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "success_redirect_url": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  }
+                },
+                "required": [
+                  "availability_of_slots",
+                  "number_of_agents",
+                  "holiday_list",
+                  "appointment_duration",
+                  "advance_booking_days",
+                  "agent_list",
+                  "enable_scheduling"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Appointment Booking Settings/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Appointment Booking Settings",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Appointment Booking Settings",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "availability_of_slots": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "number_of_agents": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "holiday_list": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "appointment_duration": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "email_reminders": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "advance_booking_days": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "agent_list": {
+                    "type": "string",
+                    "x-fieldtype": "Table MultiSelect"
+                  },
+                  "enable_scheduling": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "agent_detail_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "appointment_details_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "success_details": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "success_redirect_url": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  }
+                },
+                "required": [
+                  "availability_of_slots",
+                  "number_of_agents",
+                  "holiday_list",
+                  "appointment_duration",
+                  "advance_booking_days",
+                  "agent_list",
+                  "enable_scheduling"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Appointment Booking Settings",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

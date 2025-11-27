@@ -1,0 +1,164 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Bank Clearance Detail": {
+      "get": {
+        "summary": "List Bank Clearance Detail",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Bank Clearance Detail",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "payment_document": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "payment_entry": {
+                    "type": "string",
+                    "x-fieldtype": "Dynamic Link"
+                  },
+                  "against_account": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "amount": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "column_break_5": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "posting_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "cheque_number": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "cheque_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "clearance_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Bank Clearance Detail/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Bank Clearance Detail",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Bank Clearance Detail",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "payment_document": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "payment_entry": {
+                    "type": "string",
+                    "x-fieldtype": "Dynamic Link"
+                  },
+                  "against_account": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "amount": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "column_break_5": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "posting_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "cheque_number": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "cheque_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "clearance_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Bank Clearance Detail",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

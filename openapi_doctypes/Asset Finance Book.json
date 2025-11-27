@@ -1,0 +1,230 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Asset Finance Book": {
+      "get": {
+        "summary": "List Asset Finance Book",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Asset Finance Book",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "finance_book": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "depreciation_method": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "total_number_of_depreciations": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "column_break_5": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "frequency_of_depreciation": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "depreciation_start_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "expected_value_after_useful_life": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "value_after_depreciation": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "rate_of_depreciation": {
+                    "type": "number",
+                    "x-fieldtype": "Percent"
+                  },
+                  "salvage_value_percentage": {
+                    "type": "number",
+                    "x-fieldtype": "Percent"
+                  },
+                  "daily_prorata_based": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "shift_based": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "total_number_of_booked_depreciations": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "section_break_jkdf": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_sigk": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "increase_in_asset_life": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  }
+                },
+                "required": [
+                  "depreciation_method",
+                  "total_number_of_depreciations",
+                  "frequency_of_depreciation"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Asset Finance Book/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Asset Finance Book",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Asset Finance Book",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "finance_book": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "depreciation_method": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "total_number_of_depreciations": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "column_break_5": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "frequency_of_depreciation": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "depreciation_start_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "expected_value_after_useful_life": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "value_after_depreciation": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "rate_of_depreciation": {
+                    "type": "number",
+                    "x-fieldtype": "Percent"
+                  },
+                  "salvage_value_percentage": {
+                    "type": "number",
+                    "x-fieldtype": "Percent"
+                  },
+                  "daily_prorata_based": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "shift_based": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "total_number_of_booked_depreciations": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "section_break_jkdf": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_sigk": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "increase_in_asset_life": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  }
+                },
+                "required": [
+                  "depreciation_method",
+                  "total_number_of_depreciations",
+                  "frequency_of_depreciation"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Asset Finance Book",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

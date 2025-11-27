@@ -1,0 +1,156 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/POS Field": {
+      "get": {
+        "summary": "List POS Field",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create POS Field",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "fieldname": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "fieldtype": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "label": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "options": {
+                    "type": "string",
+                    "x-fieldtype": "Text"
+                  },
+                  "reqd": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "read_only": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "column_break_7": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "default_value": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/POS Field/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get POS Field",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update POS Field",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "fieldname": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "fieldtype": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "label": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "options": {
+                    "type": "string",
+                    "x-fieldtype": "Text"
+                  },
+                  "reqd": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "read_only": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "column_break_7": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "default_value": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete POS Field",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

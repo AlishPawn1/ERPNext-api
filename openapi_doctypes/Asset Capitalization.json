@@ -1,0 +1,392 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Asset Capitalization": {
+      "get": {
+        "summary": "List Asset Capitalization",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Asset Capitalization",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "title": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "target_item_code": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "target_is_fixed_asset": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "target_asset": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "target_asset_name": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "column_break_9": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "company": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "posting_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "posting_time": {
+                    "type": "string",
+                    "x-fieldtype": "Time"
+                  },
+                  "set_posting_time": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "naming_series": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "amended_from": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "section_break_16": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "stock_items": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "target_batch_no": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "target_qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "target_has_batch_no": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "target_has_serial_no": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "target_serial_no": {
+                    "type": "string",
+                    "x-fieldtype": "Small Text"
+                  },
+                  "section_break_26": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "asset_items": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "stock_items_total": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "asset_items_total": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "finance_book": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "service_expenses_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "service_items": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "service_items_total": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "totals_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "total_value": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "column_break_36": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "target_incoming_rate": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "accounting_dimensions_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "cost_center": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "project": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "dimension_col_break": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "target_fixed_asset_account": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  }
+                },
+                "required": [
+                  "company",
+                  "posting_date",
+                  "posting_time",
+                  "naming_series"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Asset Capitalization/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Asset Capitalization",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Asset Capitalization",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "title": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "target_item_code": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "target_is_fixed_asset": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "target_asset": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "target_asset_name": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "column_break_9": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "company": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "posting_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "posting_time": {
+                    "type": "string",
+                    "x-fieldtype": "Time"
+                  },
+                  "set_posting_time": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "naming_series": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "amended_from": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "section_break_16": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "stock_items": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "target_batch_no": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "target_qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "target_has_batch_no": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "target_has_serial_no": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "target_serial_no": {
+                    "type": "string",
+                    "x-fieldtype": "Small Text"
+                  },
+                  "section_break_26": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "asset_items": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "stock_items_total": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "asset_items_total": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "finance_book": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "service_expenses_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "service_items": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "service_items_total": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "totals_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "total_value": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "column_break_36": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "target_incoming_rate": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "accounting_dimensions_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "cost_center": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "project": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "dimension_col_break": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "target_fixed_asset_account": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  }
+                },
+                "required": [
+                  "company",
+                  "posting_date",
+                  "posting_time",
+                  "naming_series"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Asset Capitalization",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

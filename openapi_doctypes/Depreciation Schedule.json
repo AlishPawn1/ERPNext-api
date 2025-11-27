@@ -1,0 +1,156 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Depreciation Schedule": {
+      "get": {
+        "summary": "List Depreciation Schedule",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Depreciation Schedule",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "schedule_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "depreciation_amount": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "column_break_3": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "accumulated_depreciation_amount": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "journal_entry": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "make_depreciation_entry": {
+                    "type": "string",
+                    "x-fieldtype": "Button"
+                  },
+                  "shift": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  }
+                },
+                "required": [
+                  "schedule_date",
+                  "depreciation_amount"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Depreciation Schedule/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Depreciation Schedule",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Depreciation Schedule",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "schedule_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "depreciation_amount": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "column_break_3": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "accumulated_depreciation_amount": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "journal_entry": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "make_depreciation_entry": {
+                    "type": "string",
+                    "x-fieldtype": "Button"
+                  },
+                  "shift": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  }
+                },
+                "required": [
+                  "schedule_date",
+                  "depreciation_amount"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Depreciation Schedule",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

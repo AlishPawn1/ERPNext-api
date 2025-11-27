@@ -1,0 +1,142 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/POS Closing Entry Detail": {
+      "get": {
+        "summary": "List POS Closing Entry Detail",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create POS Closing Entry Detail",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "mode_of_payment": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "expected_amount": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "difference": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "opening_amount": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "closing_amount": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  }
+                },
+                "required": [
+                  "mode_of_payment",
+                  "opening_amount",
+                  "closing_amount"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/POS Closing Entry Detail/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get POS Closing Entry Detail",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update POS Closing Entry Detail",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "mode_of_payment": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "expected_amount": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "difference": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "opening_amount": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "closing_amount": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  }
+                },
+                "required": [
+                  "mode_of_payment",
+                  "opening_amount",
+                  "closing_amount"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete POS Closing Entry Detail",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

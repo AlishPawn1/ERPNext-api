@@ -1,0 +1,334 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Pick List": {
+      "get": {
+        "summary": "List Pick List",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Pick List",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "company": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_4": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "section_break_6": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "parent_warehouse": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "customer": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "work_order": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "locations": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "for_qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "amended_from": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "purpose": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "material_request": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "get_item_locations": {
+                    "type": "string",
+                    "x-fieldtype": "Button"
+                  },
+                  "naming_series": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "print_settings_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "group_same_items": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "section_break_15": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "scan_barcode": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "column_break_13": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "scan_mode": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "prompt_qty": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "customer_name": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "status": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "consider_rejected_warehouses": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "pick_manually": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "ignore_pricing_rule": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "status_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "delivery_status": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "per_delivered": {
+                    "type": "number",
+                    "x-fieldtype": "Percent"
+                  },
+                  "column_break_qyam": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  }
+                },
+                "required": [
+                  "company",
+                  "naming_series",
+                  "status"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Pick List/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Pick List",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Pick List",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "company": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_4": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "section_break_6": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "parent_warehouse": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "customer": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "work_order": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "locations": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "for_qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "amended_from": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "purpose": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "material_request": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "get_item_locations": {
+                    "type": "string",
+                    "x-fieldtype": "Button"
+                  },
+                  "naming_series": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "print_settings_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "group_same_items": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "section_break_15": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "scan_barcode": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "column_break_13": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "scan_mode": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "prompt_qty": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "customer_name": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "status": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "consider_rejected_warehouses": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "pick_manually": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "ignore_pricing_rule": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "status_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "delivery_status": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "per_delivered": {
+                    "type": "number",
+                    "x-fieldtype": "Percent"
+                  },
+                  "column_break_qyam": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  }
+                },
+                "required": [
+                  "company",
+                  "naming_series",
+                  "status"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Pick List",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

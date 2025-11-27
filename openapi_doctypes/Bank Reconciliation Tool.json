@@ -1,0 +1,220 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Bank Reconciliation Tool": {
+      "get": {
+        "summary": "List Bank Reconciliation Tool",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Bank Reconciliation Tool",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "company": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "bank_account": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_1": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "bank_statement_from_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "bank_statement_to_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "column_break_2": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "account_opening_balance": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "bank_statement_closing_balance": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "section_break_1": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "reconciliation_tool_cards": {
+                    "type": "string",
+                    "x-fieldtype": "HTML"
+                  },
+                  "reconciliation_tool_dt": {
+                    "type": "string",
+                    "x-fieldtype": "HTML"
+                  },
+                  "no_bank_transactions": {
+                    "type": "string",
+                    "x-fieldtype": "HTML"
+                  },
+                  "from_reference_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "to_reference_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "filter_by_reference_date": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "account_currency": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Bank Reconciliation Tool/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Bank Reconciliation Tool",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Bank Reconciliation Tool",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "company": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "bank_account": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_1": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "bank_statement_from_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "bank_statement_to_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "column_break_2": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "account_opening_balance": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "bank_statement_closing_balance": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "section_break_1": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "reconciliation_tool_cards": {
+                    "type": "string",
+                    "x-fieldtype": "HTML"
+                  },
+                  "reconciliation_tool_dt": {
+                    "type": "string",
+                    "x-fieldtype": "HTML"
+                  },
+                  "no_bank_transactions": {
+                    "type": "string",
+                    "x-fieldtype": "HTML"
+                  },
+                  "from_reference_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "to_reference_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "filter_by_reference_date": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "account_currency": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Bank Reconciliation Tool",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

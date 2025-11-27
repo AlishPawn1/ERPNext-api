@@ -1,0 +1,362 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Subcontracting Receipt Supplied Item": {
+      "get": {
+        "summary": "List Subcontracting Receipt Supplied Item",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Subcontracting Receipt Supplied Item",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "main_item_code": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "rm_item_code": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "description": {
+                    "type": "string",
+                    "x-fieldtype": "Text Editor"
+                  },
+                  "batch_no": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "serial_no": {
+                    "type": "string",
+                    "x-fieldtype": "Text"
+                  },
+                  "col_break1": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "required_qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "consumed_qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "stock_uom": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "rate": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "amount": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "conversion_factor": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "current_stock": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "reference_name": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "bom_detail_no": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "secbreak_1": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "col_break2": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "secbreak_2": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "col_break3": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "secbreak_3": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "col_break4": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "item_name": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "subcontracting_order": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "available_qty_for_consumption": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "serial_and_batch_bundle": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "use_serial_batch_fields": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "section_break_zwnh": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_qibi": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "add_serial_batch_bundle": {
+                    "type": "string",
+                    "x-fieldtype": "Button"
+                  },
+                  "accounting_details_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "expense_account": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "accounting_dimensions_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "cost_center": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  }
+                },
+                "required": [
+                  "consumed_qty"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Subcontracting Receipt Supplied Item/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Subcontracting Receipt Supplied Item",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Subcontracting Receipt Supplied Item",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "main_item_code": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "rm_item_code": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "description": {
+                    "type": "string",
+                    "x-fieldtype": "Text Editor"
+                  },
+                  "batch_no": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "serial_no": {
+                    "type": "string",
+                    "x-fieldtype": "Text"
+                  },
+                  "col_break1": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "required_qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "consumed_qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "stock_uom": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "rate": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "amount": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "conversion_factor": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "current_stock": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "reference_name": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "bom_detail_no": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "secbreak_1": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "col_break2": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "secbreak_2": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "col_break3": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "secbreak_3": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "col_break4": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "item_name": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "subcontracting_order": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "available_qty_for_consumption": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "serial_and_batch_bundle": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "use_serial_batch_fields": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "section_break_zwnh": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_qibi": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "add_serial_batch_bundle": {
+                    "type": "string",
+                    "x-fieldtype": "Button"
+                  },
+                  "accounting_details_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "expense_account": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "accounting_dimensions_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "cost_center": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  }
+                },
+                "required": [
+                  "consumed_qty"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Subcontracting Receipt Supplied Item",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

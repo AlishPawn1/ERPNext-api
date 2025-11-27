@@ -1,0 +1,272 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Landed Cost Voucher": {
+      "get": {
+        "summary": "List Landed Cost Voucher",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Landed Cost Voucher",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "naming_series": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "company": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "purchase_receipts": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "purchase_receipt_items": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "get_items_from_purchase_receipts": {
+                    "type": "string",
+                    "x-fieldtype": "Button"
+                  },
+                  "items": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "sec_break1": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "taxes": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "section_break_9": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "total_taxes_and_charges": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "col_break1": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "distribute_charges_based_on": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "amended_from": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "sec_break2": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "landed_cost_help": {
+                    "type": "string",
+                    "x-fieldtype": "HTML"
+                  },
+                  "column_break_2": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "posting_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "section_break_5": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "vendor_invoices": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "total_vendor_invoices_cost": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  }
+                },
+                "required": [
+                  "naming_series",
+                  "company",
+                  "purchase_receipts",
+                  "items",
+                  "taxes",
+                  "total_taxes_and_charges",
+                  "distribute_charges_based_on",
+                  "posting_date"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Landed Cost Voucher/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Landed Cost Voucher",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Landed Cost Voucher",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "naming_series": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "company": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "purchase_receipts": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "purchase_receipt_items": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "get_items_from_purchase_receipts": {
+                    "type": "string",
+                    "x-fieldtype": "Button"
+                  },
+                  "items": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "sec_break1": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "taxes": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "section_break_9": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "total_taxes_and_charges": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "col_break1": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "distribute_charges_based_on": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "amended_from": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "sec_break2": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "landed_cost_help": {
+                    "type": "string",
+                    "x-fieldtype": "HTML"
+                  },
+                  "column_break_2": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "posting_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "section_break_5": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "vendor_invoices": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "total_vendor_invoices_cost": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  }
+                },
+                "required": [
+                  "naming_series",
+                  "company",
+                  "purchase_receipts",
+                  "items",
+                  "taxes",
+                  "total_taxes_and_charges",
+                  "distribute_charges_based_on",
+                  "posting_date"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Landed Cost Voucher",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

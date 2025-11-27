@@ -1,0 +1,390 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Serial No": {
+      "get": {
+        "summary": "List Serial No",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Serial No",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "details": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break0": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "serial_no": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "item_code": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break1": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "item_name": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "description": {
+                    "type": "string",
+                    "x-fieldtype": "Text"
+                  },
+                  "item_group": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "brand": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "asset_details": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "asset": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "asset_status": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "column_break_24": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "location": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "employee": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "warranty_amc_details": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break6": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "maintenance_status": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "warranty_period": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "column_break7": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "warranty_expiry_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "amc_expiry_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "more_info": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "company": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "work_order": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "warehouse": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "batch_no": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "purchase_rate": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "status": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "column_break_2cmm": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "customer": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "source_document_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "reference_doctype": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_ctcx": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "reference_name": {
+                    "type": "string",
+                    "x-fieldtype": "Dynamic Link"
+                  },
+                  "posting_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  }
+                },
+                "required": [
+                  "serial_no",
+                  "item_code",
+                  "company"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Serial No/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Serial No",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Serial No",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "details": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break0": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "serial_no": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "item_code": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break1": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "item_name": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "description": {
+                    "type": "string",
+                    "x-fieldtype": "Text"
+                  },
+                  "item_group": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "brand": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "asset_details": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "asset": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "asset_status": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "column_break_24": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "location": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "employee": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "warranty_amc_details": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break6": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "maintenance_status": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "warranty_period": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "column_break7": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "warranty_expiry_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "amc_expiry_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "more_info": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "company": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "work_order": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "warehouse": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "batch_no": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "purchase_rate": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "status": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "column_break_2cmm": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "customer": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "source_document_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "reference_doctype": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_ctcx": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "reference_name": {
+                    "type": "string",
+                    "x-fieldtype": "Dynamic Link"
+                  },
+                  "posting_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  }
+                },
+                "required": [
+                  "serial_no",
+                  "item_code",
+                  "company"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Serial No",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

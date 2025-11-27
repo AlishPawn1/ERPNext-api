@@ -1,0 +1,170 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Quality Review": {
+      "get": {
+        "summary": "List Quality Review",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Quality Review",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "procedure": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "additional_information": {
+                    "type": "string",
+                    "x-fieldtype": "Text"
+                  },
+                  "cb_00": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "sb_00": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "sb_01": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "reviews": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "status": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "goal": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  }
+                },
+                "required": [
+                  "goal"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Quality Review/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Quality Review",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Quality Review",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "procedure": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "additional_information": {
+                    "type": "string",
+                    "x-fieldtype": "Text"
+                  },
+                  "cb_00": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "sb_00": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "sb_01": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "reviews": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "status": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "goal": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  }
+                },
+                "required": [
+                  "goal"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Quality Review",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

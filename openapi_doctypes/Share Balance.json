@@ -1,0 +1,188 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Share Balance": {
+      "get": {
+        "summary": "List Share Balance",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Share Balance",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "share_type": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "from_no": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "rate": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "column_break_4": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "no_of_shares": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "to_no": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "amount": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "section_break_8": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "is_company": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "current_state": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  }
+                },
+                "required": [
+                  "share_type",
+                  "from_no",
+                  "rate",
+                  "no_of_shares",
+                  "to_no",
+                  "amount"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Share Balance/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Share Balance",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Share Balance",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "share_type": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "from_no": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "rate": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "column_break_4": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "no_of_shares": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "to_no": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "amount": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "section_break_8": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "is_company": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "current_state": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  }
+                },
+                "required": [
+                  "share_type",
+                  "from_no",
+                  "rate",
+                  "no_of_shares",
+                  "to_no",
+                  "amount"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Share Balance",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

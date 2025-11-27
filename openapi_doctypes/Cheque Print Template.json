@@ -1,0 +1,410 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Cheque Print Template": {
+      "get": {
+        "summary": "List Cheque Print Template",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Cheque Print Template",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "settings": {
+                    "type": "string",
+                    "x-fieldtype": "HTML"
+                  },
+                  "has_print_format": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "primary_settings": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "bank_name": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "cheque_size": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "starting_position_from_top_edge": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "cheque_width": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "cheque_height": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "scanned_cheque": {
+                    "type": "string",
+                    "x-fieldtype": "Attach"
+                  },
+                  "column_break_5": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "is_account_payable": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "acc_pay_dist_from_top_edge": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "acc_pay_dist_from_left_edge": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "message_to_show": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "date_and_payer_settings": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "date_settings": {
+                    "type": "string",
+                    "x-fieldtype": "HTML"
+                  },
+                  "date_dist_from_top_edge": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "date_dist_from_left_edge": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "payer_settings": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "payer_name_from_top_edge": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "payer_name_from_left_edge": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "amount_in_words_and_figure_settings": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "html_19": {
+                    "type": "string",
+                    "x-fieldtype": "HTML"
+                  },
+                  "amt_in_words_from_top_edge": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "amt_in_words_from_left_edge": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "amt_in_word_width": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "amt_in_words_line_spacing": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "amount_in_figure": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "amt_in_figures_from_top_edge": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "amt_in_figures_from_left_edge": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "account_number_and_signatory_settings": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "account_no_settings": {
+                    "type": "string",
+                    "x-fieldtype": "HTML"
+                  },
+                  "acc_no_dist_from_top_edge": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "acc_no_dist_from_left_edge": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "signatory_position": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "signatory_from_top_edge": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "signatory_from_left_edge": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "preview": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "cheque_print_preview": {
+                    "type": "string",
+                    "x-fieldtype": "HTML"
+                  }
+                },
+                "required": [
+                  "bank_name"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Cheque Print Template/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Cheque Print Template",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Cheque Print Template",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "settings": {
+                    "type": "string",
+                    "x-fieldtype": "HTML"
+                  },
+                  "has_print_format": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "primary_settings": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "bank_name": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "cheque_size": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "starting_position_from_top_edge": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "cheque_width": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "cheque_height": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "scanned_cheque": {
+                    "type": "string",
+                    "x-fieldtype": "Attach"
+                  },
+                  "column_break_5": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "is_account_payable": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "acc_pay_dist_from_top_edge": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "acc_pay_dist_from_left_edge": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "message_to_show": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "date_and_payer_settings": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "date_settings": {
+                    "type": "string",
+                    "x-fieldtype": "HTML"
+                  },
+                  "date_dist_from_top_edge": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "date_dist_from_left_edge": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "payer_settings": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "payer_name_from_top_edge": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "payer_name_from_left_edge": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "amount_in_words_and_figure_settings": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "html_19": {
+                    "type": "string",
+                    "x-fieldtype": "HTML"
+                  },
+                  "amt_in_words_from_top_edge": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "amt_in_words_from_left_edge": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "amt_in_word_width": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "amt_in_words_line_spacing": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "amount_in_figure": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "amt_in_figures_from_top_edge": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "amt_in_figures_from_left_edge": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "account_number_and_signatory_settings": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "account_no_settings": {
+                    "type": "string",
+                    "x-fieldtype": "HTML"
+                  },
+                  "acc_no_dist_from_top_edge": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "acc_no_dist_from_left_edge": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "signatory_position": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "signatory_from_top_edge": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "signatory_from_left_edge": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "preview": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "cheque_print_preview": {
+                    "type": "string",
+                    "x-fieldtype": "HTML"
+                  }
+                },
+                "required": [
+                  "bank_name"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Cheque Print Template",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,558 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Shipment": {
+      "get": {
+        "summary": "List Shipment",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Shipment",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "heading_pickup_from": {
+                    "type": "string",
+                    "x-fieldtype": "Heading"
+                  },
+                  "pickup_from_type": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "pickup_company": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "pickup_customer": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "pickup_supplier": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "pickup": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "pickup_address_name": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "pickup_address": {
+                    "type": "string",
+                    "x-fieldtype": "Small Text"
+                  },
+                  "pickup_contact_name": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "pickup_contact_email": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "pickup_contact": {
+                    "type": "string",
+                    "x-fieldtype": "Small Text"
+                  },
+                  "column_break_2": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "heading_delivery_to": {
+                    "type": "string",
+                    "x-fieldtype": "Heading"
+                  },
+                  "delivery_to_type": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "delivery_company": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "delivery_customer": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "delivery_supplier": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "delivery_to": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "delivery_address_name": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "delivery_address": {
+                    "type": "string",
+                    "x-fieldtype": "Small Text"
+                  },
+                  "delivery_contact_name": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "delivery_contact_email": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "delivery_contact": {
+                    "type": "string",
+                    "x-fieldtype": "Small Text"
+                  },
+                  "parcels_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "shipment_parcel": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "parcel_template": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "add_template": {
+                    "type": "string",
+                    "x-fieldtype": "Button"
+                  },
+                  "column_break_28": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "shipment_details_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "pallets": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "value_of_goods": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "pickup_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "pickup_from": {
+                    "type": "string",
+                    "x-fieldtype": "Time"
+                  },
+                  "pickup_to": {
+                    "type": "string",
+                    "x-fieldtype": "Time"
+                  },
+                  "column_break_36": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "shipment_type": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "pickup_type": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "description_of_content": {
+                    "type": "string",
+                    "x-fieldtype": "Small Text"
+                  },
+                  "section_break_40": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "shipment_information_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "service_provider": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "shipment_id": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "shipment_amount": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "status": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "tracking_url": {
+                    "type": "string",
+                    "x-fieldtype": "Small Text"
+                  },
+                  "carrier": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "carrier_service": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "awb_number": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "tracking_status": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "tracking_status_info": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "amended_from": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_55": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "incoterm": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "shipment_delivery_note": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "pickup_contact_person": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "total_weight": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  }
+                },
+                "required": [
+                  "pickup_address_name",
+                  "delivery_address_name",
+                  "value_of_goods",
+                  "pickup_date",
+                  "pickup_from",
+                  "pickup_to",
+                  "description_of_content"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Shipment/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Shipment",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Shipment",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "heading_pickup_from": {
+                    "type": "string",
+                    "x-fieldtype": "Heading"
+                  },
+                  "pickup_from_type": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "pickup_company": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "pickup_customer": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "pickup_supplier": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "pickup": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "pickup_address_name": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "pickup_address": {
+                    "type": "string",
+                    "x-fieldtype": "Small Text"
+                  },
+                  "pickup_contact_name": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "pickup_contact_email": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "pickup_contact": {
+                    "type": "string",
+                    "x-fieldtype": "Small Text"
+                  },
+                  "column_break_2": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "heading_delivery_to": {
+                    "type": "string",
+                    "x-fieldtype": "Heading"
+                  },
+                  "delivery_to_type": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "delivery_company": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "delivery_customer": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "delivery_supplier": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "delivery_to": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "delivery_address_name": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "delivery_address": {
+                    "type": "string",
+                    "x-fieldtype": "Small Text"
+                  },
+                  "delivery_contact_name": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "delivery_contact_email": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "delivery_contact": {
+                    "type": "string",
+                    "x-fieldtype": "Small Text"
+                  },
+                  "parcels_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "shipment_parcel": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "parcel_template": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "add_template": {
+                    "type": "string",
+                    "x-fieldtype": "Button"
+                  },
+                  "column_break_28": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "shipment_details_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "pallets": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "value_of_goods": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "pickup_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "pickup_from": {
+                    "type": "string",
+                    "x-fieldtype": "Time"
+                  },
+                  "pickup_to": {
+                    "type": "string",
+                    "x-fieldtype": "Time"
+                  },
+                  "column_break_36": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "shipment_type": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "pickup_type": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "description_of_content": {
+                    "type": "string",
+                    "x-fieldtype": "Small Text"
+                  },
+                  "section_break_40": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "shipment_information_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "service_provider": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "shipment_id": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "shipment_amount": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "status": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "tracking_url": {
+                    "type": "string",
+                    "x-fieldtype": "Small Text"
+                  },
+                  "carrier": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "carrier_service": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "awb_number": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "tracking_status": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "tracking_status_info": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "amended_from": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_55": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "incoterm": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "shipment_delivery_note": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "pickup_contact_person": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "total_weight": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  }
+                },
+                "required": [
+                  "pickup_address_name",
+                  "delivery_address_name",
+                  "value_of_goods",
+                  "pickup_date",
+                  "pickup_from",
+                  "pickup_to",
+                  "description_of_content"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Shipment",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,322 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Share Transfer": {
+      "get": {
+        "summary": "List Share Transfer",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Share Transfer",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "transfer_type": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "column_break_1": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "section_break_1": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "from_shareholder": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "from_folio_no": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "equity_or_liability_account": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "asset_account": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_3": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "to_shareholder": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "to_folio_no": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "section_break_4": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "share_type": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "from_no": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "rate": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "column_break_8": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "no_of_shares": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "to_no": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "amount": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "section_break_11": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "company": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "section_break_6": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "remarks": {
+                    "type": "string",
+                    "x-fieldtype": "Long Text"
+                  },
+                  "amended_from": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "section_break_10": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_12": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  }
+                },
+                "required": [
+                  "transfer_type",
+                  "date",
+                  "equity_or_liability_account",
+                  "share_type",
+                  "from_no",
+                  "rate",
+                  "no_of_shares",
+                  "to_no",
+                  "company"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Share Transfer/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Share Transfer",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Share Transfer",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "transfer_type": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "column_break_1": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "section_break_1": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "from_shareholder": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "from_folio_no": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "equity_or_liability_account": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "asset_account": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_3": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "to_shareholder": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "to_folio_no": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "section_break_4": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "share_type": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "from_no": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "rate": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "column_break_8": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "no_of_shares": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "to_no": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "amount": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "section_break_11": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "company": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "section_break_6": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "remarks": {
+                    "type": "string",
+                    "x-fieldtype": "Long Text"
+                  },
+                  "amended_from": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "section_break_10": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_12": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  }
+                },
+                "required": [
+                  "transfer_type",
+                  "date",
+                  "equity_or_liability_account",
+                  "share_type",
+                  "from_no",
+                  "rate",
+                  "no_of_shares",
+                  "to_no",
+                  "company"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Share Transfer",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

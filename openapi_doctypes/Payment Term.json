@@ -1,0 +1,212 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Payment Term": {
+      "get": {
+        "summary": "List Payment Term",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Payment Term",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "payment_term_name": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "invoice_portion": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "mode_of_payment": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_3": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "due_date_based_on": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "credit_days": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "credit_months": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "section_break_6": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "description": {
+                    "type": "string",
+                    "x-fieldtype": "Small Text"
+                  },
+                  "section_break_8": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "discount_type": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "discount": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "discount_validity_based_on": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "discount_validity": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "column_break_11": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Payment Term/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Payment Term",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Payment Term",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "payment_term_name": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "invoice_portion": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "mode_of_payment": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_3": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "due_date_based_on": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "credit_days": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "credit_months": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "section_break_6": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "description": {
+                    "type": "string",
+                    "x-fieldtype": "Small Text"
+                  },
+                  "section_break_8": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "discount_type": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "discount": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "discount_validity_based_on": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "discount_validity": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "column_break_11": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Payment Term",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

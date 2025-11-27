@@ -1,0 +1,136 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Communication Medium Timeslot": {
+      "get": {
+        "summary": "List Communication Medium Timeslot",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Communication Medium Timeslot",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "day_of_week": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "from_time": {
+                    "type": "string",
+                    "x-fieldtype": "Time"
+                  },
+                  "to_time": {
+                    "type": "string",
+                    "x-fieldtype": "Time"
+                  },
+                  "employee_group": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  }
+                },
+                "required": [
+                  "day_of_week",
+                  "from_time",
+                  "to_time",
+                  "employee_group"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Communication Medium Timeslot/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Communication Medium Timeslot",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Communication Medium Timeslot",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "day_of_week": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "from_time": {
+                    "type": "string",
+                    "x-fieldtype": "Time"
+                  },
+                  "to_time": {
+                    "type": "string",
+                    "x-fieldtype": "Time"
+                  },
+                  "employee_group": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  }
+                },
+                "required": [
+                  "day_of_week",
+                  "from_time",
+                  "to_time",
+                  "employee_group"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Communication Medium Timeslot",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

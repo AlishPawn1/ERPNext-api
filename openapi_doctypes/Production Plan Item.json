@@ -1,0 +1,290 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Production Plan Item": {
+      "get": {
+        "summary": "List Production Plan Item",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Production Plan Item",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "include_exploded_items": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "item_code": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "bom_no": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "planned_qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "column_break_6": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "warehouse": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "planned_start_date": {
+                    "type": "string",
+                    "x-fieldtype": "Datetime"
+                  },
+                  "section_break_9": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "pending_qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "ordered_qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "produced_qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "column_break_17": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "description": {
+                    "type": "string",
+                    "x-fieldtype": "Text Editor"
+                  },
+                  "stock_uom": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "reference_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "sales_order": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "sales_order_item": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "column_break_19": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "material_request": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "material_request_item": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "product_bundle_item": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "item_reference": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "temporary_name": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  }
+                },
+                "required": [
+                  "item_code",
+                  "bom_no",
+                  "planned_qty",
+                  "planned_start_date",
+                  "stock_uom"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Production Plan Item/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Production Plan Item",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Production Plan Item",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "include_exploded_items": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "item_code": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "bom_no": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "planned_qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "column_break_6": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "warehouse": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "planned_start_date": {
+                    "type": "string",
+                    "x-fieldtype": "Datetime"
+                  },
+                  "section_break_9": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "pending_qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "ordered_qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "produced_qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "column_break_17": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "description": {
+                    "type": "string",
+                    "x-fieldtype": "Text Editor"
+                  },
+                  "stock_uom": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "reference_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "sales_order": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "sales_order_item": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "column_break_19": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "material_request": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "material_request_item": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "product_bundle_item": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "item_reference": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "temporary_name": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  }
+                },
+                "required": [
+                  "item_code",
+                  "bom_no",
+                  "planned_qty",
+                  "planned_start_date",
+                  "stock_uom"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Production Plan Item",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

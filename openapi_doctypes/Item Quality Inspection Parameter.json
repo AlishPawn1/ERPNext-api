@@ -1,0 +1,170 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Item Quality Inspection Parameter": {
+      "get": {
+        "summary": "List Item Quality Inspection Parameter",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Item Quality Inspection Parameter",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "specification": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "value": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "column_break_3": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "acceptance_formula": {
+                    "type": "string",
+                    "x-fieldtype": "Code"
+                  },
+                  "formula_based_criteria": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "min_value": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "max_value": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "numeric": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "parameter_group": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  }
+                },
+                "required": [
+                  "specification"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Item Quality Inspection Parameter/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Item Quality Inspection Parameter",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Item Quality Inspection Parameter",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "specification": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "value": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "column_break_3": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "acceptance_formula": {
+                    "type": "string",
+                    "x-fieldtype": "Code"
+                  },
+                  "formula_based_criteria": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "min_value": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "max_value": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "numeric": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "parameter_group": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  }
+                },
+                "required": [
+                  "specification"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Item Quality Inspection Parameter",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

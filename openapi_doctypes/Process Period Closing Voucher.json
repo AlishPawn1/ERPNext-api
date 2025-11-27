@@ -1,0 +1,154 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Process Period Closing Voucher": {
+      "get": {
+        "summary": "List Process Period Closing Voucher",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Process Period Closing Voucher",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "parent_pcv": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "status": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "amended_from": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "p_l_closing_balance": {
+                    "type": "string",
+                    "x-fieldtype": "JSON"
+                  },
+                  "normal_balances": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "z_opening_balances": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "bs_closing_balance": {
+                    "type": "string",
+                    "x-fieldtype": "JSON"
+                  }
+                },
+                "required": [
+                  "parent_pcv"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Process Period Closing Voucher/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Process Period Closing Voucher",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Process Period Closing Voucher",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "parent_pcv": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "status": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "amended_from": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "p_l_closing_balance": {
+                    "type": "string",
+                    "x-fieldtype": "JSON"
+                  },
+                  "normal_balances": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "z_opening_balances": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "bs_closing_balance": {
+                    "type": "string",
+                    "x-fieldtype": "JSON"
+                  }
+                },
+                "required": [
+                  "parent_pcv"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Process Period Closing Voucher",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

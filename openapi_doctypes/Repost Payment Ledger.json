@@ -1,0 +1,196 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Repost Payment Ledger": {
+      "get": {
+        "summary": "List Repost Payment Ledger",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Repost Payment Ledger",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "posting_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "voucher_type": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "amended_from": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "company": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "selected_vouchers_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "filters_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_4": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "repost_vouchers": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "repost_status": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "status_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "add_manually": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "repost_error_log": {
+                    "type": "string",
+                    "x-fieldtype": "Long Text"
+                  }
+                },
+                "required": [
+                  "posting_date",
+                  "company"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Repost Payment Ledger/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Repost Payment Ledger",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Repost Payment Ledger",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "posting_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "voucher_type": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "amended_from": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "company": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "selected_vouchers_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "filters_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_4": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "repost_vouchers": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "repost_status": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "status_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "add_manually": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "repost_error_log": {
+                    "type": "string",
+                    "x-fieldtype": "Long Text"
+                  }
+                },
+                "required": [
+                  "posting_date",
+                  "company"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Repost Payment Ledger",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

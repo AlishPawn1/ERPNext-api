@@ -1,0 +1,202 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Customer Group": {
+      "get": {
+        "summary": "List Customer Group",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Customer Group",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "customer_group_name": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "parent_customer_group": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "is_group": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "cb0": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "default_price_list": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "payment_terms": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "lft": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "rgt": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "old_parent": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "default_receivable_account": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "accounts": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "credit_limit_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "credit_limits": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  }
+                },
+                "required": [
+                  "customer_group_name"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Customer Group/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Customer Group",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Customer Group",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "customer_group_name": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "parent_customer_group": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "is_group": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "cb0": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "default_price_list": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "payment_terms": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "lft": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "rgt": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "old_parent": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "default_receivable_account": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "accounts": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "credit_limit_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "credit_limits": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  }
+                },
+                "required": [
+                  "customer_group_name"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Customer Group",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

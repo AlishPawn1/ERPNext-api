@@ -1,0 +1,244 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Subcontracting Inward Order Item": {
+      "get": {
+        "summary": "List Subcontracting Inward Order Item",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Subcontracting Inward Order Item",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "item_code": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "item_name": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "column_break_3": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "column_break_13": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "stock_uom": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "conversion_factor": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "bom": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "include_exploded_items": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "delivered_qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "returned_qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "sales_order_item": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "subcontracting_conversion_factor": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "produced_qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "process_loss_qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "quantity_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "delivery_warehouse": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  }
+                },
+                "required": [
+                  "item_code",
+                  "item_name",
+                  "qty",
+                  "stock_uom",
+                  "bom",
+                  "delivery_warehouse"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Subcontracting Inward Order Item/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Subcontracting Inward Order Item",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Subcontracting Inward Order Item",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "item_code": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "item_name": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "column_break_3": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "column_break_13": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "stock_uom": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "conversion_factor": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "bom": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "include_exploded_items": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "delivered_qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "returned_qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "sales_order_item": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "subcontracting_conversion_factor": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "produced_qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "process_loss_qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "quantity_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "delivery_warehouse": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  }
+                },
+                "required": [
+                  "item_code",
+                  "item_name",
+                  "qty",
+                  "stock_uom",
+                  "bom",
+                  "delivery_warehouse"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Subcontracting Inward Order Item",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

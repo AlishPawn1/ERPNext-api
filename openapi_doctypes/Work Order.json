@@ -1,0 +1,718 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Work Order": {
+      "get": {
+        "summary": "List Work Order",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Work Order",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "item": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "naming_series": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "status": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "production_item": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "item_name": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "image": {
+                    "type": "string",
+                    "x-fieldtype": "Attach Image"
+                  },
+                  "bom_no": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "allow_alternative_item": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "use_multi_level_bom": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "skip_transfer": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "column_break1": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "company": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "material_transferred_for_manufacturing": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "produced_qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "sales_order": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "project": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "from_wip_warehouse": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "warehouses": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "wip_warehouse": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "fg_warehouse": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_12": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "scrap_warehouse": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "required_items": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "time": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "planned_start_date": {
+                    "type": "string",
+                    "x-fieldtype": "Datetime"
+                  },
+                  "actual_start_date": {
+                    "type": "string",
+                    "x-fieldtype": "Datetime"
+                  },
+                  "column_break_13": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "planned_end_date": {
+                    "type": "string",
+                    "x-fieldtype": "Datetime"
+                  },
+                  "actual_end_date": {
+                    "type": "string",
+                    "x-fieldtype": "Datetime"
+                  },
+                  "expected_delivery_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "operations_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "transfer_material_against": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "operations": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "section_break_22": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "planned_operating_cost": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "actual_operating_cost": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "additional_operating_cost": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "column_break_24": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "total_operating_cost": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "more_info": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "description": {
+                    "type": "string",
+                    "x-fieldtype": "Small Text"
+                  },
+                  "stock_uom": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break2": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "material_request": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "material_request_item": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "sales_order_item": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "production_plan": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "production_plan_item": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "product_bundle_item": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "amended_from": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "settings_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_18": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "update_consumed_material_cost_in_project": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "source_warehouse": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "lead_time": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "serial_no_and_batch_for_finished_good_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_17": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "has_serial_no": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "has_batch_no": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "batch_size": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "corrective_operation_cost": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "production_plan_sub_assembly_item": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "process_loss_qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "connections_tab": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "work_order_configuration": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "section_break_ndpq": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "track_semi_finished_goods": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "reserve_stock": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "disassembled_qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "mps": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_agjv": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "additional_transferred_qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "subcontracting_inward_order": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "subcontracting_inward_order_item": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "max_producible_qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  }
+                },
+                "required": [
+                  "naming_series",
+                  "status",
+                  "production_item",
+                  "bom_no",
+                  "company",
+                  "qty",
+                  "planned_start_date"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Work Order/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Work Order",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Work Order",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "item": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "naming_series": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "status": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "production_item": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "item_name": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "image": {
+                    "type": "string",
+                    "x-fieldtype": "Attach Image"
+                  },
+                  "bom_no": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "allow_alternative_item": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "use_multi_level_bom": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "skip_transfer": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "column_break1": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "company": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "material_transferred_for_manufacturing": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "produced_qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "sales_order": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "project": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "from_wip_warehouse": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "warehouses": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "wip_warehouse": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "fg_warehouse": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_12": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "scrap_warehouse": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "required_items": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "time": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "planned_start_date": {
+                    "type": "string",
+                    "x-fieldtype": "Datetime"
+                  },
+                  "actual_start_date": {
+                    "type": "string",
+                    "x-fieldtype": "Datetime"
+                  },
+                  "column_break_13": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "planned_end_date": {
+                    "type": "string",
+                    "x-fieldtype": "Datetime"
+                  },
+                  "actual_end_date": {
+                    "type": "string",
+                    "x-fieldtype": "Datetime"
+                  },
+                  "expected_delivery_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "operations_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "transfer_material_against": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "operations": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "section_break_22": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "planned_operating_cost": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "actual_operating_cost": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "additional_operating_cost": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "column_break_24": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "total_operating_cost": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "more_info": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "description": {
+                    "type": "string",
+                    "x-fieldtype": "Small Text"
+                  },
+                  "stock_uom": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break2": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "material_request": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "material_request_item": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "sales_order_item": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "production_plan": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "production_plan_item": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "product_bundle_item": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "amended_from": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "settings_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_18": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "update_consumed_material_cost_in_project": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "source_warehouse": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "lead_time": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "serial_no_and_batch_for_finished_good_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_17": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "has_serial_no": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "has_batch_no": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "batch_size": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "corrective_operation_cost": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "production_plan_sub_assembly_item": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "process_loss_qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "connections_tab": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "work_order_configuration": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "section_break_ndpq": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "track_semi_finished_goods": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "reserve_stock": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "disassembled_qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "mps": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_agjv": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "additional_transferred_qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "subcontracting_inward_order": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "subcontracting_inward_order_item": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "max_producible_qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  }
+                },
+                "required": [
+                  "naming_series",
+                  "status",
+                  "production_item",
+                  "bom_no",
+                  "company",
+                  "qty",
+                  "planned_start_date"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Work Order",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

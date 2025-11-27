@@ -1,0 +1,270 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Account": {
+      "get": {
+        "summary": "List Account",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Account",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "properties": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break0": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "account_name": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "account_number": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "is_group": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "company": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "root_type": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "report_type": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "account_currency": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break1": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "parent_account": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "account_type": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "tax_rate": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "freeze_account": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "balance_must_be": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "lft": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "rgt": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "old_parent": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "include_in_gross": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "disabled": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "account_category": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  }
+                },
+                "required": [
+                  "account_name",
+                  "company",
+                  "parent_account"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Account/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Account",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Account",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "properties": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break0": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "account_name": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "account_number": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "is_group": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "company": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "root_type": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "report_type": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "account_currency": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break1": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "parent_account": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "account_type": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "tax_rate": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "freeze_account": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "balance_must_be": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "lft": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "rgt": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "old_parent": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "include_in_gross": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "disabled": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "account_category": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  }
+                },
+                "required": [
+                  "account_name",
+                  "company",
+                  "parent_account"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Account",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,844 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Accounts Settings": {
+      "get": {
+        "summary": "List Accounts Settings",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Accounts Settings",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "acc_frozen_upto": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "frozen_accounts_modifier": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "determine_address_tax_category_from": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "credit_controller": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "check_supplier_invoice_uniqueness": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "make_payment_via_journal_entry": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "unlink_payment_on_cancellation_of_invoice": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "unlink_advance_payment_on_cancelation_of_order": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "book_asset_depreciation_entry_automatically": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "add_taxes_from_item_tax_template": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "print_settings": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "show_inclusive_tax_in_print": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "column_break_12": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "show_payment_schedule_in_print": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "currency_exchange_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "allow_stale": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "stale_days": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "automatically_fetch_payment_terms": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "over_billing_allowance": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "automatically_process_deferred_accounting_entry": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "deferred_accounting_settings_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_18": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "book_deferred_entries_via_journal_entry": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "submit_journal_entries": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "book_deferred_entries_based_on": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "delete_linked_ledger_entries": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "role_allowed_to_over_bill": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "period_closing_settings_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "accounts_transactions_settings_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_11": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "tax_settings_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_19": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "post_change_gl_entries": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "enable_common_party_accounting": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "enable_features_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_13": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "column_break_25": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "asset_settings_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "invoicing_settings_tab": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "assets_tab": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "closing_settings_tab": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "pos_setting_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "invoice_and_billing_tab": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "invoicing_features_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_17": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "pos_tab": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "allow_multi_currency_invoices_against_single_party_account": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "tab_break_dpet": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "show_balance_in_coa": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "book_tax_discount_loss": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "journals_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "merge_similar_account_heads": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "section_break_jpd0": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "auto_reconcile_payments": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "show_taxes_as_table_in_print": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "banking_tab": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "enable_party_matching": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "enable_fuzzy_matching": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "ignore_account_closing_balance": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "round_row_wise_tax": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "reports_tab": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "general_ledger_remarks_length": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "receivable_payable_remarks_length": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "column_break_lvjk": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "remarks_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "enable_immutable_ledger": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "column_break_gjcc": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "calculate_depr_using_total_days": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "payment_request_settings": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "create_pr_in_draft_status": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "column_break_yuug": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "column_break_resa": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "auto_reconciliation_job_trigger": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "reconciliation_queue_size": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "ignore_is_opening_check_for_reporting": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "exchange_gain_loss_posting_date": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "column_break_xrnd": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "receivable_payable_fetch_method": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "accounts_receivable_payable_tuning_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "legacy_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "maintain_same_internal_transaction_rate": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "maintain_same_rate_action": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "role_to_override_stop_action": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "budget_settings": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "confirm_before_resetting_posting_date": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "item_price_settings_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_feyo": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "allow_pegged_currencies_exchange_rates": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "add_taxes_from_taxes_and_charges_template": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "column_break_ntmi": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "drop_ar_procedures": {
+                    "type": "string",
+                    "x-fieldtype": "Button"
+                  },
+                  "fetch_valuation_rate_for_internal_transaction": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "use_legacy_budget_controller": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "use_legacy_controller_for_pcv": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Accounts Settings/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Accounts Settings",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Accounts Settings",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "acc_frozen_upto": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "frozen_accounts_modifier": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "determine_address_tax_category_from": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "credit_controller": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "check_supplier_invoice_uniqueness": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "make_payment_via_journal_entry": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "unlink_payment_on_cancellation_of_invoice": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "unlink_advance_payment_on_cancelation_of_order": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "book_asset_depreciation_entry_automatically": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "add_taxes_from_item_tax_template": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "print_settings": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "show_inclusive_tax_in_print": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "column_break_12": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "show_payment_schedule_in_print": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "currency_exchange_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "allow_stale": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "stale_days": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "automatically_fetch_payment_terms": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "over_billing_allowance": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "automatically_process_deferred_accounting_entry": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "deferred_accounting_settings_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_18": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "book_deferred_entries_via_journal_entry": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "submit_journal_entries": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "book_deferred_entries_based_on": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "delete_linked_ledger_entries": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "role_allowed_to_over_bill": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "period_closing_settings_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "accounts_transactions_settings_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_11": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "tax_settings_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_19": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "post_change_gl_entries": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "enable_common_party_accounting": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "enable_features_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_13": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "column_break_25": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "asset_settings_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "invoicing_settings_tab": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "assets_tab": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "closing_settings_tab": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "pos_setting_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "invoice_and_billing_tab": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "invoicing_features_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_17": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "pos_tab": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "allow_multi_currency_invoices_against_single_party_account": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "tab_break_dpet": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "show_balance_in_coa": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "book_tax_discount_loss": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "journals_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "merge_similar_account_heads": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "section_break_jpd0": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "auto_reconcile_payments": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "show_taxes_as_table_in_print": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "banking_tab": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "enable_party_matching": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "enable_fuzzy_matching": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "ignore_account_closing_balance": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "round_row_wise_tax": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "reports_tab": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "general_ledger_remarks_length": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "receivable_payable_remarks_length": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "column_break_lvjk": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "remarks_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "enable_immutable_ledger": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "column_break_gjcc": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "calculate_depr_using_total_days": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "payment_request_settings": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "create_pr_in_draft_status": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "column_break_yuug": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "column_break_resa": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "auto_reconciliation_job_trigger": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "reconciliation_queue_size": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "ignore_is_opening_check_for_reporting": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "exchange_gain_loss_posting_date": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "column_break_xrnd": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "receivable_payable_fetch_method": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "accounts_receivable_payable_tuning_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "legacy_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "maintain_same_internal_transaction_rate": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "maintain_same_rate_action": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "role_to_override_stop_action": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "budget_settings": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "confirm_before_resetting_posting_date": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "item_price_settings_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_feyo": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "allow_pegged_currencies_exchange_rates": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "add_taxes_from_taxes_and_charges_template": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "column_break_ntmi": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "drop_ar_procedures": {
+                    "type": "string",
+                    "x-fieldtype": "Button"
+                  },
+                  "fetch_valuation_rate_for_internal_transaction": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "use_legacy_budget_controller": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "use_legacy_controller_for_pcv": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Accounts Settings",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

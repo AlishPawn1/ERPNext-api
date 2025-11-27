@@ -1,0 +1,1300 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Purchase Receipt": {
+      "get": {
+        "summary": "List Purchase Receipt",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Purchase Receipt",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "supplier_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break0": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "title": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "naming_series": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "supplier": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "supplier_name": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "supplier_delivery_note": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "column_break1": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "posting_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "posting_time": {
+                    "type": "string",
+                    "x-fieldtype": "Time"
+                  },
+                  "set_posting_time": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "company": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "is_return": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "return_against": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "section_addresses": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "supplier_address": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "contact_person": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "address_display": {
+                    "type": "string",
+                    "x-fieldtype": "Text Editor"
+                  },
+                  "contact_display": {
+                    "type": "string",
+                    "x-fieldtype": "Small Text"
+                  },
+                  "contact_mobile": {
+                    "type": "string",
+                    "x-fieldtype": "Small Text"
+                  },
+                  "contact_email": {
+                    "type": "string",
+                    "x-fieldtype": "Small Text"
+                  },
+                  "col_break_address": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "shipping_address": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "shipping_address_display": {
+                    "type": "string",
+                    "x-fieldtype": "Text Editor"
+                  },
+                  "currency_and_price_list": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "currency": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "conversion_rate": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "column_break2": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "buying_price_list": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "price_list_currency": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "plc_conversion_rate": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "ignore_pricing_rule": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "sec_warehouse": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "set_warehouse": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "rejected_warehouse": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "col_break_warehouse": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "is_subcontracted": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "supplier_warehouse": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "items_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "items": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "pricing_rule_details": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "pricing_rules": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "get_current_stock": {
+                    "type": "string",
+                    "x-fieldtype": "Button"
+                  },
+                  "raw_material_details": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "supplied_items": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "section_break0": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "total_qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "base_total": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "base_net_total": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "column_break_27": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "total": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "net_total": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "total_net_weight": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "taxes_charges_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "tax_category": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "shipping_col": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "shipping_rule": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "taxes_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "taxes_and_charges": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "taxes": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "sec_tax_breakup": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "other_charges_calculation": {
+                    "type": "string",
+                    "x-fieldtype": "Text Editor"
+                  },
+                  "totals": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "base_taxes_and_charges_added": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "base_taxes_and_charges_deducted": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "base_total_taxes_and_charges": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "column_break3": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "taxes_and_charges_added": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "taxes_and_charges_deducted": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "total_taxes_and_charges": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "section_break_42": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "apply_discount_on": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "base_discount_amount": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "column_break_44": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "additional_discount_percentage": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "discount_amount": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "section_break_46": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "base_grand_total": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "base_rounding_adjustment": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "base_in_words": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "base_rounded_total": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "column_break_50": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "grand_total": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "rounding_adjustment": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "rounded_total": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "in_words": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "disable_rounded_total": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "tc_name": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "terms": {
+                    "type": "string",
+                    "x-fieldtype": "Text Editor"
+                  },
+                  "status": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "amended_from": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "range": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "column_break4": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "project": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "per_billed": {
+                    "type": "number",
+                    "x-fieldtype": "Percent"
+                  },
+                  "subscription_detail": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "auto_repeat": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "printing_settings": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "letter_head": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "select_print_heading": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "language": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "group_same_items": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "column_break_97": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "other_details": {
+                    "type": "string",
+                    "x-fieldtype": "HTML"
+                  },
+                  "instructions": {
+                    "type": "string",
+                    "x-fieldtype": "Small Text"
+                  },
+                  "remarks": {
+                    "type": "string",
+                    "x-fieldtype": "Small Text"
+                  },
+                  "transporter_info": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "transporter_name": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "column_break5": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "lr_no": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "lr_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "is_internal_supplier": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "inter_company_reference": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "scan_barcode": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "billing_address": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "billing_address_display": {
+                    "type": "string",
+                    "x-fieldtype": "Text Editor"
+                  },
+                  "apply_putaway_rule": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "per_returned": {
+                    "type": "number",
+                    "x-fieldtype": "Percent"
+                  },
+                  "set_from_warehouse": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "represents_company": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "accounting_dimensions_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "cost_center": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "dimension_col_break": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "is_old_subcontracting_flow": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "address_and_contact_tab": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "terms_tab": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "more_info_tab": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "connections_tab": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "column_break_12": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "column_break_31": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "column_break_43": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "column_break_53": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "section_break_98": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "billing_address_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "status_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "additional_info_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_131": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "column_break_100": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "column_break_104": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "incoterm": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "named_place": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "subcontracting_receipt": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "tax_withholding_net_total": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "base_tax_withholding_net_total": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "dispatch_address": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "dispatch_address_display": {
+                    "type": "string",
+                    "x-fieldtype": "Text Editor"
+                  },
+                  "last_scanned_warehouse": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "item_wise_tax_details": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  }
+                },
+                "required": [
+                  "naming_series",
+                  "supplier",
+                  "posting_date",
+                  "posting_time",
+                  "company",
+                  "currency",
+                  "conversion_rate",
+                  "items",
+                  "base_net_total",
+                  "status"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Purchase Receipt/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Purchase Receipt",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Purchase Receipt",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "supplier_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break0": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "title": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "naming_series": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "supplier": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "supplier_name": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "supplier_delivery_note": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "column_break1": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "posting_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "posting_time": {
+                    "type": "string",
+                    "x-fieldtype": "Time"
+                  },
+                  "set_posting_time": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "company": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "is_return": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "return_against": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "section_addresses": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "supplier_address": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "contact_person": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "address_display": {
+                    "type": "string",
+                    "x-fieldtype": "Text Editor"
+                  },
+                  "contact_display": {
+                    "type": "string",
+                    "x-fieldtype": "Small Text"
+                  },
+                  "contact_mobile": {
+                    "type": "string",
+                    "x-fieldtype": "Small Text"
+                  },
+                  "contact_email": {
+                    "type": "string",
+                    "x-fieldtype": "Small Text"
+                  },
+                  "col_break_address": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "shipping_address": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "shipping_address_display": {
+                    "type": "string",
+                    "x-fieldtype": "Text Editor"
+                  },
+                  "currency_and_price_list": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "currency": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "conversion_rate": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "column_break2": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "buying_price_list": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "price_list_currency": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "plc_conversion_rate": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "ignore_pricing_rule": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "sec_warehouse": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "set_warehouse": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "rejected_warehouse": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "col_break_warehouse": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "is_subcontracted": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "supplier_warehouse": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "items_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "items": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "pricing_rule_details": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "pricing_rules": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "get_current_stock": {
+                    "type": "string",
+                    "x-fieldtype": "Button"
+                  },
+                  "raw_material_details": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "supplied_items": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "section_break0": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "total_qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "base_total": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "base_net_total": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "column_break_27": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "total": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "net_total": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "total_net_weight": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "taxes_charges_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "tax_category": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "shipping_col": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "shipping_rule": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "taxes_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "taxes_and_charges": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "taxes": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "sec_tax_breakup": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "other_charges_calculation": {
+                    "type": "string",
+                    "x-fieldtype": "Text Editor"
+                  },
+                  "totals": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "base_taxes_and_charges_added": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "base_taxes_and_charges_deducted": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "base_total_taxes_and_charges": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "column_break3": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "taxes_and_charges_added": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "taxes_and_charges_deducted": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "total_taxes_and_charges": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "section_break_42": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "apply_discount_on": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "base_discount_amount": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "column_break_44": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "additional_discount_percentage": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "discount_amount": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "section_break_46": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "base_grand_total": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "base_rounding_adjustment": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "base_in_words": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "base_rounded_total": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "column_break_50": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "grand_total": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "rounding_adjustment": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "rounded_total": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "in_words": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "disable_rounded_total": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "tc_name": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "terms": {
+                    "type": "string",
+                    "x-fieldtype": "Text Editor"
+                  },
+                  "status": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "amended_from": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "range": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "column_break4": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "project": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "per_billed": {
+                    "type": "number",
+                    "x-fieldtype": "Percent"
+                  },
+                  "subscription_detail": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "auto_repeat": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "printing_settings": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "letter_head": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "select_print_heading": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "language": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "group_same_items": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "column_break_97": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "other_details": {
+                    "type": "string",
+                    "x-fieldtype": "HTML"
+                  },
+                  "instructions": {
+                    "type": "string",
+                    "x-fieldtype": "Small Text"
+                  },
+                  "remarks": {
+                    "type": "string",
+                    "x-fieldtype": "Small Text"
+                  },
+                  "transporter_info": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "transporter_name": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "column_break5": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "lr_no": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "lr_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "is_internal_supplier": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "inter_company_reference": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "scan_barcode": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "billing_address": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "billing_address_display": {
+                    "type": "string",
+                    "x-fieldtype": "Text Editor"
+                  },
+                  "apply_putaway_rule": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "per_returned": {
+                    "type": "number",
+                    "x-fieldtype": "Percent"
+                  },
+                  "set_from_warehouse": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "represents_company": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "accounting_dimensions_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "cost_center": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "dimension_col_break": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "is_old_subcontracting_flow": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "address_and_contact_tab": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "terms_tab": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "more_info_tab": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "connections_tab": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "column_break_12": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "column_break_31": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "column_break_43": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "column_break_53": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "section_break_98": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "billing_address_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "status_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "additional_info_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_131": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "column_break_100": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "column_break_104": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "incoterm": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "named_place": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "subcontracting_receipt": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "tax_withholding_net_total": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "base_tax_withholding_net_total": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "dispatch_address": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "dispatch_address_display": {
+                    "type": "string",
+                    "x-fieldtype": "Text Editor"
+                  },
+                  "last_scanned_warehouse": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "item_wise_tax_details": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  }
+                },
+                "required": [
+                  "naming_series",
+                  "supplier",
+                  "posting_date",
+                  "posting_time",
+                  "company",
+                  "currency",
+                  "conversion_rate",
+                  "items",
+                  "base_net_total",
+                  "status"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Purchase Receipt",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

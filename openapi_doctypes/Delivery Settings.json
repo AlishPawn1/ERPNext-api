@@ -1,0 +1,140 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Delivery Settings": {
+      "get": {
+        "summary": "List Delivery Settings",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Delivery Settings",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "sb_dispatch": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "dispatch_template": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "dispatch_attachment": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "send_with_attachment": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "cb_delivery": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "stop_delay": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Delivery Settings/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Delivery Settings",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Delivery Settings",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "sb_dispatch": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "dispatch_template": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "dispatch_attachment": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "send_with_attachment": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "cb_delivery": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "stop_delay": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Delivery Settings",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

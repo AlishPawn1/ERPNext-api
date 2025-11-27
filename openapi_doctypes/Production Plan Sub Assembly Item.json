@@ -1,0 +1,340 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Production Plan Sub Assembly Item": {
+      "get": {
+        "summary": "List Production Plan Sub Assembly Item",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Production Plan Sub Assembly Item",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "item_name": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "column_break_3": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "work_order_details_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_7": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "purchase_order": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "received_qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "bom_no": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "production_plan_item": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "parent_item_code": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "bom_level": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "section_break_19": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "uom": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "stock_uom": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_22": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "description": {
+                    "type": "string",
+                    "x-fieldtype": "Small Text"
+                  },
+                  "production_item": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "indent": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "fg_warehouse": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "type_of_manufacturing": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "supplier": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "schedule_date": {
+                    "type": "string",
+                    "x-fieldtype": "Datetime"
+                  },
+                  "section_break_4rxf": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "actual_qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "column_break_xfhm": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "projected_qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "wo_produced_qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "required_qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "subcontracting_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "stock_reserved_qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "ordered_qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Production Plan Sub Assembly Item/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Production Plan Sub Assembly Item",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Production Plan Sub Assembly Item",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "item_name": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "column_break_3": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "work_order_details_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_7": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "purchase_order": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "received_qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "bom_no": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "production_plan_item": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "parent_item_code": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "bom_level": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "section_break_19": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "uom": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "stock_uom": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_22": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "description": {
+                    "type": "string",
+                    "x-fieldtype": "Small Text"
+                  },
+                  "production_item": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "indent": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "fg_warehouse": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "type_of_manufacturing": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "supplier": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "schedule_date": {
+                    "type": "string",
+                    "x-fieldtype": "Datetime"
+                  },
+                  "section_break_4rxf": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "actual_qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "column_break_xfhm": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "projected_qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "wo_produced_qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "required_qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "subcontracting_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "stock_reserved_qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "ordered_qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Production Plan Sub Assembly Item",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

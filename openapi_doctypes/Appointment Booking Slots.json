@@ -1,0 +1,126 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Appointment Booking Slots": {
+      "get": {
+        "summary": "List Appointment Booking Slots",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Appointment Booking Slots",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "day_of_week": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "from_time": {
+                    "type": "string",
+                    "x-fieldtype": "Time"
+                  },
+                  "to_time": {
+                    "type": "string",
+                    "x-fieldtype": "Time"
+                  }
+                },
+                "required": [
+                  "day_of_week",
+                  "from_time",
+                  "to_time"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Appointment Booking Slots/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Appointment Booking Slots",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Appointment Booking Slots",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "day_of_week": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "from_time": {
+                    "type": "string",
+                    "x-fieldtype": "Time"
+                  },
+                  "to_time": {
+                    "type": "string",
+                    "x-fieldtype": "Time"
+                  }
+                },
+                "required": [
+                  "day_of_week",
+                  "from_time",
+                  "to_time"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Appointment Booking Slots",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,468 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/GL Entry": {
+      "get": {
+        "summary": "List GL Entry",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create GL Entry",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "posting_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "transaction_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "account": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "party_type": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "party": {
+                    "type": "string",
+                    "x-fieldtype": "Dynamic Link"
+                  },
+                  "cost_center": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "debit": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "credit": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "account_currency": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "debit_in_account_currency": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "credit_in_account_currency": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "against": {
+                    "type": "string",
+                    "x-fieldtype": "Text"
+                  },
+                  "against_voucher_type": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "against_voucher": {
+                    "type": "string",
+                    "x-fieldtype": "Dynamic Link"
+                  },
+                  "voucher_type": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "voucher_no": {
+                    "type": "string",
+                    "x-fieldtype": "Dynamic Link"
+                  },
+                  "voucher_detail_no": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "project": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "remarks": {
+                    "type": "string",
+                    "x-fieldtype": "Text"
+                  },
+                  "is_opening": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "is_advance": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "fiscal_year": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "company": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "finance_book": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "to_rename": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "due_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "is_cancelled": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "transaction_currency": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "transaction_exchange_rate": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "debit_in_transaction_currency": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "credit_in_transaction_currency": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "voucher_subtype": {
+                    "type": "string",
+                    "x-fieldtype": "Small Text"
+                  },
+                  "dates_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_avko": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "account_details_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_ifvf": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "transaction_details_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "amounts_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_dpsx": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "more_info_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_bm1w": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "dimensions_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_lmnm": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "column_break_8abq": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "debit_in_reporting_currency": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "credit_in_reporting_currency": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "reporting_currency_exchange_rate": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/GL Entry/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get GL Entry",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update GL Entry",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "posting_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "transaction_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "account": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "party_type": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "party": {
+                    "type": "string",
+                    "x-fieldtype": "Dynamic Link"
+                  },
+                  "cost_center": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "debit": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "credit": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "account_currency": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "debit_in_account_currency": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "credit_in_account_currency": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "against": {
+                    "type": "string",
+                    "x-fieldtype": "Text"
+                  },
+                  "against_voucher_type": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "against_voucher": {
+                    "type": "string",
+                    "x-fieldtype": "Dynamic Link"
+                  },
+                  "voucher_type": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "voucher_no": {
+                    "type": "string",
+                    "x-fieldtype": "Dynamic Link"
+                  },
+                  "voucher_detail_no": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "project": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "remarks": {
+                    "type": "string",
+                    "x-fieldtype": "Text"
+                  },
+                  "is_opening": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "is_advance": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "fiscal_year": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "company": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "finance_book": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "to_rename": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "due_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "is_cancelled": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "transaction_currency": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "transaction_exchange_rate": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "debit_in_transaction_currency": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "credit_in_transaction_currency": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "voucher_subtype": {
+                    "type": "string",
+                    "x-fieldtype": "Small Text"
+                  },
+                  "dates_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_avko": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "account_details_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_ifvf": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "transaction_details_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "amounts_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_dpsx": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "more_info_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_bm1w": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "dimensions_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_lmnm": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "column_break_8abq": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "debit_in_reporting_currency": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "credit_in_reporting_currency": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "reporting_currency_exchange_rate": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete GL Entry",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

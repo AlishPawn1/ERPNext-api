@@ -1,0 +1,550 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Project": {
+      "get": {
+        "summary": "List Project",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Project",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "project_name": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "status": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "project_type": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "is_active": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "percent_complete_method": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "percent_complete": {
+                    "type": "number",
+                    "x-fieldtype": "Percent"
+                  },
+                  "column_break_5": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "project_template": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "expected_start_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "expected_end_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "priority": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "department": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "customer_details": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "customer": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_14": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "sales_order": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "users_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "users": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "copied_from": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "section_break0": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "notes": {
+                    "type": "string",
+                    "x-fieldtype": "Text Editor"
+                  },
+                  "section_break_18": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "actual_start_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "actual_time": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "column_break_20": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "actual_end_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "project_details": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "estimated_costing": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "total_costing_amount": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "total_purchase_cost": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "company": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_28": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "total_sales_amount": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "total_billable_amount": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "total_billed_amount": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "total_consumed_material_cost": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "cost_center": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "margin": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "gross_margin": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "column_break_37": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "per_gross_margin": {
+                    "type": "number",
+                    "x-fieldtype": "Percent"
+                  },
+                  "monitor_progress": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "collect_progress": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "holiday_list": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "frequency": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "from_time": {
+                    "type": "string",
+                    "x-fieldtype": "Time"
+                  },
+                  "to_time": {
+                    "type": "string",
+                    "x-fieldtype": "Time"
+                  },
+                  "first_email": {
+                    "type": "string",
+                    "x-fieldtype": "Time"
+                  },
+                  "second_email": {
+                    "type": "string",
+                    "x-fieldtype": "Time"
+                  },
+                  "daily_time_to_send": {
+                    "type": "string",
+                    "x-fieldtype": "Time"
+                  },
+                  "day_to_send": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "weekly_time_to_send": {
+                    "type": "string",
+                    "x-fieldtype": "Time"
+                  },
+                  "column_break_45": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "message": {
+                    "type": "string",
+                    "x-fieldtype": "Text"
+                  },
+                  "naming_series": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "subject": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  }
+                },
+                "required": [
+                  "project_name",
+                  "company",
+                  "naming_series"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Project/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Project",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Project",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "project_name": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "status": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "project_type": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "is_active": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "percent_complete_method": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "percent_complete": {
+                    "type": "number",
+                    "x-fieldtype": "Percent"
+                  },
+                  "column_break_5": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "project_template": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "expected_start_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "expected_end_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "priority": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "department": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "customer_details": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "customer": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_14": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "sales_order": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "users_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "users": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "copied_from": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "section_break0": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "notes": {
+                    "type": "string",
+                    "x-fieldtype": "Text Editor"
+                  },
+                  "section_break_18": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "actual_start_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "actual_time": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "column_break_20": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "actual_end_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "project_details": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "estimated_costing": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "total_costing_amount": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "total_purchase_cost": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "company": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_28": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "total_sales_amount": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "total_billable_amount": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "total_billed_amount": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "total_consumed_material_cost": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "cost_center": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "margin": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "gross_margin": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "column_break_37": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "per_gross_margin": {
+                    "type": "number",
+                    "x-fieldtype": "Percent"
+                  },
+                  "monitor_progress": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "collect_progress": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "holiday_list": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "frequency": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "from_time": {
+                    "type": "string",
+                    "x-fieldtype": "Time"
+                  },
+                  "to_time": {
+                    "type": "string",
+                    "x-fieldtype": "Time"
+                  },
+                  "first_email": {
+                    "type": "string",
+                    "x-fieldtype": "Time"
+                  },
+                  "second_email": {
+                    "type": "string",
+                    "x-fieldtype": "Time"
+                  },
+                  "daily_time_to_send": {
+                    "type": "string",
+                    "x-fieldtype": "Time"
+                  },
+                  "day_to_send": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "weekly_time_to_send": {
+                    "type": "string",
+                    "x-fieldtype": "Time"
+                  },
+                  "column_break_45": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "message": {
+                    "type": "string",
+                    "x-fieldtype": "Text"
+                  },
+                  "naming_series": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "subject": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  }
+                },
+                "required": [
+                  "project_name",
+                  "company",
+                  "naming_series"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Project",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

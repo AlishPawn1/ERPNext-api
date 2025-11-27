@@ -1,0 +1,148 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Bulk Transaction Log": {
+      "get": {
+        "summary": "List Bulk Transaction Log",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Bulk Transaction Log",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "log_entries": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "column_break_bsan": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "section_break_mdmv": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "succeeded": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "column_break_qryp": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "failed": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Bulk Transaction Log/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Bulk Transaction Log",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Bulk Transaction Log",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "log_entries": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "column_break_bsan": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "section_break_mdmv": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "succeeded": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "column_break_qryp": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "failed": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Bulk Transaction Log",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

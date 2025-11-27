@@ -1,0 +1,354 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Quality Inspection": {
+      "get": {
+        "summary": "List Quality Inspection",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Quality Inspection",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "naming_series": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "report_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "column_break_4": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "inspection_type": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "reference_type": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "reference_name": {
+                    "type": "string",
+                    "x-fieldtype": "Dynamic Link"
+                  },
+                  "section_break_7": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "item_code": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "item_serial_no": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "batch_no": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "sample_size": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "column_break1": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "item_name": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "description": {
+                    "type": "string",
+                    "x-fieldtype": "Small Text"
+                  },
+                  "section_break_14": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "inspected_by": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "verified_by": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "bom_no": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_17": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "remarks": {
+                    "type": "string",
+                    "x-fieldtype": "Text"
+                  },
+                  "amended_from": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "specification_details": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "quality_inspection_template": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "readings": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "status": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "manual_inspection": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "child_row_reference": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "company": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "print_settings_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "letter_head": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  }
+                },
+                "required": [
+                  "naming_series",
+                  "report_date",
+                  "inspection_type",
+                  "reference_type",
+                  "reference_name",
+                  "item_code",
+                  "sample_size",
+                  "inspected_by",
+                  "status"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Quality Inspection/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Quality Inspection",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Quality Inspection",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "naming_series": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "report_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "column_break_4": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "inspection_type": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "reference_type": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "reference_name": {
+                    "type": "string",
+                    "x-fieldtype": "Dynamic Link"
+                  },
+                  "section_break_7": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "item_code": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "item_serial_no": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "batch_no": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "sample_size": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "column_break1": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "item_name": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "description": {
+                    "type": "string",
+                    "x-fieldtype": "Small Text"
+                  },
+                  "section_break_14": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "inspected_by": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "verified_by": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "bom_no": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_17": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "remarks": {
+                    "type": "string",
+                    "x-fieldtype": "Text"
+                  },
+                  "amended_from": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "specification_details": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "quality_inspection_template": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "readings": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "status": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "manual_inspection": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "child_row_reference": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "company": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "print_settings_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "letter_head": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  }
+                },
+                "required": [
+                  "naming_series",
+                  "report_date",
+                  "inspection_type",
+                  "reference_type",
+                  "reference_name",
+                  "item_code",
+                  "sample_size",
+                  "inspected_by",
+                  "status"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Quality Inspection",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

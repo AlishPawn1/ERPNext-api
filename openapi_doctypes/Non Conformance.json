@@ -1,0 +1,182 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Non Conformance": {
+      "get": {
+        "summary": "List Non Conformance",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Non Conformance",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "subject": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "procedure": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "status": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "section_break_4": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "details": {
+                    "type": "string",
+                    "x-fieldtype": "Text Editor"
+                  },
+                  "process_owner": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "column_break_4": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "full_name": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "corrective_action": {
+                    "type": "string",
+                    "x-fieldtype": "Text Editor"
+                  },
+                  "preventive_action": {
+                    "type": "string",
+                    "x-fieldtype": "Text Editor"
+                  }
+                },
+                "required": [
+                  "subject",
+                  "procedure",
+                  "status"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Non Conformance/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Non Conformance",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Non Conformance",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "subject": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "procedure": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "status": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "section_break_4": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "details": {
+                    "type": "string",
+                    "x-fieldtype": "Text Editor"
+                  },
+                  "process_owner": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "column_break_4": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "full_name": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "corrective_action": {
+                    "type": "string",
+                    "x-fieldtype": "Text Editor"
+                  },
+                  "preventive_action": {
+                    "type": "string",
+                    "x-fieldtype": "Text Editor"
+                  }
+                },
+                "required": [
+                  "subject",
+                  "procedure",
+                  "status"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Non Conformance",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

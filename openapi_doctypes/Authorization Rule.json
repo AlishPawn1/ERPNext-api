@@ -1,0 +1,244 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Authorization Rule": {
+      "get": {
+        "summary": "List Authorization Rule",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Authorization Rule",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "transaction": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "based_on": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "customer_or_item": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "master_name": {
+                    "type": "string",
+                    "x-fieldtype": "Dynamic Link"
+                  },
+                  "column_break_3": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "company": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "section_break_17": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "value": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "section_break_7": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "system_role": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "to_emp": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_10": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "system_user": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "to_designation": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "section_break_13": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "approving_role": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_15": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "approving_user": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  }
+                },
+                "required": [
+                  "transaction",
+                  "based_on"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Authorization Rule/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Authorization Rule",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Authorization Rule",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "transaction": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "based_on": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "customer_or_item": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "master_name": {
+                    "type": "string",
+                    "x-fieldtype": "Dynamic Link"
+                  },
+                  "column_break_3": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "company": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "section_break_17": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "value": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "section_break_7": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "system_role": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "to_emp": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_10": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "system_user": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "to_designation": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "section_break_13": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "approving_role": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_15": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "approving_user": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  }
+                },
+                "required": [
+                  "transaction",
+                  "based_on"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Authorization Rule",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

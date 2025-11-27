@@ -1,0 +1,116 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Tax Withheld Vouchers": {
+      "get": {
+        "summary": "List Tax Withheld Vouchers",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Tax Withheld Vouchers",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "voucher_type": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "voucher_name": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "taxable_amount": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Tax Withheld Vouchers/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Tax Withheld Vouchers",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Tax Withheld Vouchers",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "voucher_type": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "voucher_name": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "taxable_amount": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Tax Withheld Vouchers",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,140 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Employee External Work History": {
+      "get": {
+        "summary": "List Employee External Work History",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Employee External Work History",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "company_name": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "designation": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "salary": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "address": {
+                    "type": "string",
+                    "x-fieldtype": "Small Text"
+                  },
+                  "contact": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "total_experience": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Employee External Work History/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Employee External Work History",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Employee External Work History",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "company_name": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "designation": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "salary": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "address": {
+                    "type": "string",
+                    "x-fieldtype": "Small Text"
+                  },
+                  "contact": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "total_experience": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Employee External Work History",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

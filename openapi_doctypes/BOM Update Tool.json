@@ -1,0 +1,148 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/BOM Update Tool": {
+      "get": {
+        "summary": "List BOM Update Tool",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create BOM Update Tool",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "replace_bom_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "current_bom": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "new_bom": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "replace": {
+                    "type": "string",
+                    "x-fieldtype": "Button"
+                  },
+                  "update_cost_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "update_latest_price_in_all_boms": {
+                    "type": "string",
+                    "x-fieldtype": "Button"
+                  }
+                },
+                "required": [
+                  "current_bom",
+                  "new_bom"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/BOM Update Tool/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get BOM Update Tool",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update BOM Update Tool",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "replace_bom_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "current_bom": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "new_bom": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "replace": {
+                    "type": "string",
+                    "x-fieldtype": "Button"
+                  },
+                  "update_cost_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "update_latest_price_in_all_boms": {
+                    "type": "string",
+                    "x-fieldtype": "Button"
+                  }
+                },
+                "required": [
+                  "current_bom",
+                  "new_bom"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete BOM Update Tool",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,260 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Lower Deduction Certificate": {
+      "get": {
+        "summary": "List Lower Deduction Certificate",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Lower Deduction Certificate",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "certificate_no": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "section_break_3": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "supplier": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "pan_no": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "validity_details_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "valid_upto": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "section_break_9": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "rate": {
+                    "type": "number",
+                    "x-fieldtype": "Percent"
+                  },
+                  "certificate_limit": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "certificate_details_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_3": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "column_break_10": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "column_break_14": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "column_break_7": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "valid_from": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "fiscal_year": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "tax_withholding_category": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "company": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  }
+                },
+                "required": [
+                  "certificate_no",
+                  "supplier",
+                  "pan_no",
+                  "valid_upto",
+                  "rate",
+                  "certificate_limit",
+                  "valid_from",
+                  "fiscal_year",
+                  "tax_withholding_category",
+                  "company"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Lower Deduction Certificate/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Lower Deduction Certificate",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Lower Deduction Certificate",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "certificate_no": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "section_break_3": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "supplier": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "pan_no": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "validity_details_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "valid_upto": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "section_break_9": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "rate": {
+                    "type": "number",
+                    "x-fieldtype": "Percent"
+                  },
+                  "certificate_limit": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "certificate_details_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_3": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "column_break_10": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "column_break_14": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "column_break_7": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "valid_from": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "fiscal_year": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "tax_withholding_category": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "company": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  }
+                },
+                "required": [
+                  "certificate_no",
+                  "supplier",
+                  "pan_no",
+                  "valid_upto",
+                  "rate",
+                  "certificate_limit",
+                  "valid_from",
+                  "fiscal_year",
+                  "tax_withholding_category",
+                  "company"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Lower Deduction Certificate",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

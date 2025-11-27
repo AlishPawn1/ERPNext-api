@@ -1,0 +1,298 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Asset Depreciation Schedule": {
+      "get": {
+        "summary": "List Asset Depreciation Schedule",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Asset Depreciation Schedule",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "asset": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "naming_series": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "amended_from": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_2": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "depreciation_details_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "finance_book": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "depreciation_method": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "rate_of_depreciation": {
+                    "type": "number",
+                    "x-fieldtype": "Percent"
+                  },
+                  "column_break_8": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "total_number_of_depreciations": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "depreciation_schedule_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "depreciation_schedule": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "details_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "notes": {
+                    "type": "string",
+                    "x-fieldtype": "Small Text"
+                  },
+                  "status": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "frequency_of_depreciation": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "expected_value_after_useful_life": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "finance_book_id": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "opening_accumulated_depreciation": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "opening_number_of_booked_depreciations": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "daily_prorata_based": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "shift_based": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "company": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "value_after_depreciation": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "net_purchase_amount": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  }
+                },
+                "required": [
+                  "asset"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Asset Depreciation Schedule/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Asset Depreciation Schedule",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Asset Depreciation Schedule",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "asset": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "naming_series": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "amended_from": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_2": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "depreciation_details_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "finance_book": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "depreciation_method": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "rate_of_depreciation": {
+                    "type": "number",
+                    "x-fieldtype": "Percent"
+                  },
+                  "column_break_8": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "total_number_of_depreciations": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "depreciation_schedule_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "depreciation_schedule": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "details_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "notes": {
+                    "type": "string",
+                    "x-fieldtype": "Small Text"
+                  },
+                  "status": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "frequency_of_depreciation": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "expected_value_after_useful_life": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "finance_book_id": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "opening_accumulated_depreciation": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "opening_number_of_booked_depreciations": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "daily_prorata_based": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "shift_based": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "company": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "value_after_depreciation": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "net_purchase_amount": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  }
+                },
+                "required": [
+                  "asset"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Asset Depreciation Schedule",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

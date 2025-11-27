@@ -1,0 +1,242 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Overdue Payment": {
+      "get": {
+        "summary": "List Overdue Payment",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Overdue Payment",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "payment_term": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "section_break_15": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "description": {
+                    "type": "string",
+                    "x-fieldtype": "Small Text"
+                  },
+                  "section_break_4": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "due_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "mode_of_payment": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_5": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "invoice_portion": {
+                    "type": "number",
+                    "x-fieldtype": "Percent"
+                  },
+                  "payment_amount": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "outstanding": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "paid_amount": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "discounted_amount": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "sales_invoice": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "payment_schedule": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "overdue_days": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "dunning_level": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "section_break_16": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "interest": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  }
+                },
+                "required": [
+                  "sales_invoice"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Overdue Payment/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Overdue Payment",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Overdue Payment",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "payment_term": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "section_break_15": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "description": {
+                    "type": "string",
+                    "x-fieldtype": "Small Text"
+                  },
+                  "section_break_4": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "due_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "mode_of_payment": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_5": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "invoice_portion": {
+                    "type": "number",
+                    "x-fieldtype": "Percent"
+                  },
+                  "payment_amount": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "outstanding": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "paid_amount": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "discounted_amount": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "sales_invoice": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "payment_schedule": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "overdue_days": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "dunning_level": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "section_break_16": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "interest": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  }
+                },
+                "required": [
+                  "sales_invoice"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Overdue Payment",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

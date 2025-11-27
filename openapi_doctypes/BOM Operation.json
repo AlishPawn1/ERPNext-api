@@ -1,0 +1,372 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/BOM Operation": {
+      "get": {
+        "summary": "List BOM Operation",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create BOM Operation",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "operation": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "workstation": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "description": {
+                    "type": "string",
+                    "x-fieldtype": "Text Editor"
+                  },
+                  "col_break1": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "hour_rate": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "time_in_mins": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "fixed_time": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "operating_cost": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "base_hour_rate": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "base_operating_cost": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "image": {
+                    "type": "string",
+                    "x-fieldtype": "Attach"
+                  },
+                  "batch_size": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "sequence_id": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "cost_per_unit": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "base_cost_per_unit": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "costing_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_11": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "more_information_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_18": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "set_cost_based_on_bom_qty": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "workstation_type": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "finished_good": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "bom_no": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "finished_good_qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "is_final_finished_good": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "warehouse_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "wip_warehouse": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_lbhy": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "fg_warehouse": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "source_warehouse": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "is_subcontracted": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "add_raw_materials": {
+                    "type": "string",
+                    "x-fieldtype": "Button"
+                  },
+                  "skip_material_transfer": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "backflush_from_wip_warehouse": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  }
+                },
+                "required": [
+                  "operation",
+                  "time_in_mins"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/BOM Operation/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get BOM Operation",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update BOM Operation",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "operation": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "workstation": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "description": {
+                    "type": "string",
+                    "x-fieldtype": "Text Editor"
+                  },
+                  "col_break1": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "hour_rate": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "time_in_mins": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "fixed_time": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "operating_cost": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "base_hour_rate": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "base_operating_cost": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "image": {
+                    "type": "string",
+                    "x-fieldtype": "Attach"
+                  },
+                  "batch_size": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "sequence_id": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "cost_per_unit": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "base_cost_per_unit": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "costing_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_11": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "more_information_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_18": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "set_cost_based_on_bom_qty": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "workstation_type": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "finished_good": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "bom_no": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "finished_good_qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "is_final_finished_good": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "warehouse_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "wip_warehouse": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_lbhy": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "fg_warehouse": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "source_warehouse": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "is_subcontracted": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "add_raw_materials": {
+                    "type": "string",
+                    "x-fieldtype": "Button"
+                  },
+                  "skip_material_transfer": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "backflush_from_wip_warehouse": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  }
+                },
+                "required": [
+                  "operation",
+                  "time_in_mins"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete BOM Operation",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

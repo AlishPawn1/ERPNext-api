@@ -1,0 +1,400 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Budget": {
+      "get": {
+        "summary": "List Budget",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Budget",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "budget_against": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "company": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "cost_center": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "project": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_3": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "amended_from": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "section_break_6": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "applicable_on_material_request": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "action_if_annual_budget_exceeded_on_mr": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "action_if_accumulated_monthly_budget_exceeded_on_mr": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "column_break_13": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "applicable_on_purchase_order": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "action_if_annual_budget_exceeded_on_po": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "action_if_accumulated_monthly_budget_exceeded_on_po": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "section_break_16": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "applicable_on_booking_actual_expenses": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "action_if_annual_budget_exceeded": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "action_if_accumulated_monthly_budget_exceeded": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "naming_series": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "control_action_for_cumulative_expense_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "applicable_on_cumulative_expense": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "action_if_annual_exceeded_on_cumulative_expense": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "action_if_accumulated_monthly_exceeded_on_cumulative_expense": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "section_break_fpdt": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "budget_distribution": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "account": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "budget_amount": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "section_break_kkan": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "revision_of": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "distribute_equally": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "section_break_nwug": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "from_fiscal_year": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "to_fiscal_year": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "budget_start_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "budget_end_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "distribution_frequency": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  }
+                },
+                "required": [
+                  "budget_against",
+                  "company",
+                  "naming_series",
+                  "account",
+                  "budget_amount",
+                  "from_fiscal_year",
+                  "to_fiscal_year",
+                  "distribution_frequency"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Budget/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Budget",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Budget",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "budget_against": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "company": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "cost_center": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "project": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_3": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "amended_from": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "section_break_6": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "applicable_on_material_request": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "action_if_annual_budget_exceeded_on_mr": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "action_if_accumulated_monthly_budget_exceeded_on_mr": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "column_break_13": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "applicable_on_purchase_order": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "action_if_annual_budget_exceeded_on_po": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "action_if_accumulated_monthly_budget_exceeded_on_po": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "section_break_16": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "applicable_on_booking_actual_expenses": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "action_if_annual_budget_exceeded": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "action_if_accumulated_monthly_budget_exceeded": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "naming_series": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "control_action_for_cumulative_expense_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "applicable_on_cumulative_expense": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "action_if_annual_exceeded_on_cumulative_expense": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "action_if_accumulated_monthly_exceeded_on_cumulative_expense": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "section_break_fpdt": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "budget_distribution": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "account": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "budget_amount": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "section_break_kkan": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "revision_of": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "distribute_equally": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "section_break_nwug": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "from_fiscal_year": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "to_fiscal_year": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "budget_start_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "budget_end_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "distribution_frequency": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  }
+                },
+                "required": [
+                  "budget_against",
+                  "company",
+                  "naming_series",
+                  "account",
+                  "budget_amount",
+                  "from_fiscal_year",
+                  "to_fiscal_year",
+                  "distribution_frequency"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Budget",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

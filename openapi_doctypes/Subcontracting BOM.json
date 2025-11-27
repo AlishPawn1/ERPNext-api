@@ -1,0 +1,212 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Subcontracting BOM": {
+      "get": {
+        "summary": "List Subcontracting BOM",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Subcontracting BOM",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "is_active": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "section_break_dsjm": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "finished_good": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "finished_good_qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "finished_good_bom": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "section_break_qdw9": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "service_item": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "service_item_qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "service_item_uom": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "conversion_factor": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "column_break_quoy": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "finished_good_uom": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_uzmw": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  }
+                },
+                "required": [
+                  "finished_good",
+                  "finished_good_qty",
+                  "finished_good_bom",
+                  "service_item",
+                  "service_item_qty",
+                  "service_item_uom"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Subcontracting BOM/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Subcontracting BOM",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Subcontracting BOM",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "is_active": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "section_break_dsjm": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "finished_good": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "finished_good_qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "finished_good_bom": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "section_break_qdw9": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "service_item": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "service_item_qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "service_item_uom": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "conversion_factor": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "column_break_quoy": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "finished_good_uom": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_uzmw": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  }
+                },
+                "required": [
+                  "finished_good",
+                  "finished_good_qty",
+                  "finished_good_bom",
+                  "service_item",
+                  "service_item_qty",
+                  "service_item_uom"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Subcontracting BOM",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

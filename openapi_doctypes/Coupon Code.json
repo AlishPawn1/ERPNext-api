@@ -1,0 +1,220 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Coupon Code": {
+      "get": {
+        "summary": "List Coupon Code",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Coupon Code",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "coupon_name": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "coupon_type": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "customer": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_4": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "coupon_code": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "pricing_rule": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "uses": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "valid_from": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "valid_upto": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "maximum_use": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "used": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "column_break_11": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "description": {
+                    "type": "string",
+                    "x-fieldtype": "Text Editor"
+                  },
+                  "amended_from": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "from_external_ecomm_platform": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  }
+                },
+                "required": [
+                  "coupon_name",
+                  "coupon_type"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Coupon Code/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Coupon Code",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Coupon Code",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "coupon_name": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "coupon_type": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "customer": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_4": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "coupon_code": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "pricing_rule": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "uses": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "valid_from": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "valid_upto": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "maximum_use": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "used": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "column_break_11": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "description": {
+                    "type": "string",
+                    "x-fieldtype": "Text Editor"
+                  },
+                  "amended_from": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "from_external_ecomm_platform": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  }
+                },
+                "required": [
+                  "coupon_name",
+                  "coupon_type"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Coupon Code",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

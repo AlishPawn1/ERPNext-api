@@ -1,0 +1,148 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Contract Template": {
+      "get": {
+        "summary": "List Contract Template",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Contract Template",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "title": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "contract_terms": {
+                    "type": "string",
+                    "x-fieldtype": "Text Editor"
+                  },
+                  "sb_fulfilment": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "requires_fulfilment": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "fulfilment_terms": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "section_break_6": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "contract_template_help": {
+                    "type": "string",
+                    "x-fieldtype": "HTML"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Contract Template/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Contract Template",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Contract Template",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "title": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "contract_terms": {
+                    "type": "string",
+                    "x-fieldtype": "Text Editor"
+                  },
+                  "sb_fulfilment": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "requires_fulfilment": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "fulfilment_terms": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "section_break_6": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "contract_template_help": {
+                    "type": "string",
+                    "x-fieldtype": "HTML"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Contract Template",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

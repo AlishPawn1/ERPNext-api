@@ -1,0 +1,170 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Global Defaults": {
+      "get": {
+        "summary": "List Global Defaults",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Global Defaults",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "default_company": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "country": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "default_distance_unit": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_8": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "default_currency": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "hide_currency_symbol": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "disable_rounded_total": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "disable_in_words": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "demo_company": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  }
+                },
+                "required": [
+                  "default_currency"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Global Defaults/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Global Defaults",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Global Defaults",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "default_company": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "country": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "default_distance_unit": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_8": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "default_currency": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "hide_currency_symbol": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "disable_rounded_total": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "disable_in_words": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "demo_company": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  }
+                },
+                "required": [
+                  "default_currency"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Global Defaults",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

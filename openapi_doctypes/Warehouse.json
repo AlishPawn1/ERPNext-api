@@ -1,0 +1,364 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Warehouse": {
+      "get": {
+        "summary": "List Warehouse",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Warehouse",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "warehouse_detail": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "warehouse_name": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "is_group": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "company": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "disabled": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "column_break_4": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "account": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "address_and_contact": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "address_html": {
+                    "type": "string",
+                    "x-fieldtype": "HTML"
+                  },
+                  "column_break_10": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "contact_html": {
+                    "type": "string",
+                    "x-fieldtype": "HTML"
+                  },
+                  "warehouse_contact_info": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "email_id": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "phone_no": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "mobile_no": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "column_break0": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "address_line_1": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "address_line_2": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "city": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "state": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "pin": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "tree_details": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "parent_warehouse": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "lft": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "rgt": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "old_parent": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "warehouse_type": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_3": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "default_in_transit_warehouse": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "transit_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_qajx": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "is_rejected_warehouse": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "customer": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  }
+                },
+                "required": [
+                  "warehouse_name",
+                  "company"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Warehouse/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Warehouse",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Warehouse",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "warehouse_detail": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "warehouse_name": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "is_group": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "company": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "disabled": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "column_break_4": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "account": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "address_and_contact": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "address_html": {
+                    "type": "string",
+                    "x-fieldtype": "HTML"
+                  },
+                  "column_break_10": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "contact_html": {
+                    "type": "string",
+                    "x-fieldtype": "HTML"
+                  },
+                  "warehouse_contact_info": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "email_id": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "phone_no": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "mobile_no": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "column_break0": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "address_line_1": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "address_line_2": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "city": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "state": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "pin": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "tree_details": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "parent_warehouse": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "lft": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "rgt": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "old_parent": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "warehouse_type": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_3": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "default_in_transit_warehouse": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "transit_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_qajx": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "is_rejected_warehouse": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "customer": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  }
+                },
+                "required": [
+                  "warehouse_name",
+                  "company"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Warehouse",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

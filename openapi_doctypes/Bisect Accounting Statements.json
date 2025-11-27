@@ -1,0 +1,308 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Bisect Accounting Statements": {
+      "get": {
+        "summary": "List Bisect Accounting Statements",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Bisect Accounting Statements",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "column_break_qxbi": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "from_date": {
+                    "type": "string",
+                    "x-fieldtype": "Datetime"
+                  },
+                  "to_date": {
+                    "type": "string",
+                    "x-fieldtype": "Datetime"
+                  },
+                  "algorithm": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "column_break_iwny": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "current_node": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "section_break_hmsy": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "current_from_date": {
+                    "type": "string",
+                    "x-fieldtype": "Datetime"
+                  },
+                  "current_to_date": {
+                    "type": "string",
+                    "x-fieldtype": "Datetime"
+                  },
+                  "column_break_uqyd": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "section_break_hbyo": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "p_l_summary": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "b_s_summary": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "difference": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "column_break_aivo": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "column_break_gvwx": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "company": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_hcam": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "section_break_ngid": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "section_break_8ph9": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "bisect_heatmap": {
+                    "type": "string",
+                    "x-fieldtype": "HTML"
+                  },
+                  "heading_cppb": {
+                    "type": "string",
+                    "x-fieldtype": "Heading"
+                  },
+                  "balance_sheet_summary": {
+                    "type": "string",
+                    "x-fieldtype": "Heading"
+                  },
+                  "difference_heading": {
+                    "type": "string",
+                    "x-fieldtype": "Heading"
+                  },
+                  "bisecting_from": {
+                    "type": "string",
+                    "x-fieldtype": "Heading"
+                  },
+                  "bisecting_to": {
+                    "type": "string",
+                    "x-fieldtype": "Heading"
+                  },
+                  "section_break_cvfg": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Bisect Accounting Statements/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Bisect Accounting Statements",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Bisect Accounting Statements",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "column_break_qxbi": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "from_date": {
+                    "type": "string",
+                    "x-fieldtype": "Datetime"
+                  },
+                  "to_date": {
+                    "type": "string",
+                    "x-fieldtype": "Datetime"
+                  },
+                  "algorithm": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "column_break_iwny": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "current_node": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "section_break_hmsy": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "current_from_date": {
+                    "type": "string",
+                    "x-fieldtype": "Datetime"
+                  },
+                  "current_to_date": {
+                    "type": "string",
+                    "x-fieldtype": "Datetime"
+                  },
+                  "column_break_uqyd": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "section_break_hbyo": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "p_l_summary": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "b_s_summary": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "difference": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "column_break_aivo": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "column_break_gvwx": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "company": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_hcam": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "section_break_ngid": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "section_break_8ph9": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "bisect_heatmap": {
+                    "type": "string",
+                    "x-fieldtype": "HTML"
+                  },
+                  "heading_cppb": {
+                    "type": "string",
+                    "x-fieldtype": "Heading"
+                  },
+                  "balance_sheet_summary": {
+                    "type": "string",
+                    "x-fieldtype": "Heading"
+                  },
+                  "difference_heading": {
+                    "type": "string",
+                    "x-fieldtype": "Heading"
+                  },
+                  "bisecting_from": {
+                    "type": "string",
+                    "x-fieldtype": "Heading"
+                  },
+                  "bisecting_to": {
+                    "type": "string",
+                    "x-fieldtype": "Heading"
+                  },
+                  "section_break_cvfg": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Bisect Accounting Statements",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

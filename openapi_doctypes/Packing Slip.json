@@ -1,0 +1,280 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Packing Slip": {
+      "get": {
+        "summary": "List Packing Slip",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Packing Slip",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "packing_slip_details": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break0": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "delivery_note": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break1": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "naming_series": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "section_break0": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break2": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "from_case_no": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "column_break3": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "to_case_no": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "package_item_details": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "items": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "package_weight_details": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "net_weight_pkg": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "net_weight_uom": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break4": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "gross_weight_pkg": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "gross_weight_uom": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "letter_head_details": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "letter_head": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "misc_details": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "amended_from": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  }
+                },
+                "required": [
+                  "delivery_note",
+                  "naming_series",
+                  "from_case_no",
+                  "items"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Packing Slip/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Packing Slip",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Packing Slip",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "packing_slip_details": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break0": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "delivery_note": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break1": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "naming_series": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "section_break0": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break2": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "from_case_no": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "column_break3": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "to_case_no": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "package_item_details": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "items": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "package_weight_details": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "net_weight_pkg": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "net_weight_uom": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break4": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "gross_weight_pkg": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "gross_weight_uom": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "letter_head_details": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "letter_head": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "misc_details": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "amended_from": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  }
+                },
+                "required": [
+                  "delivery_note",
+                  "naming_series",
+                  "from_case_no",
+                  "items"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Packing Slip",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

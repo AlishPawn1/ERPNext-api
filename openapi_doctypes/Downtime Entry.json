@@ -1,0 +1,196 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Downtime Entry": {
+      "get": {
+        "summary": "List Downtime Entry",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Downtime Entry",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "workstation": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "from_time": {
+                    "type": "string",
+                    "x-fieldtype": "Datetime"
+                  },
+                  "to_time": {
+                    "type": "string",
+                    "x-fieldtype": "Datetime"
+                  },
+                  "column_break_4": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "operator": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "downtime_reason_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "downtime": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "stop_reason": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "column_break_9": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "remarks": {
+                    "type": "string",
+                    "x-fieldtype": "Text"
+                  },
+                  "naming_series": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  }
+                },
+                "required": [
+                  "workstation",
+                  "from_time",
+                  "to_time",
+                  "operator",
+                  "stop_reason",
+                  "naming_series"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Downtime Entry/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Downtime Entry",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Downtime Entry",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "workstation": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "from_time": {
+                    "type": "string",
+                    "x-fieldtype": "Datetime"
+                  },
+                  "to_time": {
+                    "type": "string",
+                    "x-fieldtype": "Datetime"
+                  },
+                  "column_break_4": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "operator": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "downtime_reason_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "downtime": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "stop_reason": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "column_break_9": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "remarks": {
+                    "type": "string",
+                    "x-fieldtype": "Text"
+                  },
+                  "naming_series": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  }
+                },
+                "required": [
+                  "workstation",
+                  "from_time",
+                  "to_time",
+                  "operator",
+                  "stop_reason",
+                  "naming_series"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Downtime Entry",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

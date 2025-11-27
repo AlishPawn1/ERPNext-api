@@ -1,0 +1,290 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Invoice Discounting": {
+      "get": {
+        "summary": "List Invoice Discounting",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Invoice Discounting",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "posting_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "loan_start_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "loan_period": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "loan_end_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "column_break_3": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "status": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "company": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "section_break_5": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "invoices": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "section_break_7": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "total_amount": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "column_break_9": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "bank_charges": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "section_break_6": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "short_term_loan": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "bank_account": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "bank_charges_account": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_15": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "accounts_receivable_credit": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "accounts_receivable_discounted": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "accounts_receivable_unpaid": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "amended_from": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  }
+                },
+                "required": [
+                  "posting_date",
+                  "company",
+                  "invoices",
+                  "short_term_loan",
+                  "bank_account",
+                  "bank_charges_account",
+                  "accounts_receivable_credit",
+                  "accounts_receivable_discounted",
+                  "accounts_receivable_unpaid"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Invoice Discounting/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Invoice Discounting",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Invoice Discounting",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "posting_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "loan_start_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "loan_period": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "loan_end_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "column_break_3": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "status": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "company": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "section_break_5": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "invoices": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "section_break_7": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "total_amount": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "column_break_9": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "bank_charges": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "section_break_6": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "short_term_loan": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "bank_account": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "bank_charges_account": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_15": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "accounts_receivable_credit": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "accounts_receivable_discounted": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "accounts_receivable_unpaid": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "amended_from": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  }
+                },
+                "required": [
+                  "posting_date",
+                  "company",
+                  "invoices",
+                  "short_term_loan",
+                  "bank_account",
+                  "bank_charges_account",
+                  "accounts_receivable_credit",
+                  "accounts_receivable_discounted",
+                  "accounts_receivable_unpaid"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Invoice Discounting",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

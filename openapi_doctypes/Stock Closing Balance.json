@@ -1,0 +1,292 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Stock Closing Balance": {
+      "get": {
+        "summary": "List Stock Closing Balance",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Stock Closing Balance",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "item_code": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "warehouse": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "posting_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "posting_time": {
+                    "type": "string",
+                    "x-fieldtype": "Time"
+                  },
+                  "posting_datetime": {
+                    "type": "string",
+                    "x-fieldtype": "Datetime"
+                  },
+                  "section_break_11": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "actual_qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "column_break_17": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "valuation_rate": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "stock_value": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "section_break_21": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "company": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "stock_uom": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_rvdz": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "column_break_usgq": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "stock_value_difference": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "section_break_fxjm": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "item_name": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "item_group": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_ljle": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "stock_closing_entry": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "inventory_dimension_key": {
+                    "type": "string",
+                    "x-fieldtype": "Small Text"
+                  },
+                  "batch_no": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "stock_ageing_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "fifo_queue": {
+                    "type": "string",
+                    "x-fieldtype": "Long Text"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Stock Closing Balance/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Stock Closing Balance",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Stock Closing Balance",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "item_code": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "warehouse": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "posting_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "posting_time": {
+                    "type": "string",
+                    "x-fieldtype": "Time"
+                  },
+                  "posting_datetime": {
+                    "type": "string",
+                    "x-fieldtype": "Datetime"
+                  },
+                  "section_break_11": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "actual_qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "column_break_17": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "valuation_rate": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "stock_value": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "section_break_21": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "company": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "stock_uom": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_rvdz": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "column_break_usgq": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "stock_value_difference": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "section_break_fxjm": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "item_name": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "item_group": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_ljle": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "stock_closing_entry": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "inventory_dimension_key": {
+                    "type": "string",
+                    "x-fieldtype": "Small Text"
+                  },
+                  "batch_no": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "stock_ageing_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "fifo_queue": {
+                    "type": "string",
+                    "x-fieldtype": "Long Text"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Stock Closing Balance",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

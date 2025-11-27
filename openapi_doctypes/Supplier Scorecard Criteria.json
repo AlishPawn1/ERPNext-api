@@ -1,0 +1,134 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Supplier Scorecard Criteria": {
+      "get": {
+        "summary": "List Supplier Scorecard Criteria",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Supplier Scorecard Criteria",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "criteria_name": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "max_score": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "formula": {
+                    "type": "string",
+                    "x-fieldtype": "Small Text"
+                  },
+                  "weight": {
+                    "type": "number",
+                    "x-fieldtype": "Percent"
+                  }
+                },
+                "required": [
+                  "criteria_name",
+                  "max_score",
+                  "formula"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Supplier Scorecard Criteria/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Supplier Scorecard Criteria",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Supplier Scorecard Criteria",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "criteria_name": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "max_score": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "formula": {
+                    "type": "string",
+                    "x-fieldtype": "Small Text"
+                  },
+                  "weight": {
+                    "type": "number",
+                    "x-fieldtype": "Percent"
+                  }
+                },
+                "required": [
+                  "criteria_name",
+                  "max_score",
+                  "formula"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Supplier Scorecard Criteria",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

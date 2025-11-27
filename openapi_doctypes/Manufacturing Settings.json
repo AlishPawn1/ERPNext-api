@@ -1,0 +1,364 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Manufacturing Settings": {
+      "get": {
+        "summary": "List Manufacturing Settings",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Manufacturing Settings",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "capacity_planning": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "allow_overtime": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "allow_production_on_holidays": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "column_break_3": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "capacity_planning_for_days": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "mins_between_operations": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "overproduction_percentage_for_sales_order": {
+                    "type": "number",
+                    "x-fieldtype": "Percent"
+                  },
+                  "overproduction_percentage_for_work_order": {
+                    "type": "number",
+                    "x-fieldtype": "Percent"
+                  },
+                  "backflush_raw_materials_based_on": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "material_consumption": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "update_bom_costs_automatically": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "disable_capacity_planning": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "over_production_for_sales_and_work_order_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "raw_materials_consumption_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_16": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "other_settings_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_5": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "column_break_23": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "make_serial_no_batch_from_work_order": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "add_corrective_operation_cost_in_finished_good_valuation": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "job_card_section": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "column_break_24": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "job_card_excess_transfer": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "get_rm_cost_from_consumption_entry": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "bom_and_work_order_tab": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "bom_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_lhyt": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "validate_components_quantities_per_bom": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "set_op_cost_and_scrap_from_sub_assemblies": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "enforce_time_logs": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "section_break_xhtl": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_kemp": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "transfer_extra_materials_percentage": {
+                    "type": "number",
+                    "x-fieldtype": "Percent"
+                  },
+                  "allow_editing_of_items_and_quantities_in_work_order": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Manufacturing Settings/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Manufacturing Settings",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Manufacturing Settings",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "capacity_planning": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "allow_overtime": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "allow_production_on_holidays": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "column_break_3": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "capacity_planning_for_days": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "mins_between_operations": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "overproduction_percentage_for_sales_order": {
+                    "type": "number",
+                    "x-fieldtype": "Percent"
+                  },
+                  "overproduction_percentage_for_work_order": {
+                    "type": "number",
+                    "x-fieldtype": "Percent"
+                  },
+                  "backflush_raw_materials_based_on": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "material_consumption": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "update_bom_costs_automatically": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "disable_capacity_planning": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "over_production_for_sales_and_work_order_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "raw_materials_consumption_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_16": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "other_settings_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_5": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "column_break_23": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "make_serial_no_batch_from_work_order": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "add_corrective_operation_cost_in_finished_good_valuation": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "job_card_section": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "column_break_24": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "job_card_excess_transfer": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "get_rm_cost_from_consumption_entry": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "bom_and_work_order_tab": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "bom_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_lhyt": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "validate_components_quantities_per_bom": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "set_op_cost_and_scrap_from_sub_assemblies": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "enforce_time_logs": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "section_break_xhtl": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_kemp": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "transfer_extra_materials_percentage": {
+                    "type": "number",
+                    "x-fieldtype": "Percent"
+                  },
+                  "allow_editing_of_items_and_quantities_in_work_order": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Manufacturing Settings",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

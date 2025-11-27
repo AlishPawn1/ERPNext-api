@@ -1,0 +1,364 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Subcontracting Inward Order": {
+      "get": {
+        "summary": "List Subcontracting Inward Order",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Subcontracting Inward Order",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "title": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "naming_series": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "sales_order": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "customer": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "customer_name": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "column_break_7": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "company": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "transaction_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "amended_from": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "items": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "service_items_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "service_items": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "raw_materials_received_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "received_items": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "order_status_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "status": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "column_break_39": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "per_delivered": {
+                    "type": "number",
+                    "x-fieldtype": "Percent"
+                  },
+                  "tab_other_info": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "tab_connections": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "per_produced": {
+                    "type": "number",
+                    "x-fieldtype": "Percent"
+                  },
+                  "items_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "per_process_loss": {
+                    "type": "number",
+                    "x-fieldtype": "Percent"
+                  },
+                  "set_delivery_warehouse": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "customer_warehouse": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "scrap_items_generated_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "scrap_items": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "per_returned": {
+                    "type": "number",
+                    "x-fieldtype": "Percent"
+                  },
+                  "per_raw_material_returned": {
+                    "type": "number",
+                    "x-fieldtype": "Percent"
+                  },
+                  "per_raw_material_received": {
+                    "type": "number",
+                    "x-fieldtype": "Percent"
+                  },
+                  "currency": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  }
+                },
+                "required": [
+                  "naming_series",
+                  "sales_order",
+                  "customer",
+                  "customer_name",
+                  "company",
+                  "transaction_date",
+                  "items",
+                  "service_items",
+                  "status",
+                  "customer_warehouse"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Subcontracting Inward Order/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Subcontracting Inward Order",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Subcontracting Inward Order",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "title": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "naming_series": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "sales_order": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "customer": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "customer_name": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "column_break_7": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "company": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "transaction_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "amended_from": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "items": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "service_items_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "service_items": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "raw_materials_received_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "received_items": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "order_status_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "status": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "column_break_39": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "per_delivered": {
+                    "type": "number",
+                    "x-fieldtype": "Percent"
+                  },
+                  "tab_other_info": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "tab_connections": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "per_produced": {
+                    "type": "number",
+                    "x-fieldtype": "Percent"
+                  },
+                  "items_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "per_process_loss": {
+                    "type": "number",
+                    "x-fieldtype": "Percent"
+                  },
+                  "set_delivery_warehouse": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "customer_warehouse": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "scrap_items_generated_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "scrap_items": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "per_returned": {
+                    "type": "number",
+                    "x-fieldtype": "Percent"
+                  },
+                  "per_raw_material_returned": {
+                    "type": "number",
+                    "x-fieldtype": "Percent"
+                  },
+                  "per_raw_material_received": {
+                    "type": "number",
+                    "x-fieldtype": "Percent"
+                  },
+                  "currency": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  }
+                },
+                "required": [
+                  "naming_series",
+                  "sales_order",
+                  "customer",
+                  "customer_name",
+                  "company",
+                  "transaction_date",
+                  "items",
+                  "service_items",
+                  "status",
+                  "customer_warehouse"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Subcontracting Inward Order",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

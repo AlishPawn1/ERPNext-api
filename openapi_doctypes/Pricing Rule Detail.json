@@ -1,0 +1,140 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Pricing Rule Detail": {
+      "get": {
+        "summary": "List Pricing Rule Detail",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Pricing Rule Detail",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "pricing_rule": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "item_code": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "margin_type": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "rate_or_discount": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "child_docname": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "rule_applied": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Pricing Rule Detail/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Pricing Rule Detail",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Pricing Rule Detail",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "pricing_rule": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "item_code": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "margin_type": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "rate_or_discount": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "child_docname": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "rule_applied": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Pricing Rule Detail",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

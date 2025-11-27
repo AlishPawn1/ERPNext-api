@@ -1,0 +1,172 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Code List": {
+      "get": {
+        "summary": "List Code List",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Code List",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "title": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "publisher": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "version": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "description": {
+                    "type": "string",
+                    "x-fieldtype": "Small Text"
+                  },
+                  "canonical_uri": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "column_break_nkls": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "section_break_npxp": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "publisher_id": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "url": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "default_common_code": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Code List/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Code List",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Code List",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "title": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "publisher": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "version": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "description": {
+                    "type": "string",
+                    "x-fieldtype": "Small Text"
+                  },
+                  "canonical_uri": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "column_break_nkls": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "section_break_npxp": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "publisher_id": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "url": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "default_common_code": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Code List",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

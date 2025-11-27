@@ -1,0 +1,154 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Ledger Health Monitor": {
+      "get": {
+        "summary": "List Ledger Health Monitor",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Ledger Health Monitor",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "enable_health_monitor": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "monitor_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "debit_credit_mismatch": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "general_and_payment_ledger_mismatch": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "monitor_for_last_x_days": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "section_break_xdsp": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "companies": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  }
+                },
+                "required": [
+                  "monitor_for_last_x_days"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Ledger Health Monitor/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Ledger Health Monitor",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Ledger Health Monitor",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "enable_health_monitor": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "monitor_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "debit_credit_mismatch": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "general_and_payment_ledger_mismatch": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "monitor_for_last_x_days": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "section_break_xdsp": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "companies": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  }
+                },
+                "required": [
+                  "monitor_for_last_x_days"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Ledger Health Monitor",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

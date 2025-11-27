@@ -1,0 +1,284 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Asset Maintenance Log": {
+      "get": {
+        "summary": "List Asset Maintenance Log",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Asset Maintenance Log",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "asset_maintenance": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "naming_series": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "asset_name": {
+                    "type": "string",
+                    "x-fieldtype": "Read Only"
+                  },
+                  "column_break_2": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "item_code": {
+                    "type": "string",
+                    "x-fieldtype": "Read Only"
+                  },
+                  "item_name": {
+                    "type": "string",
+                    "x-fieldtype": "Read Only"
+                  },
+                  "section_break_5": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "task": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "maintenance_type": {
+                    "type": "string",
+                    "x-fieldtype": "Read Only"
+                  },
+                  "periodicity": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "assign_to_name": {
+                    "type": "string",
+                    "x-fieldtype": "Read Only"
+                  },
+                  "column_break_6": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "due_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "completion_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "maintenance_status": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "has_certificate": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "certificate_attachement": {
+                    "type": "string",
+                    "x-fieldtype": "Attach"
+                  },
+                  "description": {
+                    "type": "string",
+                    "x-fieldtype": "Read Only"
+                  },
+                  "column_break_9": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "actions_performed": {
+                    "type": "string",
+                    "x-fieldtype": "Text Editor"
+                  },
+                  "amended_from": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "task_name": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "task_assignee_email": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  }
+                },
+                "required": [
+                  "naming_series",
+                  "maintenance_status"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Asset Maintenance Log/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Asset Maintenance Log",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Asset Maintenance Log",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "asset_maintenance": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "naming_series": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "asset_name": {
+                    "type": "string",
+                    "x-fieldtype": "Read Only"
+                  },
+                  "column_break_2": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "item_code": {
+                    "type": "string",
+                    "x-fieldtype": "Read Only"
+                  },
+                  "item_name": {
+                    "type": "string",
+                    "x-fieldtype": "Read Only"
+                  },
+                  "section_break_5": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "task": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "maintenance_type": {
+                    "type": "string",
+                    "x-fieldtype": "Read Only"
+                  },
+                  "periodicity": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "assign_to_name": {
+                    "type": "string",
+                    "x-fieldtype": "Read Only"
+                  },
+                  "column_break_6": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "due_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "completion_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "maintenance_status": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "has_certificate": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "certificate_attachement": {
+                    "type": "string",
+                    "x-fieldtype": "Attach"
+                  },
+                  "description": {
+                    "type": "string",
+                    "x-fieldtype": "Read Only"
+                  },
+                  "column_break_9": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "actions_performed": {
+                    "type": "string",
+                    "x-fieldtype": "Text Editor"
+                  },
+                  "amended_from": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "task_name": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "task_assignee_email": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  }
+                },
+                "required": [
+                  "naming_series",
+                  "maintenance_status"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Asset Maintenance Log",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

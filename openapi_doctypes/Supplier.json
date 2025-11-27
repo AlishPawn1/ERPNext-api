@@ -1,0 +1,620 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Supplier": {
+      "get": {
+        "summary": "List Supplier",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Supplier",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "naming_series": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "supplier_name": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "country": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "default_bank_account": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "tax_id": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "tax_category": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "tax_withholding_category": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "is_transporter": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "is_internal_supplier": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "represents_company": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "image": {
+                    "type": "string",
+                    "x-fieldtype": "Attach Image"
+                  },
+                  "column_break0": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "supplier_group": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "supplier_type": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "language": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "disabled": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "warn_rfqs": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "warn_pos": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "prevent_rfqs": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "prevent_pos": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "companies": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "default_currency": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_10": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "default_price_list": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "payment_terms": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "on_hold": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "hold_type": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "release_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "address_contacts": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "address_html": {
+                    "type": "string",
+                    "x-fieldtype": "HTML"
+                  },
+                  "column_break1": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "contact_html": {
+                    "type": "string",
+                    "x-fieldtype": "HTML"
+                  },
+                  "accounts": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "column_break2": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "website": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "supplier_details": {
+                    "type": "string",
+                    "x-fieldtype": "Text"
+                  },
+                  "column_break_30": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "is_frozen": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "allow_purchase_invoice_creation_without_purchase_order": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "allow_purchase_invoice_creation_without_purchase_receipt": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "primary_address_and_contact_detail_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "supplier_primary_contact": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "mobile_no": {
+                    "type": "string",
+                    "x-fieldtype": "Read Only"
+                  },
+                  "email_id": {
+                    "type": "string",
+                    "x-fieldtype": "Read Only"
+                  },
+                  "column_break_44": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "primary_address": {
+                    "type": "string",
+                    "x-fieldtype": "Text"
+                  },
+                  "supplier_primary_address": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "dashboard_tab": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "settings_tab": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "contact_and_address_tab": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "accounting_tab": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "defaults_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "tax_tab": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "internal_supplier_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_16": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "column_break_27": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "column_break_54": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "block_supplier_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_59": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "default_accounts_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "portal_users_tab": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "portal_users": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "column_break_1mqv": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "column_break_mglr": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "customer_numbers": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  }
+                },
+                "required": [
+                  "supplier_name",
+                  "supplier_type"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Supplier/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Supplier",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Supplier",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "naming_series": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "supplier_name": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "country": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "default_bank_account": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "tax_id": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "tax_category": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "tax_withholding_category": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "is_transporter": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "is_internal_supplier": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "represents_company": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "image": {
+                    "type": "string",
+                    "x-fieldtype": "Attach Image"
+                  },
+                  "column_break0": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "supplier_group": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "supplier_type": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "language": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "disabled": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "warn_rfqs": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "warn_pos": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "prevent_rfqs": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "prevent_pos": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "companies": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "default_currency": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_10": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "default_price_list": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "payment_terms": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "on_hold": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "hold_type": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "release_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "address_contacts": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "address_html": {
+                    "type": "string",
+                    "x-fieldtype": "HTML"
+                  },
+                  "column_break1": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "contact_html": {
+                    "type": "string",
+                    "x-fieldtype": "HTML"
+                  },
+                  "accounts": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "column_break2": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "website": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "supplier_details": {
+                    "type": "string",
+                    "x-fieldtype": "Text"
+                  },
+                  "column_break_30": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "is_frozen": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "allow_purchase_invoice_creation_without_purchase_order": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "allow_purchase_invoice_creation_without_purchase_receipt": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "primary_address_and_contact_detail_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "supplier_primary_contact": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "mobile_no": {
+                    "type": "string",
+                    "x-fieldtype": "Read Only"
+                  },
+                  "email_id": {
+                    "type": "string",
+                    "x-fieldtype": "Read Only"
+                  },
+                  "column_break_44": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "primary_address": {
+                    "type": "string",
+                    "x-fieldtype": "Text"
+                  },
+                  "supplier_primary_address": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "dashboard_tab": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "settings_tab": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "contact_and_address_tab": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "accounting_tab": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "defaults_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "tax_tab": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "internal_supplier_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_16": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "column_break_27": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "column_break_54": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "block_supplier_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_59": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "default_accounts_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "portal_users_tab": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "portal_users": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "column_break_1mqv": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "column_break_mglr": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "customer_numbers": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  }
+                },
+                "required": [
+                  "supplier_name",
+                  "supplier_type"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Supplier",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

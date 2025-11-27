@@ -1,0 +1,388 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Work Order Operation": {
+      "get": {
+        "summary": "List Work Order Operation",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Work Order Operation",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "details": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "operation": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "bom": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "description": {
+                    "type": "string",
+                    "x-fieldtype": "Text Editor"
+                  },
+                  "completed_qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "status": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "workstation": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "estimated_time_and_cost": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "planned_start_time": {
+                    "type": "string",
+                    "x-fieldtype": "Datetime"
+                  },
+                  "planned_end_time": {
+                    "type": "string",
+                    "x-fieldtype": "Datetime"
+                  },
+                  "column_break_10": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "time_in_mins": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "hour_rate": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "planned_operating_cost": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "section_break_9": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "actual_start_time": {
+                    "type": "string",
+                    "x-fieldtype": "Datetime"
+                  },
+                  "actual_end_time": {
+                    "type": "string",
+                    "x-fieldtype": "Datetime"
+                  },
+                  "column_break_11": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "actual_operation_time": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "actual_operating_cost": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "batch_size": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "sequence_id": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "column_break_4": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "section_break_10": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "workstation_type": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "process_loss_qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "section_break_insy": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "bom_no": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_vjih": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "finished_good": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "wip_warehouse": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "fg_warehouse": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "source_warehouse": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "is_subcontracted": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "skip_material_transfer": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "backflush_from_wip_warehouse": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  }
+                },
+                "required": [
+                  "operation",
+                  "time_in_mins"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Work Order Operation/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Work Order Operation",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Work Order Operation",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "details": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "operation": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "bom": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "description": {
+                    "type": "string",
+                    "x-fieldtype": "Text Editor"
+                  },
+                  "completed_qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "status": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "workstation": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "estimated_time_and_cost": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "planned_start_time": {
+                    "type": "string",
+                    "x-fieldtype": "Datetime"
+                  },
+                  "planned_end_time": {
+                    "type": "string",
+                    "x-fieldtype": "Datetime"
+                  },
+                  "column_break_10": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "time_in_mins": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "hour_rate": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "planned_operating_cost": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "section_break_9": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "actual_start_time": {
+                    "type": "string",
+                    "x-fieldtype": "Datetime"
+                  },
+                  "actual_end_time": {
+                    "type": "string",
+                    "x-fieldtype": "Datetime"
+                  },
+                  "column_break_11": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "actual_operation_time": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "actual_operating_cost": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "batch_size": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "sequence_id": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "column_break_4": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "section_break_10": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "workstation_type": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "process_loss_qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "section_break_insy": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "bom_no": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_vjih": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "finished_good": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "wip_warehouse": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "fg_warehouse": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "source_warehouse": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "is_subcontracted": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "skip_material_transfer": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "backflush_from_wip_warehouse": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  }
+                },
+                "required": [
+                  "operation",
+                  "time_in_mins"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Work Order Operation",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,308 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Service Level Agreement": {
+      "get": {
+        "summary": "List Service Level Agreement",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Service Level Agreement",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "service_level": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "holiday_list": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_2": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "agreement_details_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "start_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "column_break_7": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "end_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "response_and_resolution_time_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "support_and_resolution_section_break": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "support_and_resolution": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "priorities": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "entity": {
+                    "type": "string",
+                    "x-fieldtype": "Dynamic Link"
+                  },
+                  "entity_type": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "default_service_level_agreement": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "default_priority": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "pause_sla_on": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "document_type": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "enabled": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "status_details": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "sla_fulfilled_on": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "apply_sla_for_resolution": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "filters_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_15": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "condition": {
+                    "type": "string",
+                    "x-fieldtype": "Code"
+                  },
+                  "column_break_22": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  }
+                },
+                "required": [
+                  "service_level",
+                  "holiday_list",
+                  "support_and_resolution",
+                  "priorities",
+                  "document_type",
+                  "sla_fulfilled_on"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Service Level Agreement/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Service Level Agreement",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Service Level Agreement",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "service_level": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "holiday_list": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_2": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "agreement_details_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "start_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "column_break_7": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "end_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "response_and_resolution_time_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "support_and_resolution_section_break": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "support_and_resolution": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "priorities": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "entity": {
+                    "type": "string",
+                    "x-fieldtype": "Dynamic Link"
+                  },
+                  "entity_type": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "default_service_level_agreement": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "default_priority": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "pause_sla_on": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "document_type": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "enabled": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "status_details": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "sla_fulfilled_on": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "apply_sla_for_resolution": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "filters_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_15": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "condition": {
+                    "type": "string",
+                    "x-fieldtype": "Code"
+                  },
+                  "column_break_22": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  }
+                },
+                "required": [
+                  "service_level",
+                  "holiday_list",
+                  "support_and_resolution",
+                  "priorities",
+                  "document_type",
+                  "sla_fulfilled_on"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Service Level Agreement",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

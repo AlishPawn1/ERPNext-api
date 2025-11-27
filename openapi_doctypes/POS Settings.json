@@ -1,0 +1,124 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/POS Settings": {
+      "get": {
+        "summary": "List POS Settings",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create POS Settings",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "invoice_fields": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "pos_search_fields": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "invoice_type": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "section_break_gyos": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/POS Settings/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get POS Settings",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update POS Settings",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "invoice_fields": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "pos_search_fields": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "invoice_type": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "section_break_gyos": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete POS Settings",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

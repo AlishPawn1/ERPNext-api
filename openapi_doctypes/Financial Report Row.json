@@ -1,0 +1,260 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Financial Report Row": {
+      "get": {
+        "summary": "List Financial Report Row",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Financial Report Row",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "reference_code": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "display_name": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "indentation_level": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "data_source": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "balance_type": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "column_break_hxqu": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "bold_text": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "italic_text": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "hidden_calculation": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "hide_when_empty": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "reverse_sign": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "section_break_ornw": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "calculation_formula": {
+                    "type": "string",
+                    "x-fieldtype": "Code"
+                  },
+                  "formula_description": {
+                    "type": "string",
+                    "x-fieldtype": "HTML"
+                  },
+                  "include_in_charts": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "color": {
+                    "type": "string",
+                    "x-fieldtype": "Color"
+                  },
+                  "fieldtype": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "filters_editor": {
+                    "type": "string",
+                    "x-fieldtype": "HTML"
+                  },
+                  "column_break_asfe": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "advanced_filtering": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "section_break_pvro": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Financial Report Row/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Financial Report Row",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Financial Report Row",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "reference_code": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "display_name": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "indentation_level": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "data_source": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "balance_type": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "column_break_hxqu": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "bold_text": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "italic_text": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "hidden_calculation": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "hide_when_empty": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "reverse_sign": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "section_break_ornw": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "calculation_formula": {
+                    "type": "string",
+                    "x-fieldtype": "Code"
+                  },
+                  "formula_description": {
+                    "type": "string",
+                    "x-fieldtype": "HTML"
+                  },
+                  "include_in_charts": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "color": {
+                    "type": "string",
+                    "x-fieldtype": "Color"
+                  },
+                  "fieldtype": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "filters_editor": {
+                    "type": "string",
+                    "x-fieldtype": "HTML"
+                  },
+                  "column_break_asfe": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "advanced_filtering": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "section_break_pvro": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Financial Report Row",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

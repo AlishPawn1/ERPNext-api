@@ -1,0 +1,156 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Accounting Dimension Detail": {
+      "get": {
+        "summary": "List Accounting Dimension Detail",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Accounting Dimension Detail",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "company": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "reference_document": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "default_dimension": {
+                    "type": "string",
+                    "x-fieldtype": "Dynamic Link"
+                  },
+                  "mandatory_for_bs": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "mandatory_for_pl": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "automatically_post_balancing_accounting_entry": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "offsetting_account": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_lqns": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Accounting Dimension Detail/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Accounting Dimension Detail",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Accounting Dimension Detail",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "company": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "reference_document": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "default_dimension": {
+                    "type": "string",
+                    "x-fieldtype": "Dynamic Link"
+                  },
+                  "mandatory_for_bs": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "mandatory_for_pl": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "automatically_post_balancing_accounting_entry": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "offsetting_account": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_lqns": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Accounting Dimension Detail",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

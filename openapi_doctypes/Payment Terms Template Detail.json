@@ -1,0 +1,228 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Payment Terms Template Detail": {
+      "get": {
+        "summary": "List Payment Terms Template Detail",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Payment Terms Template Detail",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "payment_term": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "description": {
+                    "type": "string",
+                    "x-fieldtype": "Small Text"
+                  },
+                  "invoice_portion": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "due_date_based_on": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "credit_days": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "credit_months": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "mode_of_payment": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_3": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "section_break_8": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "discount_type": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "discount": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "column_break_11": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "discount_validity_based_on": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "section_break_13": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "discount_validity": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "section_break_4": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  }
+                },
+                "required": [
+                  "invoice_portion",
+                  "due_date_based_on"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Payment Terms Template Detail/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Payment Terms Template Detail",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Payment Terms Template Detail",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "payment_term": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "description": {
+                    "type": "string",
+                    "x-fieldtype": "Small Text"
+                  },
+                  "invoice_portion": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "due_date_based_on": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "credit_days": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "credit_months": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "mode_of_payment": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_3": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "section_break_8": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "discount_type": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "discount": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "column_break_11": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "discount_validity_based_on": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "section_break_13": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "discount_validity": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "section_break_4": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  }
+                },
+                "required": [
+                  "invoice_portion",
+                  "due_date_based_on"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Payment Terms Template Detail",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

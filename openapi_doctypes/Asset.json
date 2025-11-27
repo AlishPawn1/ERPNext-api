@@ -1,0 +1,674 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Asset": {
+      "get": {
+        "summary": "List Asset",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Asset",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "naming_series": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "asset_name": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "item_code": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "item_name": {
+                    "type": "string",
+                    "x-fieldtype": "Read Only"
+                  },
+                  "asset_category": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "asset_owner": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "asset_owner_company": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "supplier": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "customer": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "image": {
+                    "type": "string",
+                    "x-fieldtype": "Attach Image"
+                  },
+                  "column_break_3": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "company": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "location": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "custodian": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "cost_center": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "department": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "purchase_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "disposal_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "journal_entry_for_scrap": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "available_for_use_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "calculate_depreciation": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "is_existing_asset": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "opening_accumulated_depreciation": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "finance_books": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "section_break_33": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "depreciation_method": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "value_after_depreciation": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "total_number_of_depreciations": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "column_break_24": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "frequency_of_depreciation": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "next_depreciation_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "policy_number": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "insurer": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "insured_value": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "column_break_48": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "insurance_start_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "insurance_end_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "comprehensive_insurance": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "maintenance_required": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "status": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "booked_fixed_asset": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "column_break_51": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "purchase_receipt": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "purchase_invoice": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "default_finance_book": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "amended_from": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "purchase_details_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_23": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "column_break_33": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "section_break_36": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "split_from": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "asset_quantity": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "depr_entry_posting_status": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "depreciation_schedule_sb": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "depreciation_schedule_view": {
+                    "type": "string",
+                    "x-fieldtype": "HTML"
+                  },
+                  "is_fully_depreciated": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "is_composite_asset": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "total_asset_cost": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "additional_asset_cost": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "purchase_amount": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "opening_number_of_booked_depreciations": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "purchase_receipt_item": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "purchase_invoice_item": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "insurance_details_tab": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "other_info_tab": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "connections_tab": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "depreciation_tab": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "accounting_dimensions_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "section_break_jtou": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "is_composite_component": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "net_purchase_amount": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  }
+                },
+                "required": [
+                  "asset_name",
+                  "item_code",
+                  "company",
+                  "location",
+                  "purchase_date"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Asset/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Asset",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Asset",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "naming_series": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "asset_name": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "item_code": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "item_name": {
+                    "type": "string",
+                    "x-fieldtype": "Read Only"
+                  },
+                  "asset_category": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "asset_owner": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "asset_owner_company": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "supplier": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "customer": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "image": {
+                    "type": "string",
+                    "x-fieldtype": "Attach Image"
+                  },
+                  "column_break_3": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "company": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "location": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "custodian": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "cost_center": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "department": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "purchase_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "disposal_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "journal_entry_for_scrap": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "available_for_use_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "calculate_depreciation": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "is_existing_asset": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "opening_accumulated_depreciation": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "finance_books": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "section_break_33": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "depreciation_method": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "value_after_depreciation": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "total_number_of_depreciations": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "column_break_24": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "frequency_of_depreciation": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "next_depreciation_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "policy_number": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "insurer": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "insured_value": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "column_break_48": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "insurance_start_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "insurance_end_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "comprehensive_insurance": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "maintenance_required": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "status": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "booked_fixed_asset": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "column_break_51": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "purchase_receipt": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "purchase_invoice": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "default_finance_book": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "amended_from": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "purchase_details_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_23": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "column_break_33": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "section_break_36": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "split_from": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "asset_quantity": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "depr_entry_posting_status": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "depreciation_schedule_sb": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "depreciation_schedule_view": {
+                    "type": "string",
+                    "x-fieldtype": "HTML"
+                  },
+                  "is_fully_depreciated": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "is_composite_asset": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "total_asset_cost": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "additional_asset_cost": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "purchase_amount": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "opening_number_of_booked_depreciations": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "purchase_receipt_item": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "purchase_invoice_item": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "insurance_details_tab": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "other_info_tab": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "connections_tab": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "depreciation_tab": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "accounting_dimensions_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "section_break_jtou": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "is_composite_component": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "net_purchase_amount": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  }
+                },
+                "required": [
+                  "asset_name",
+                  "item_code",
+                  "company",
+                  "location",
+                  "purchase_date"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Asset",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

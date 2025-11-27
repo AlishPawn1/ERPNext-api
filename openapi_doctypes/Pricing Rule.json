@@ -1,0 +1,808 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Pricing Rule": {
+      "get": {
+        "summary": "List Pricing Rule",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Pricing Rule",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "applicability_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "title": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "disable": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "apply_on": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "price_or_product_discount": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "warehouse": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_7": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "items": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "item_groups": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "brands": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "mixed_conditions": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "is_cumulative": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "coupon_code_based": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "section_break_18": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "apply_rule_on_other": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "column_break_17": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "other_item_code": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "other_item_group": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "other_brand": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "section_break_7": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "selling": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "buying": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "column_break_11": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "applicable_for": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "customer": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "customer_group": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "territory": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "sales_partner": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "campaign": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "supplier": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "supplier_group": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "section_break_19": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "min_qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "max_qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "column_break_21": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "min_amt": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "max_amt": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "section_break_23": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "valid_from": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "valid_upto": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "col_break1": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "company": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "currency": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "margin": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "margin_type": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "column_break_33": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "margin_rate_or_amount": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "price_discount_scheme_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "rate_or_discount": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "apply_discount_on": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "col_break2": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "rate": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "discount_amount": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "discount_percentage": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "for_price_list": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "product_discount_scheme_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "same_item": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "free_item": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "free_qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "free_item_uom": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "free_item_rate": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "section_break_13": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "threshold_percentage": {
+                    "type": "number",
+                    "x-fieldtype": "Percent"
+                  },
+                  "priority": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "column_break_66": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "apply_multiple_pricing_rules": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "apply_discount_on_rate": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "validate_applied_rule": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "rule_description": {
+                    "type": "string",
+                    "x-fieldtype": "Small Text"
+                  },
+                  "help_section": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "pricing_rule_help": {
+                    "type": "string",
+                    "x-fieldtype": "HTML"
+                  },
+                  "reference_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "promotional_scheme_id": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "promotional_scheme": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "condition": {
+                    "type": "string",
+                    "x-fieldtype": "Code"
+                  },
+                  "column_break_42": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "is_recursive": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "naming_series": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "round_free_qty": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "recurse_for": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "apply_recursion_over": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "priority_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "dynamic_condition_tab": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "validate_pricing_rule_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_texp": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "column_break_sayg": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "has_priority": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "dont_enforce_free_item_qty": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  }
+                },
+                "required": [
+                  "title",
+                  "apply_on",
+                  "price_or_product_discount",
+                  "currency"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Pricing Rule/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Pricing Rule",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Pricing Rule",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "applicability_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "title": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "disable": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "apply_on": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "price_or_product_discount": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "warehouse": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_7": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "items": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "item_groups": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "brands": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "mixed_conditions": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "is_cumulative": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "coupon_code_based": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "section_break_18": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "apply_rule_on_other": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "column_break_17": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "other_item_code": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "other_item_group": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "other_brand": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "section_break_7": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "selling": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "buying": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "column_break_11": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "applicable_for": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "customer": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "customer_group": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "territory": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "sales_partner": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "campaign": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "supplier": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "supplier_group": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "section_break_19": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "min_qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "max_qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "column_break_21": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "min_amt": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "max_amt": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "section_break_23": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "valid_from": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "valid_upto": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "col_break1": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "company": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "currency": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "margin": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "margin_type": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "column_break_33": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "margin_rate_or_amount": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "price_discount_scheme_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "rate_or_discount": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "apply_discount_on": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "col_break2": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "rate": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "discount_amount": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "discount_percentage": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "for_price_list": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "product_discount_scheme_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "same_item": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "free_item": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "free_qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "free_item_uom": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "free_item_rate": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "section_break_13": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "threshold_percentage": {
+                    "type": "number",
+                    "x-fieldtype": "Percent"
+                  },
+                  "priority": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "column_break_66": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "apply_multiple_pricing_rules": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "apply_discount_on_rate": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "validate_applied_rule": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "rule_description": {
+                    "type": "string",
+                    "x-fieldtype": "Small Text"
+                  },
+                  "help_section": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "pricing_rule_help": {
+                    "type": "string",
+                    "x-fieldtype": "HTML"
+                  },
+                  "reference_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "promotional_scheme_id": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "promotional_scheme": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "condition": {
+                    "type": "string",
+                    "x-fieldtype": "Code"
+                  },
+                  "column_break_42": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "is_recursive": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "naming_series": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "round_free_qty": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "recurse_for": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "apply_recursion_over": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "priority_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "dynamic_condition_tab": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "validate_pricing_rule_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_texp": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "column_break_sayg": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "has_priority": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "dont_enforce_free_item_qty": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  }
+                },
+                "required": [
+                  "title",
+                  "apply_on",
+                  "price_or_product_discount",
+                  "currency"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Pricing Rule",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,754 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Job Card": {
+      "get": {
+        "summary": "List Job Card",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Job Card",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "work_order": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "bom_no": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "workstation": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "operation": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_4": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "posting_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "company": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "for_quantity": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "wip_warehouse": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "timing_detail": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "time_logs": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "section_break_13": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "total_completed_qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "column_break_15": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "total_time_in_mins": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "section_break_8": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "items": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "more_information": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "operation_id": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "transferred_qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "requested_qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "project": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "remarks": {
+                    "type": "string",
+                    "x-fieldtype": "Small Text"
+                  },
+                  "column_break_20": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "status": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "started_time": {
+                    "type": "string",
+                    "x-fieldtype": "Datetime"
+                  },
+                  "amended_from": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "naming_series": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "production_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_12": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "production_item": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "barcode": {
+                    "type": "string",
+                    "x-fieldtype": "Barcode"
+                  },
+                  "item_name": {
+                    "type": "string",
+                    "x-fieldtype": "Read Only"
+                  },
+                  "current_time": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "operation_row_number": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "sequence_id": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "quality_inspection": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "sub_operations": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "section_break_21": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "hour_rate": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "corrective_operation_section": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "is_corrective_job_card": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "column_break_33": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "for_job_card": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "for_operation": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "employee": {
+                    "type": "string",
+                    "x-fieldtype": "Table MultiSelect"
+                  },
+                  "serial_no": {
+                    "type": "string",
+                    "x-fieldtype": "Small Text"
+                  },
+                  "batch_no": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "scrap_items_section": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "scrap_items": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "quality_inspection_template": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "workstation_type": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "expected_start_date": {
+                    "type": "string",
+                    "x-fieldtype": "Datetime"
+                  },
+                  "expected_end_date": {
+                    "type": "string",
+                    "x-fieldtype": "Datetime"
+                  },
+                  "serial_and_batch_bundle": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "process_loss_qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "connections_tab": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "scheduled_time_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_jkir": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "time_required": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "scheduled_time_logs": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "actual_start_date": {
+                    "type": "string",
+                    "x-fieldtype": "Datetime"
+                  },
+                  "actual_end_date": {
+                    "type": "string",
+                    "x-fieldtype": "Datetime"
+                  },
+                  "quality_inspection_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_fcmp": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "finished_good": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "target_warehouse": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "operation_row_id": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "source_warehouse": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "semi_finished_good__finished_good_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "semi_fg_bom": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "is_subcontracted": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "column_break_mcnb": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "section_break_rzeo": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "section_break_jbas": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "scheduled_time_tab": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "manufactured_qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "skip_material_transfer": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "backflush_from_wip_warehouse": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "is_paused": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "track_semi_finished_goods": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  }
+                },
+                "required": [
+                  "work_order",
+                  "workstation",
+                  "operation",
+                  "company",
+                  "naming_series"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Job Card/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Job Card",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Job Card",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "work_order": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "bom_no": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "workstation": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "operation": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_4": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "posting_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "company": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "for_quantity": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "wip_warehouse": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "timing_detail": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "time_logs": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "section_break_13": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "total_completed_qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "column_break_15": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "total_time_in_mins": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "section_break_8": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "items": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "more_information": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "operation_id": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "transferred_qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "requested_qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "project": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "remarks": {
+                    "type": "string",
+                    "x-fieldtype": "Small Text"
+                  },
+                  "column_break_20": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "status": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "started_time": {
+                    "type": "string",
+                    "x-fieldtype": "Datetime"
+                  },
+                  "amended_from": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "naming_series": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "production_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_12": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "production_item": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "barcode": {
+                    "type": "string",
+                    "x-fieldtype": "Barcode"
+                  },
+                  "item_name": {
+                    "type": "string",
+                    "x-fieldtype": "Read Only"
+                  },
+                  "current_time": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "operation_row_number": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "sequence_id": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "quality_inspection": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "sub_operations": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "section_break_21": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "hour_rate": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "corrective_operation_section": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "is_corrective_job_card": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "column_break_33": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "for_job_card": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "for_operation": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "employee": {
+                    "type": "string",
+                    "x-fieldtype": "Table MultiSelect"
+                  },
+                  "serial_no": {
+                    "type": "string",
+                    "x-fieldtype": "Small Text"
+                  },
+                  "batch_no": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "scrap_items_section": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "scrap_items": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "quality_inspection_template": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "workstation_type": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "expected_start_date": {
+                    "type": "string",
+                    "x-fieldtype": "Datetime"
+                  },
+                  "expected_end_date": {
+                    "type": "string",
+                    "x-fieldtype": "Datetime"
+                  },
+                  "serial_and_batch_bundle": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "process_loss_qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "connections_tab": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "scheduled_time_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_jkir": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "time_required": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "scheduled_time_logs": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "actual_start_date": {
+                    "type": "string",
+                    "x-fieldtype": "Datetime"
+                  },
+                  "actual_end_date": {
+                    "type": "string",
+                    "x-fieldtype": "Datetime"
+                  },
+                  "quality_inspection_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_fcmp": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "finished_good": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "target_warehouse": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "operation_row_id": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "source_warehouse": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "semi_finished_good__finished_good_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "semi_fg_bom": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "is_subcontracted": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "column_break_mcnb": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "section_break_rzeo": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "section_break_jbas": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "scheduled_time_tab": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "manufactured_qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "skip_material_transfer": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "backflush_from_wip_warehouse": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "is_paused": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "track_semi_finished_goods": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  }
+                },
+                "required": [
+                  "work_order",
+                  "workstation",
+                  "operation",
+                  "company",
+                  "naming_series"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Job Card",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

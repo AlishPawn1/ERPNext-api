@@ -1,0 +1,388 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Timesheet": {
+      "get": {
+        "summary": "List Timesheet",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Timesheet",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "title": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "naming_series": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "company": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "sales_invoice": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_3": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "status": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "employee_detail": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "employee": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "employee_name": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "department": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_9": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "user": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "start_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "end_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "section_break_5": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "time_logs": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "working_hours": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "total_hours": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "billing_details": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "total_billable_hours": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "total_billed_hours": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "total_costing_amount": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "column_break_10": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "total_billable_amount": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "total_billed_amount": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "per_billed": {
+                    "type": "number",
+                    "x-fieldtype": "Percent"
+                  },
+                  "section_break_18": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "note": {
+                    "type": "string",
+                    "x-fieldtype": "Text Editor"
+                  },
+                  "amended_from": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "parent_project": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "customer": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "currency": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "base_total_costing_amount": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "base_total_billable_amount": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "base_total_billed_amount": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "exchange_rate": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  }
+                },
+                "required": [
+                  "naming_series",
+                  "time_logs"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Timesheet/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Timesheet",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Timesheet",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "title": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "naming_series": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "company": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "sales_invoice": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_3": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "status": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "employee_detail": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "employee": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "employee_name": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "department": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_9": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "user": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "start_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "end_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "section_break_5": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "time_logs": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "working_hours": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "total_hours": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "billing_details": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "total_billable_hours": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "total_billed_hours": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "total_costing_amount": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "column_break_10": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "total_billable_amount": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "total_billed_amount": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "per_billed": {
+                    "type": "number",
+                    "x-fieldtype": "Percent"
+                  },
+                  "section_break_18": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "note": {
+                    "type": "string",
+                    "x-fieldtype": "Text Editor"
+                  },
+                  "amended_from": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "parent_project": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "customer": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "currency": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "base_total_costing_amount": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "base_total_billable_amount": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "base_total_billed_amount": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "exchange_rate": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  }
+                },
+                "required": [
+                  "naming_series",
+                  "time_logs"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Timesheet",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

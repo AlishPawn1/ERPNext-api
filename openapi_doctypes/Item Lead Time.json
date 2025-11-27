@@ -1,0 +1,292 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Item Lead Time": {
+      "get": {
+        "summary": "List Item Lead Time",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Item Lead Time",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "item_code": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_qwyo": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "item_name": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "section_break_fwyn": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "purchase_and_other_column": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "column_break_lsfp": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "buffer_time": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "manufacturing_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "no_of_shift": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "column_break_bbsv": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "manufacturing_time_in_mins": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "total_workstation_time": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "daily_yield": {
+                    "type": "number",
+                    "x-fieldtype": "Percent"
+                  },
+                  "capacity_per_day": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "no_of_units_produced": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "purchase_time": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "shift_time_in_hours": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "column_break_yilv": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "section_break_wuqi": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_cdqv": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "no_of_workstations": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "item_details_tab": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "stock_uom": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "purchase_lead_time_tab": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "manufacturing_time_tab": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Item Lead Time/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Item Lead Time",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Item Lead Time",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "item_code": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_qwyo": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "item_name": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "section_break_fwyn": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "purchase_and_other_column": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "column_break_lsfp": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "buffer_time": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "manufacturing_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "no_of_shift": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "column_break_bbsv": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "manufacturing_time_in_mins": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "total_workstation_time": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "daily_yield": {
+                    "type": "number",
+                    "x-fieldtype": "Percent"
+                  },
+                  "capacity_per_day": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "no_of_units_produced": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "purchase_time": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "shift_time_in_hours": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "column_break_yilv": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "section_break_wuqi": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_cdqv": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "no_of_workstations": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "item_details_tab": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "stock_uom": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "purchase_lead_time_tab": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "manufacturing_time_tab": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Item Lead Time",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

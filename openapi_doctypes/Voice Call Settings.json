@@ -1,0 +1,146 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Voice Call Settings": {
+      "get": {
+        "summary": "List Voice Call Settings",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Voice Call Settings",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "user": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "greeting_message": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "agent_busy_message": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "agent_unavailable_message": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "call_receiving_device": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "column_break_3": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  }
+                },
+                "required": [
+                  "user"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Voice Call Settings/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Voice Call Settings",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Voice Call Settings",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "user": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "greeting_message": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "agent_busy_message": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "agent_unavailable_message": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "call_receiving_device": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "column_break_3": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  }
+                },
+                "required": [
+                  "user"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Voice Call Settings",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

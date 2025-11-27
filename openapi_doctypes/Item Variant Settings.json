@@ -1,0 +1,140 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Item Variant Settings": {
+      "get": {
+        "summary": "List Item Variant Settings",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Item Variant Settings",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "section_break_3": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "do_not_update_variants": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "allow_rename_attribute_value": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "copy_fields_to_variant": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "fields": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "allow_different_uom": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Item Variant Settings/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Item Variant Settings",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Item Variant Settings",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "section_break_3": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "do_not_update_variants": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "allow_rename_attribute_value": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "copy_fields_to_variant": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "fields": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "allow_different_uom": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Item Variant Settings",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

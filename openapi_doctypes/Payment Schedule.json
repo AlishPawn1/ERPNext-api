@@ -1,0 +1,316 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Payment Schedule": {
+      "get": {
+        "summary": "List Payment Schedule",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Payment Schedule",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "payment_term": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "description": {
+                    "type": "string",
+                    "x-fieldtype": "Small Text"
+                  },
+                  "due_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "invoice_portion": {
+                    "type": "number",
+                    "x-fieldtype": "Percent"
+                  },
+                  "payment_amount": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "mode_of_payment": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "paid_amount": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "column_break_3": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "discounted_amount": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "outstanding": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "column_break_5": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "discount_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "discount_type": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "discount": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "section_break_9": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "section_break_15": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "section_break_6": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_9": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "section_break_4": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "base_payment_amount": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "base_outstanding": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "base_paid_amount": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "due_date_based_on": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "credit_days": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "credit_months": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "discount_validity_based_on": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "discount_validity": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  }
+                },
+                "required": [
+                  "due_date",
+                  "payment_amount"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Payment Schedule/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Payment Schedule",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Payment Schedule",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "payment_term": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "description": {
+                    "type": "string",
+                    "x-fieldtype": "Small Text"
+                  },
+                  "due_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "invoice_portion": {
+                    "type": "number",
+                    "x-fieldtype": "Percent"
+                  },
+                  "payment_amount": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "mode_of_payment": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "paid_amount": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "column_break_3": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "discounted_amount": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "outstanding": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "column_break_5": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "discount_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "discount_type": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "discount": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "section_break_9": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "section_break_15": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "section_break_6": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_9": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "section_break_4": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "base_payment_amount": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "base_outstanding": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "base_paid_amount": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "due_date_based_on": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "credit_days": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "credit_months": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "discount_validity_based_on": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "discount_validity": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  }
+                },
+                "required": [
+                  "due_date",
+                  "payment_amount"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Payment Schedule",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

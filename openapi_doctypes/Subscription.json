@@ -1,0 +1,368 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Subscription": {
+      "get": {
+        "summary": "List Subscription",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Subscription",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "cb_1": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "status": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "subscription_period": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "cancelation_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "trial_period_start": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "trial_period_end": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "column_break_11": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "current_invoice_start": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "current_invoice_end": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "days_until_due": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "cancel_at_period_end": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "sb_4": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "plans": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "sb_1": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "sb_2": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "apply_additional_discount": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "cb_2": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "additional_discount_percentage": {
+                    "type": "number",
+                    "x-fieldtype": "Percent"
+                  },
+                  "additional_discount_amount": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "accounting_dimensions_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "party_type": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "party": {
+                    "type": "string",
+                    "x-fieldtype": "Dynamic Link"
+                  },
+                  "sales_tax_template": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "purchase_tax_template": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "follow_calendar_months": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "generate_new_invoices_past_due_date": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "end_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "start_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "cost_center": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "company": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "submit_invoice": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "generate_invoice_at": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "number_of_days": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  }
+                },
+                "required": [
+                  "plans",
+                  "party_type",
+                  "party",
+                  "generate_invoice_at"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Subscription/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Subscription",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Subscription",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "cb_1": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "status": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "subscription_period": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "cancelation_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "trial_period_start": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "trial_period_end": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "column_break_11": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "current_invoice_start": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "current_invoice_end": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "days_until_due": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "cancel_at_period_end": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "sb_4": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "plans": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "sb_1": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "sb_2": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "apply_additional_discount": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "cb_2": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "additional_discount_percentage": {
+                    "type": "number",
+                    "x-fieldtype": "Percent"
+                  },
+                  "additional_discount_amount": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "accounting_dimensions_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "party_type": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "party": {
+                    "type": "string",
+                    "x-fieldtype": "Dynamic Link"
+                  },
+                  "sales_tax_template": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "purchase_tax_template": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "follow_calendar_months": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "generate_new_invoices_past_due_date": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "end_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "start_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "cost_center": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "company": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "submit_invoice": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "generate_invoice_at": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "number_of_days": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  }
+                },
+                "required": [
+                  "plans",
+                  "party_type",
+                  "party",
+                  "generate_invoice_at"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Subscription",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

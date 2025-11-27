@@ -1,0 +1,324 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Repost Item Valuation": {
+      "get": {
+        "summary": "List Repost Item Valuation",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Repost Item Valuation",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "item_code": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "warehouse": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "posting_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "posting_time": {
+                    "type": "string",
+                    "x-fieldtype": "Time"
+                  },
+                  "status": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "amended_from": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_5": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "error_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "error_log": {
+                    "type": "string",
+                    "x-fieldtype": "Long Text"
+                  },
+                  "company": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "voucher_type": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "voucher_no": {
+                    "type": "string",
+                    "x-fieldtype": "Dynamic Link"
+                  },
+                  "based_on": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "allow_negative_stock": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "via_landed_cost_voucher": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "allow_zero_rate": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "items_to_be_repost": {
+                    "type": "string",
+                    "x-fieldtype": "Code"
+                  },
+                  "distinct_item_and_warehouse": {
+                    "type": "string",
+                    "x-fieldtype": "Code"
+                  },
+                  "current_index": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "affected_transactions": {
+                    "type": "string",
+                    "x-fieldtype": "Code"
+                  },
+                  "gl_reposting_index": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "reposting_info_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_o1sj": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "total_reposting_count": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "reposting_data_file": {
+                    "type": "string",
+                    "x-fieldtype": "Attach"
+                  },
+                  "recreate_stock_ledgers": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "reposting_reference": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "repost_only_accounting_ledgers": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  }
+                },
+                "required": [
+                  "posting_date",
+                  "based_on"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Repost Item Valuation/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Repost Item Valuation",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Repost Item Valuation",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "item_code": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "warehouse": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "posting_date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  },
+                  "posting_time": {
+                    "type": "string",
+                    "x-fieldtype": "Time"
+                  },
+                  "status": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "amended_from": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_5": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "error_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "error_log": {
+                    "type": "string",
+                    "x-fieldtype": "Long Text"
+                  },
+                  "company": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "voucher_type": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "voucher_no": {
+                    "type": "string",
+                    "x-fieldtype": "Dynamic Link"
+                  },
+                  "based_on": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "allow_negative_stock": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "via_landed_cost_voucher": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "allow_zero_rate": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "items_to_be_repost": {
+                    "type": "string",
+                    "x-fieldtype": "Code"
+                  },
+                  "distinct_item_and_warehouse": {
+                    "type": "string",
+                    "x-fieldtype": "Code"
+                  },
+                  "current_index": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "affected_transactions": {
+                    "type": "string",
+                    "x-fieldtype": "Code"
+                  },
+                  "gl_reposting_index": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "reposting_info_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "column_break_o1sj": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "total_reposting_count": {
+                    "type": "number",
+                    "x-fieldtype": "Int"
+                  },
+                  "reposting_data_file": {
+                    "type": "string",
+                    "x-fieldtype": "Attach"
+                  },
+                  "recreate_stock_ledgers": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "reposting_reference": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "repost_only_accounting_ledgers": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  }
+                },
+                "required": [
+                  "posting_date",
+                  "based_on"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Repost Item Valuation",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,300 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Inventory Dimension": {
+      "get": {
+        "summary": "List Inventory Dimension",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Inventory Dimension",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "dimension_details_tab": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "reference_document": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "dimension_name": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "applicable_for_documents_tab": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "document_type": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_9": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "istable": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "condition": {
+                    "type": "string",
+                    "x-fieldtype": "Code"
+                  },
+                  "apply_to_all_doctypes": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "disabled": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "target_fieldname": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "source_fieldname": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "field_mapping_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "type_of_transaction": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "html_19": {
+                    "type": "string",
+                    "x-fieldtype": "HTML"
+                  },
+                  "applicable_condition_example_section": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "column_break_4": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "fetch_from_parent": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "column_break_13": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "conditional_rule_examples_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "mandatory_depends_on": {
+                    "type": "string",
+                    "x-fieldtype": "Small Text"
+                  },
+                  "conditional_mandatory_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "reqd": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "column_break_niy2u": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "validate_negative_stock": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  }
+                },
+                "required": [
+                  "reference_document",
+                  "dimension_name"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Inventory Dimension/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Inventory Dimension",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Inventory Dimension",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "dimension_details_tab": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "reference_document": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "dimension_name": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "applicable_for_documents_tab": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "document_type": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "column_break_9": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "istable": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "condition": {
+                    "type": "string",
+                    "x-fieldtype": "Code"
+                  },
+                  "apply_to_all_doctypes": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "disabled": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "target_fieldname": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "source_fieldname": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "field_mapping_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "type_of_transaction": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "html_19": {
+                    "type": "string",
+                    "x-fieldtype": "HTML"
+                  },
+                  "applicable_condition_example_section": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "column_break_4": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "fetch_from_parent": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "column_break_13": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "conditional_rule_examples_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "mandatory_depends_on": {
+                    "type": "string",
+                    "x-fieldtype": "Small Text"
+                  },
+                  "conditional_mandatory_section": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "reqd": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "column_break_niy2u": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "validate_negative_stock": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  }
+                },
+                "required": [
+                  "reference_document",
+                  "dimension_name"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Inventory Dimension",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

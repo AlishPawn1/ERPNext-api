@@ -1,0 +1,346 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Serial and Batch Bundle": {
+      "get": {
+        "summary": "List Serial and Batch Bundle",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Serial and Batch Bundle",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "item_details_tab": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "company": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "item_group": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "has_serial_no": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "column_break_4": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "item_code": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "item_name": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "has_batch_no": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "serial_no_and_batch_no_tab": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "voucher_type": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "voucher_no": {
+                    "type": "string",
+                    "x-fieldtype": "Dynamic Link"
+                  },
+                  "is_cancelled": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "amended_from": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "tab_break_12": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "quantity_and_rate_section": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "column_break_13": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "avg_rate": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "total_amount": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "total_qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "column_break_aouy": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "warehouse": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "type_of_transaction": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "is_rejected": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "section_break_wzou": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "voucher_detail_no": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "entries": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "returned_against": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "naming_series": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "is_packed": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "posting_datetime": {
+                    "type": "string",
+                    "x-fieldtype": "Datetime"
+                  }
+                },
+                "required": [
+                  "company",
+                  "item_code",
+                  "voucher_type",
+                  "type_of_transaction",
+                  "entries"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Serial and Batch Bundle/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Serial and Batch Bundle",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Serial and Batch Bundle",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "item_details_tab": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "company": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "item_group": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "has_serial_no": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "column_break_4": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "item_code": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "item_name": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "has_batch_no": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "serial_no_and_batch_no_tab": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "voucher_type": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "voucher_no": {
+                    "type": "string",
+                    "x-fieldtype": "Dynamic Link"
+                  },
+                  "is_cancelled": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "amended_from": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "tab_break_12": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "quantity_and_rate_section": {
+                    "type": "string",
+                    "x-fieldtype": "Tab Break"
+                  },
+                  "column_break_13": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "avg_rate": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "total_amount": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "total_qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "column_break_aouy": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "warehouse": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "type_of_transaction": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "is_rejected": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "section_break_wzou": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "voucher_detail_no": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "entries": {
+                    "type": "string",
+                    "x-fieldtype": "Table"
+                  },
+                  "returned_against": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "naming_series": {
+                    "type": "string",
+                    "x-fieldtype": "Select"
+                  },
+                  "is_packed": {
+                    "type": "boolean",
+                    "x-fieldtype": "Check"
+                  },
+                  "posting_datetime": {
+                    "type": "string",
+                    "x-fieldtype": "Datetime"
+                  }
+                },
+                "required": [
+                  "company",
+                  "item_code",
+                  "voucher_type",
+                  "type_of_transaction",
+                  "entries"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Serial and Batch Bundle",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

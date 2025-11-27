@@ -1,0 +1,198 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ERPNext DocTypes",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/resource/Quick Stock Balance": {
+      "get": {
+        "summary": "List Quick Stock Balance",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create Quick Stock Balance",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "warehouse": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "item": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "col_break": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "item_barcode": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "item_name": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "item_description": {
+                    "type": "string",
+                    "x-fieldtype": "Small Text"
+                  },
+                  "sec_break": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "col_break2": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "value": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "image": {
+                    "type": "string",
+                    "x-fieldtype": "Image"
+                  },
+                  "date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  }
+                },
+                "required": [
+                  "warehouse",
+                  "item",
+                  "date"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/resource/Quick Stock Balance/{name}": {
+      "parameters": [
+        {
+          "name": "name",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "get": {
+        "summary": "Get Quick Stock Balance",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Quick Stock Balance",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "warehouse": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "item": {
+                    "type": "string",
+                    "x-fieldtype": "Link"
+                  },
+                  "col_break": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "item_barcode": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "item_name": {
+                    "type": "string",
+                    "x-fieldtype": "Data"
+                  },
+                  "item_description": {
+                    "type": "string",
+                    "x-fieldtype": "Small Text"
+                  },
+                  "sec_break": {
+                    "type": "string",
+                    "x-fieldtype": "Section Break"
+                  },
+                  "qty": {
+                    "type": "number",
+                    "x-fieldtype": "Float"
+                  },
+                  "col_break2": {
+                    "type": "string",
+                    "x-fieldtype": "Column Break"
+                  },
+                  "value": {
+                    "type": "number",
+                    "x-fieldtype": "Currency"
+                  },
+                  "image": {
+                    "type": "string",
+                    "x-fieldtype": "Image"
+                  },
+                  "date": {
+                    "type": "string",
+                    "x-fieldtype": "Date"
+                  }
+                },
+                "required": [
+                  "warehouse",
+                  "item",
+                  "date"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Quick Stock Balance",
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        }
+      }
+    }
+  }
+}

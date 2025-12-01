@@ -447,6 +447,73 @@
       white-space: nowrap;
       border: 0;
     }
+
+    /* Custom Swagger UI Enhancements for Required Fields */
+    .swagger-ui .model-box .model .property-row .property.required .property-name::after {
+      content: " *";
+      color: var(--error);
+      font-weight: bold;
+      font-size: 1.2em;
+    }
+
+    .swagger-ui .parameter__name.required::after {
+      content: " *";
+      color: var(--error);
+      font-weight: bold;
+    }
+
+    .swagger-ui .required-fields-summary {
+      background: linear-gradient(135deg, #fef3c7, #fde68a);
+      border: 2px solid #f59e0b;
+      border-radius: 8px;
+      padding: 1rem;
+      margin: 1rem 0;
+      box-shadow: 0 4px 12px rgba(245, 158, 11, 0.15);
+    }
+
+    [data-theme="dark"] .swagger-ui .required-fields-summary {
+      background: linear-gradient(135deg, #451a03, #78350f);
+      border-color: #f59e0b;
+    }
+
+    .swagger-ui .required-fields-summary h4 {
+      color: #92400e;
+      margin: 0 0 0.5rem 0;
+      font-size: 1.1em;
+      font-weight: 600;
+    }
+
+    [data-theme="dark"] .swagger-ui .required-fields-summary h4 {
+      color: #fbbf24;
+    }
+
+    .swagger-ui .required-fields-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin: 0;
+    }
+
+    .swagger-ui .required-field-tag {
+      background: #f59e0b;
+      color: white;
+      padding: 0.25rem 0.5rem;
+      border-radius: 4px;
+      font-size: 0.85em;
+      font-weight: 500;
+      border: none;
+    }
+
+    /* Highlight required parameters in operation blocks */
+    .swagger-ui .opblock .opblock-section .parameters .parameter.required {
+      border-left: 4px solid var(--error);
+      background: rgba(239, 68, 68, 0.05);
+      padding-left: 1rem;
+    }
+
+    [data-theme="dark"] .swagger-ui .opblock .opblock-section .parameters .parameter.required {
+      background: rgba(239, 68, 68, 0.1);
+    }
   </style>
 </head>
 <body data-theme="light" class="loading">
@@ -715,30 +782,188 @@
         components: { schemas: {}, securitySchemes: {} }
       };
 
+      let totalRequiredFields = 0;
+      const requiredFieldsBySpec = {};
+
       specs.forEach(({ name, spec }) => {
+        let specRequiredCount = 0;
+        
         if (spec.paths) {
           Object.entries(spec.paths).forEach(([path, methods]) => {
             const prefixed = `/${name.toLowerCase().replace(/\s+/g, '-')}${path}`;
+            
+            // Enhance operations with required field info
+            Object.entries(methods).forEach(([method, operation]) => {
+              if (operation.requestBody?.content?.['application/json']?.schema?.required) {
+                const required = operation.requestBody.content['application/json'].schema.required;
+                specRequiredCount += required.length;
+                
+                // Add required fields to operation summary
+                const reqFieldsList = required.join(', ');
+                operation.summary = (operation.summary || '') + 
+                  ` [Required: ${reqFieldsList}]`;
+                operation.description = (operation.description || '') + 
+                  `\n\n**Required Fields (${required.length}):** ${reqFieldsList}`;
+              }
+            });
+            
             merged.paths[prefixed] = methods;
           });
         }
-        if (spec.components?.schemas) Object.assign(merged.components.schemas, spec.components.schemas);
-        if (spec.components?.securitySchemes) Object.assign(merged.components.securitySchemes, spec.components.securitySchemes);
+        
+        if (spec.components?.schemas) {
+          Object.entries(spec.components.schemas).forEach(([schemaName, schema]) => {
+            if (schema.required) {
+              specRequiredCount += schema.required.length;
+              
+              // Enhance schema description with required fields
+              const reqList = schema.required.join(', ');
+              schema.description = (schema.description || '') + 
+                `\n\n🔴 **Required Fields (${schema.required.length}):** ${reqList}`;
+            }
+          });
+          
+          Object.assign(merged.components.schemas, spec.components.schemas);
+        }
+        
+        if (spec.components?.securitySchemes) {
+          Object.assign(merged.components.securitySchemes, spec.components.securitySchemes);
+        }
+        
+        requiredFieldsBySpec[name] = specRequiredCount;
+        totalRequiredFields += specRequiredCount;
       });
+
+      // Add summary to merged spec description
+      const summaryLines = [
+        `Combined from ${specs.length} OpenAPI specifications`,
+        `Total Required Fields: ${totalRequiredFields}`,
+        '',
+        '**Required Fields by DocType:**'
+      ];
+      
+      Object.entries(requiredFieldsBySpec).forEach(([name, count]) => {
+        if (count > 0) {
+          summaryLines.push(`• ${name}: ${count} required fields`);
+        }
+      });
+      
+      merged.info.description = summaryLines.join('\n');
 
       return merged;
     }
 
     function renderSwagger(spec) {
+      // Enhance spec with required field information
+      const enhancedSpec = enhanceSpecWithRequiredFields(spec);
+      
       window.ui = SwaggerUIBundle({
-        spec,
+        spec: enhancedSpec,
         dom_id: '#swagger-ui',
         presets: [SwaggerUIBundle.presets.apis, SwaggerUIStandalonePreset],
         layout: "StandaloneLayout",
         deepLinking: true,
         showExtensions: true,
-        showCommonExtensions: true
+        showCommonExtensions: true,
+        plugins: [
+          SwaggerUIBundle.plugins.DownloadUrl
+        ],
+        onComplete: () => {
+          // Add required fields highlighting after Swagger UI renders
+          setTimeout(() => {
+            addRequiredFieldsHighlighting();
+          }, 1000);
+        }
       });
+    }
+
+    function enhanceSpecWithRequiredFields(spec) {
+      // Clone the spec to avoid mutations
+      const enhanced = JSON.parse(JSON.stringify(spec));
+      
+      // Add descriptions for required fields in schemas
+      if (enhanced.components && enhanced.components.schemas) {
+        Object.entries(enhanced.components.schemas).forEach(([schemaName, schema]) => {
+          if (schema.required && schema.required.length > 0) {
+            const requiredList = schema.required.join(', ');
+            schema.description = (schema.description || '') + 
+              `\n\n**Required Fields:** ${requiredList}`;
+          }
+        });
+      }
+      
+      return enhanced;
+    }
+
+    function addRequiredFieldsHighlighting() {
+      try {
+        // Add required field summaries to operation blocks
+        document.querySelectorAll('.swagger-ui .opblock').forEach(block => {
+          const requestBodySection = block.querySelector('.request-body');
+          if (requestBodySection) {
+            addRequiredFieldsSummary(requestBodySection, block);
+          }
+        });
+        
+        // Mark required parameters
+        document.querySelectorAll('.swagger-ui .parameter').forEach(param => {
+          const nameEl = param.querySelector('.parameter__name');
+          const requiredEl = param.querySelector('.parameter__required');
+          if (nameEl && requiredEl && requiredEl.textContent.includes('required')) {
+            nameEl.classList.add('required');
+            param.classList.add('required');
+          }
+        });
+        
+        // Mark required schema properties
+        document.querySelectorAll('.swagger-ui .model .property').forEach(prop => {
+          const nameEl = prop.querySelector('.property-name');
+          if (nameEl && nameEl.textContent.includes('*')) {
+            prop.classList.add('required');
+          }
+        });
+        
+      } catch (error) {
+        console.warn('Failed to add required fields highlighting:', error);
+      }
+    }
+
+    function addRequiredFieldsSummary(container, operationBlock) {
+      try {
+        // Look for schema references in the operation
+        const schemaRefs = container.querySelectorAll('[data-name]');
+        const requiredFields = new Set();
+        
+        // Extract required fields from visible schema
+        const modelContainers = container.querySelectorAll('.model-container');
+        modelContainers.forEach(modelContainer => {
+          const requiredProps = modelContainer.querySelectorAll('.property.required .property-name');
+          requiredProps.forEach(prop => {
+            const fieldName = prop.textContent.replace('*', '').trim();
+            if (fieldName) requiredFields.add(fieldName);
+          });
+        });
+        
+        if (requiredFields.size > 0) {
+          const existingSummary = container.querySelector('.required-fields-summary');
+          if (existingSummary) existingSummary.remove();
+          
+          const summary = document.createElement('div');
+          summary.className = 'required-fields-summary';
+          summary.innerHTML = `
+            <h4><i class="fas fa-asterisk" style="margin-right: 0.5rem;"></i>Required Fields (${requiredFields.size})</h4>
+            <div class="required-fields-list">
+              ${Array.from(requiredFields).map(field => 
+                `<span class="required-field-tag">${field}</span>`
+              ).join('')}
+            </div>
+          `;
+          
+          container.insertBefore(summary, container.firstChild);
+        }
+      } catch (error) {
+        console.warn('Failed to add required fields summary:', error);
+      }
     }
 
     // Button Event Listeners with Error Handling
@@ -781,8 +1006,44 @@
       }
     });
 
+    // Watch for dynamic content changes in Swagger UI
+    function observeSwaggerChanges() {
+      const swaggerContainer = document.getElementById('swagger-ui');
+      if (swaggerContainer) {
+        const observer = new MutationObserver((mutations) => {
+          let shouldUpdate = false;
+          mutations.forEach(mutation => {
+            if (mutation.addedNodes.length > 0) {
+              mutation.addedNodes.forEach(node => {
+                if (node.nodeType === 1 && ( // Element node
+                  node.classList?.contains('opblock') ||
+                  node.querySelector?.('.opblock') ||
+                  node.classList?.contains('model-container') ||
+                  node.querySelector?.('.model-container')
+                )) {
+                  shouldUpdate = true;
+                }
+              });
+            }
+          });
+          
+          if (shouldUpdate) {
+            setTimeout(() => addRequiredFieldsHighlighting(), 500);
+          }
+        });
+        
+        observer.observe(swaggerContainer, {
+          childList: true,
+          subtree: true
+        });
+      }
+    }
+
     // Initialize application
     loadIndex();
+    
+    // Start observing Swagger UI changes
+    setTimeout(observeSwaggerChanges, 2000);
   </script>
 </body>
 </html>

@@ -1,11 +1,73 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" dir="ltr">
 <head>
+  <!-- Essential Meta Tags -->
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>OpenAPI Multi-File Explorer</title>
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  
+  <!-- SEO Meta Tags -->
+  <title>OpenAPI Multi-File Explorer - ERPNext API Documentation</title>
+  <meta name="description" content="Interactive OpenAPI documentation explorer for ERPNext ERP system. Browse and test multiple API endpoints with Swagger UI interface." />
+  <meta name="keywords" content="OpenAPI, ERPNext, API Documentation, Swagger UI, ERP, REST API, JSON Schema" />
+  <meta name="author" content="AlishPawn1" />
+  <meta name="robots" content="index, follow" />
+  
+  <!-- Open Graph Meta Tags (Social Media Sharing) -->
+  <meta property="og:title" content="OpenAPI Multi-File Explorer - ERPNext API Documentation" />
+  <meta property="og:description" content="Interactive OpenAPI documentation explorer for ERPNext ERP system. Browse and test multiple API endpoints with Swagger UI interface." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://alishpawn1.github.io/ERPNext-api/" />
+  <meta property="og:site_name" content="ERPNext API Explorer" />
+  
+  <!-- Twitter Card Meta Tags -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="OpenAPI Multi-File Explorer - ERPNext API Documentation" />
+  <meta name="twitter:description" content="Interactive OpenAPI documentation explorer for ERPNext ERP system. Browse and test multiple API endpoints with Swagger UI interface." />
+  
+  <!-- Security and Performance -->
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self' 'unsafe-inline' 'unsafe-eval' https://unpkg.com https://cdnjs.cloudflare.com; img-src 'self' data: https:; font-src 'self' https://cdnjs.cloudflare.com;" />
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/x-icon" href="/favicon.ico" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+  
+  <!-- Theme Color -->
+  <meta name="theme-color" content="#6366f1" />
+  <meta name="msapplication-TileColor" content="#6366f1" />
+  <!-- Canonical URL -->
+  <link rel="canonical" href="https://alishpawn1.github.io/ERPNext-api/" />
+  
+  <!-- Preconnect for Performance -->
+  <link rel="preconnect" href="https://unpkg.com" />
+  <link rel="preconnect" href="https://cdnjs.cloudflare.com" />
+  
+  <!-- Stylesheets -->
   <link rel="stylesheet" href="https://unpkg.com/swagger-ui-dist@5/swagger-ui.css"/>
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  
+  <!-- Structured Data (JSON-LD) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "OpenAPI Multi-File Explorer",
+    "description": "Interactive OpenAPI documentation explorer for ERPNext ERP system",
+    "url": "https://alishpawn1.github.io/ERPNext-api/",
+    "applicationCategory": "BusinessApplication",
+    "operatingSystem": "Web Browser",
+    "author": {
+      "@type": "Person",
+      "name": "AlishPawn1"
+    },
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+    }
+  }
+  </script>
   <style>
     :root {
       --primary: #6366f1;
@@ -274,16 +336,140 @@
       color: var(--text-light);
       font-size: 0.9rem;
     }
+
+    /* Accessibility - Skip Link */
+    .skip-link {
+      position: absolute;
+      top: -40px;
+      left: 6px;
+      background: var(--primary);
+      color: white;
+      padding: 8px;
+      text-decoration: none;
+      border-radius: 4px;
+      z-index: 1000;
+      transition: top 0.3s;
+    }
+
+    .skip-link:focus {
+      top: 6px;
+    }
+
+    /* Loading States */
+    .initial-loader {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: var(--bg);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      z-index: 9999;
+      transition: opacity 0.5s;
+    }
+
+    .loader-spinner {
+      width: 50px;
+      height: 50px;
+      border: 4px solid var(--border);
+      border-top: 4px solid var(--primary);
+      border-radius: 50%;
+      animation: spin 1s linear infinite;
+      margin-bottom: 1rem;
+    }
+
+    @keyframes spin {
+      0% { transform: rotate(0deg); }
+      100% { transform: rotate(360deg); }
+    }
+
+    .body.loaded .initial-loader {
+      opacity: 0;
+      pointer-events: none;
+    }
+
+    /* Error Boundary */
+    .error-boundary {
+      position: fixed;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      background: var(--card);
+      padding: 2rem;
+      border-radius: 16px;
+      box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+      text-align: center;
+      max-width: 400px;
+      z-index: 10000;
+    }
+
+    .error-boundary h2 {
+      color: var(--error);
+      margin-bottom: 1rem;
+    }
+
+    /* Focus Management for Accessibility */
+    :focus-visible {
+      outline: 2px solid var(--primary);
+      outline-offset: 2px;
+    }
+
+    /* High Contrast Mode Support */
+    @media (prefers-contrast: high) {
+      :root {
+        --border: #000000;
+        --text: #000000;
+        --bg: #ffffff;
+      }
+    }
+
+    /* Reduced Motion Support */
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+      }
+    }
+
+    /* Screen Reader Only Content */
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border: 0;
+    }
   </style>
 </head>
-<body data-theme="light">
-  <div class="container">
+<body data-theme="light" class="loading">
+  <!-- Skip to main content for accessibility -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+  
+  <!-- Loading indicator -->
+  <div id="initial-loader" class="initial-loader">
+    <div class="loader-spinner"></div>
+    <p>Loading API Explorer...</p>
+  </div>
+  <main id="main-content" class="container" role="main">
     <div class="top-bar">
       <h1 style="font-size: 1.5rem; font-weight: 700; color: var(--text);">OpenAPI Multi-File Explorer</h1>
-      <div class="theme-toggle" id="themeToggle">
-        <i class="fas fa-sun sun"></i>
-        <i class="fas fa-moon moon"></i>
-      </div>
+      <button 
+        class="theme-toggle" 
+        id="themeToggle" 
+        aria-label="Toggle dark/light theme"
+        title="Switch theme"
+      >
+        <i class="fas fa-sun sun" aria-hidden="true"></i>
+        <i class="fas fa-moon moon" aria-hidden="true"></i>
+      </button>
     </div>
 
     <div class="header">
@@ -295,27 +481,63 @@
       <div class="controls-grid">
         <div>
           <div class="search-box">
-            <i class="fas fa-search"></i>
-            <input type="text" id="searchInput" placeholder="Search API doctypes..." />
+            <label for="searchInput" class="sr-only">Search API doctypes</label>
+            <i class="fas fa-search" aria-hidden="true"></i>
+            <input 
+              type="text" 
+              id="searchInput" 
+              placeholder="Search API doctypes..." 
+              aria-label="Search API doctypes"
+              autocomplete="off"
+              spellcheck="false"
+            />
           </div>
-          <div class="stats" id="searchStats">Loading doctypes...</div>
-          <select id="docTypeSelect" multiple></select>
+          <div class="stats" id="searchStats" role="status" aria-live="polite">Loading doctypes...</div>
+          <label for="docTypeSelect" class="sr-only">Select API doctypes to load</label>
+          <select 
+            id="docTypeSelect" 
+            multiple 
+            aria-label="Select API doctypes to load"
+            aria-describedby="searchStats"
+          ></select>
         </div>
 
         <div class="actions">
-          <button class="btn btn-primary" id="loadSelectedBtn">
-            <i class="fas fa-play"></i> Load Selected
+          <button 
+            class="btn btn-primary" 
+            id="loadSelectedBtn"
+            aria-describedby="status"
+            aria-label="Load selected API documentation files"
+          >
+            <i class="fas fa-play" aria-hidden="true"></i> Load Selected
           </button>
-          <button class="btn btn-primary" id="loadAllBtn">
-            <i class="fas fa-globe"></i> Load All Files
+          <button 
+            class="btn btn-primary" 
+            id="loadAllBtn"
+            aria-describedby="status"
+            aria-label="Load all available API documentation files"
+          >
+            <i class="fas fa-globe" aria-hidden="true"></i> Load All Files
           </button>
-          <button class="btn btn-secondary" id="selectAllBtn">
-            <i class="fas fa-check-square"></i> Select All
+          <button 
+            class="btn btn-secondary" 
+            id="selectAllBtn"
+            aria-label="Select all available API documentation files"
+          >
+            <i class="fas fa-check-square" aria-hidden="true"></i> Select All
           </button>
-          <div id="status" class="status">
+          <div id="status" class="status" role="status" aria-live="polite">
             <span id="statusText"></span>
           </div>
-          <div id="progressBar" class="progress-bar">
+          <div 
+            id="progressBar" 
+            class="progress-bar" 
+            role="progressbar" 
+            aria-valuemin="0" 
+            aria-valuemax="100" 
+            aria-valuenow="0"
+            aria-label="Loading progress"
+          >
             <div id="progressFill" class="progress-fill"></div>
           </div>
         </div>
@@ -323,20 +545,61 @@
     </div>
 
     <div id="swagger-ui"></div>
+  </main>
+
+  <!-- Error Boundary -->
+  <div id="error-boundary" class="error-boundary" style="display: none;" role="alert">
+    <h2>Something went wrong</h2>
+    <p id="error-message">An unexpected error occurred. Please refresh the page and try again.</p>
+    <button onclick="location.reload()" class="btn btn-primary">Refresh Page</button>
   </div>
 
-  <footer>
+  <footer role="contentinfo">
     OpenAPI Multi-File Loader • Built with Swagger UI • <span id="docCount">0</span> doctypes available
   </footer>
 
   <script src="https://unpkg.com/swagger-ui-dist@5/swagger-ui-bundle.js"></script>
   <script src="https://unpkg.com/swagger-ui-dist@5/swagger-ui-standalone-preset.js"></script>
   <script>
-    // Theme Toggle
+    // Error Handling
+    window.addEventListener('error', (e) => {
+      console.error('Global error:', e.error);
+      showErrorBoundary(e.error.message || 'An unexpected error occurred');
+    });
+
+    window.addEventListener('unhandledrejection', (e) => {
+      console.error('Unhandled promise rejection:', e.reason);
+      showErrorBoundary('Network or loading error occurred');
+    });
+
+    function showErrorBoundary(message) {
+      document.getElementById('error-message').textContent = message;
+      document.getElementById('error-boundary').style.display = 'block';
+    }
+
+    // Initialize page
+    document.addEventListener('DOMContentLoaded', () => {
+      // Remove initial loader
+      setTimeout(() => {
+        document.body.classList.add('loaded');
+        setTimeout(() => {
+          const loader = document.getElementById('initial-loader');
+          if (loader) loader.remove();
+        }, 500);
+      }, 1000);
+
+      // Initialize theme from localStorage
+      const savedTheme = localStorage.getItem('theme') || 'light';
+      document.body.setAttribute('data-theme', savedTheme);
+    });
+
+    // Theme Toggle with persistence
     const themeToggle = document.getElementById('themeToggle');
     themeToggle.addEventListener('click', () => {
       const isDark = document.body.getAttribute('data-theme') === 'dark';
-      document.body.setAttribute('data-theme', isDark ? 'light' : 'dark');
+      const newTheme = isDark ? 'light' : 'dark';
+      document.body.setAttribute('data-theme', newTheme);
+      localStorage.setItem('theme', newTheme);
     });
 
     // Rest of your original script (unchanged logic, only DOM references updated)
@@ -361,6 +624,10 @@
     function updateProgress(current, total) {
       const percent = total > 0 ? (current / total) * 100 : 0;
       progressFill.style.width = percent + '%';
+      
+      // Update ARIA attributes for screen readers
+      progressBar.setAttribute('aria-valuenow', Math.round(percent));
+      progressBar.setAttribute('aria-valuetext', `${current} of ${total} files loaded`);
     }
 
     function updateSearchStats() {
@@ -474,14 +741,47 @@
       });
     }
 
+    // Button Event Listeners with Error Handling
     document.getElementById('loadSelectedBtn').onclick = () => {
-      const selected = [...selectEl.selectedOptions].map(o => o.value);
-      loadFiles(selected);
+      try {
+        const selected = [...selectEl.selectedOptions].map(o => o.value);
+        loadFiles(selected);
+      } catch (error) {
+        showErrorBoundary('Failed to load selected files');
+      }
     };
 
-    document.getElementById('loadAllBtn').onclick = () => loadFiles([]);
-    document.getElementById('selectAllBtn').onclick = () => [...selectEl.options].forEach(o => o.selected = true);
+    document.getElementById('loadAllBtn').onclick = () => {
+      try {
+        loadFiles([]);
+      } catch (error) {
+        showErrorBoundary('Failed to load all files');
+      }
+    };
 
+    document.getElementById('selectAllBtn').onclick = () => {
+      try {
+        [...selectEl.options].forEach(o => o.selected = true);
+      } catch (error) {
+        showErrorBoundary('Failed to select all files');
+      }
+    };
+
+    // Keyboard Navigation
+    document.addEventListener('keydown', (e) => {
+      // Escape key closes error boundary
+      if (e.key === 'Escape') {
+        document.getElementById('error-boundary').style.display = 'none';
+      }
+      
+      // Enter key on select element loads selected files
+      if (e.key === 'Enter' && e.target === selectEl) {
+        const selected = [...selectEl.selectedOptions].map(o => o.value);
+        if (selected.length > 0) loadFiles(selected);
+      }
+    });
+
+    // Initialize application
     loadIndex();
   </script>
 </body>

@@ -1,21 +1,317 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>API Docs (Swagger UI)</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>OpenAPI Multi-File Loader</title>
   <link rel="stylesheet" href="https://unpkg.com/swagger-ui-dist@4/swagger-ui.css" />
-  <style>html,body{height:100%;margin:0}#swagger-ui{height:100vh}</style>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif; }
+    
+    .container { max-width: 1400px; margin: 0 auto; padding: 20px; }
+    
+    .header {
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      color: white;
+      padding: 30px;
+      border-radius: 10px;
+      margin-bottom: 30px;
+    }
+    
+    .header h1 { font-size: 28px; margin-bottom: 10px; }
+    .header p { opacity: 0.9; }
+    
+    .controls {
+      background: white;
+      border: 1px solid #e0e0e0;
+      border-radius: 10px;
+      padding: 25px;
+      margin-bottom: 30px;
+    }
+    
+    .section-title {
+      font-size: 18px;
+      font-weight: 600;
+      margin-bottom: 15px;
+      color: #333;
+    }
+    
+    .select-wrapper {
+      position: relative;
+      margin-bottom: 20px;
+    }
+    
+    select {
+      width: 100%;
+      padding: 12px 15px;
+      font-size: 14px;
+      border: 2px solid #e0e0e0;
+      border-radius: 8px;
+      background: white;
+      cursor: pointer;
+      transition: all 0.3s;
+    }
+    
+    select:hover { border-color: #667eea; }
+    select:focus {
+      outline: none;
+      border-color: #667eea;
+      box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+    }
+    
+    .button-group {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    
+    button {
+      padding: 12px 24px;
+      font-size: 14px;
+      font-weight: 600;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: all 0.3s;
+    }
+    
+    .btn-primary {
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      color: white;
+    }
+    
+    .btn-primary:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 4px 12px rgba(102, 126, 234, 0.4);
+    }
+    
+    .btn-secondary {
+      background: #f5f5f5;
+      color: #333;
+    }
+    
+    .btn-secondary:hover {
+      background: #e0e0e0;
+    }
+    
+    button:disabled {
+      opacity: 0.5;
+      cursor: not-allowed;
+      transform: none !important;
+    }
+    
+    .status {
+      margin-top: 15px;
+      padding: 12px 16px;
+      border-radius: 8px;
+      font-size: 14px;
+      display: none;
+    }
+    
+    .status.show { display: block; }
+    
+    .status.loading {
+      background: #e3f2fd;
+      color: #1976d2;
+      border-left: 4px solid #1976d2;
+    }
+    
+    .status.success {
+      background: #e8f5e9;
+      color: #2e7d32;
+      border-left: 4px solid #2e7d32;
+    }
+    
+    .status.error {
+      background: #ffebee;
+      color: #c62828;
+      border-left: 4px solid #c62828;
+    }
+    
+    .progress-bar {
+      width: 100%;
+      height: 8px;
+      background: #e0e0e0;
+      border-radius: 4px;
+      overflow: hidden;
+      margin-top: 10px;
+      display: none;
+    }
+    
+    .progress-bar.show { display: block; }
+    
+    .progress-fill {
+      height: 100%;
+      background: linear-gradient(90deg, #667eea 0%, #764ba2 100%);
+      transition: width 0.3s;
+      width: 0%;
+    }
+    
+    #swagger-ui {
+      display: none;
+    }
+    
+    #swagger-ui.show {
+      display: block;
+    }
+  </style>
 </head>
 <body>
-  <div id="swagger-ui"></div>
+  <div class="container">
+    <div class="header">
+      <h1>OpenAPI Multi-File Loader</h1>
+      <p>Select and load OpenAPI documentation files</p>
+    </div>
+    
+    <div class="controls">
+      <div class="section-title">Select DocTypes to Load</div>
+      
+      <div class="select-wrapper">
+        <select id="docTypeSelect" multiple size="10">
+          <option value="">Loading...</option>
+        </select>
+      </div>
+      
+      <div class="button-group">
+        <button class="btn-primary" id="loadSelectedBtn">Load Selected Files</button>
+        <button class="btn-primary" id="loadAllBtn">Load All Files</button>
+        <button class="btn-secondary" id="selectAllBtn">Select All</button>
+        <button class="btn-secondary" id="clearSelectionBtn">Clear Selection</button>
+      </div>
+      
+      <div id="status" class="status"></div>
+      <div id="progressBar" class="progress-bar">
+        <div id="progressFill" class="progress-fill"></div>
+      </div>
+    </div>
+    
+    <div id="swagger-ui"></div>
+  </div>
 
   <script src="https://unpkg.com/swagger-ui-dist@4/swagger-ui-bundle.js"></script>
   <script src="https://unpkg.com/swagger-ui-dist@4/swagger-ui-standalone-preset.js"></script>
   <script>
-    window.onload = function() {
-      const ui = SwaggerUIBundle({
-        url: './openapi.json',
+    let docTypes = [];
+    
+    const statusEl = document.getElementById('status');
+    const progressBar = document.getElementById('progressBar');
+    const progressFill = document.getElementById('progressFill');
+    const selectEl = document.getElementById('docTypeSelect');
+    const swaggerEl = document.getElementById('swagger-ui');
+    
+    function showStatus(message, type) {
+      statusEl.textContent = message;
+      statusEl.className = 'status show ' + type;
+    }
+    
+    function updateProgress(current, total) {
+      const percent = (current / total) * 100;
+      progressFill.style.width = percent + '%';
+    }
+    
+    async function loadIndex() {
+      try {
+        showStatus('Loading index...', 'loading');
+        const response = await fetch('./openapi_doctypes/index.json');
+        if (!response.ok) throw new Error('Failed to load index.json');
+        
+        docTypes = await response.json();
+        
+        selectEl.innerHTML = '';
+        docTypes.forEach(dt => {
+          const option = document.createElement('option');
+          option.value = dt.name;
+          option.textContent = dt.name;
+          selectEl.appendChild(option);
+        });
+        
+        showStatus(`Loaded ${docTypes.length} doctypes`, 'success');
+        setTimeout(() => statusEl.classList.remove('show'), 3000);
+      } catch (err) {
+        showStatus('Error: ' + err.message, 'error');
+      }
+    }
+    
+    async function loadFiles(fileNames) {
+      try {
+        const filesToLoad = fileNames.length > 0
+          ? docTypes.filter(dt => fileNames.includes(dt.name))
+          : docTypes;
+        
+        if (filesToLoad.length === 0) {
+          showStatus('Please select at least one file', 'error');
+          return;
+        }
+        
+        showStatus(`Loading ${filesToLoad.length} files...`, 'loading');
+        progressBar.classList.add('show');
+        updateProgress(0, filesToLoad.length);
+        
+        const specs = [];
+        for (let i = 0; i < filesToLoad.length; i++) {
+          const docType = filesToLoad[i];
+          const response = await fetch('./' + docType.file);
+          if (!response.ok) throw new Error(`Failed to load ${docType.file}`);
+          
+          const spec = await response.json();
+          specs.push({ name: docType.name, spec });
+          updateProgress(i + 1, filesToLoad.length);
+          showStatus(`Loading ${i + 1}/${filesToLoad.length}: ${docType.name}`, 'loading');
+        }
+        
+        const merged = mergeSpecs(specs);
+        renderSwagger(merged);
+        
+        progressBar.classList.remove('show');
+        showStatus(`Successfully loaded ${filesToLoad.length} files!`, 'success');
+        swaggerEl.classList.add('show');
+        swaggerEl.scrollIntoView({ behavior: 'smooth' });
+      } catch (err) {
+        showStatus('Error: ' + err.message, 'error');
+        progressBar.classList.remove('show');
+      }
+    }
+    
+    function mergeSpecs(specs) {
+      const merged = {
+        openapi: '3.0.0',
+        info: {
+          title: 'Combined API Documentation',
+          version: '1.0.0',
+          description: `Combined documentation from ${specs.length} sources`
+        },
+        paths: {},
+        components: {
+          schemas: {},
+          securitySchemes: {}
+        }
+      };
+      
+      specs.forEach(({ name, spec }) => {
+        if (spec.paths) {
+          Object.keys(spec.paths).forEach(path => {
+            const prefixedPath = `/${name.toLowerCase().replace(/\s+/g, '-')}${path}`;
+            merged.paths[prefixedPath] = spec.paths[path];
+          });
+        }
+        
+        if (spec.components) {
+          if (spec.components.schemas) {
+            Object.assign(merged.components.schemas, spec.components.schemas);
+          }
+          if (spec.components.securitySchemes) {
+            Object.assign(merged.components.securitySchemes, spec.components.securitySchemes);
+          }
+        }
+      });
+      
+      return merged;
+    }
+    
+    function renderSwagger(spec) {
+      SwaggerUIBundle({
+        spec: spec,
         dom_id: '#swagger-ui',
         presets: [
           SwaggerUIBundle.presets.apis,
@@ -24,8 +320,26 @@
         layout: 'StandaloneLayout',
         deepLinking: true
       });
-      window.ui = ui;
-    };
+    }
+    
+    document.getElementById('loadSelectedBtn').addEventListener('click', () => {
+      const selected = Array.from(selectEl.selectedOptions).map(opt => opt.value);
+      loadFiles(selected);
+    });
+    
+    document.getElementById('loadAllBtn').addEventListener('click', () => {
+      loadFiles([]);
+    });
+    
+    document.getElementById('selectAllBtn').addEventListener('click', () => {
+      Array.from(selectEl.options).forEach(opt => opt.selected = true);
+    });
+    
+    document.getElementById('clearSelectionBtn').addEventListener('click', () => {
+      selectEl.selectedIndex = -1;
+    });
+    
+    loadIndex();
   </script>
 </body>
 </html>

@@ -1,0 +1,2090 @@
+[
+  {
+    "name": "Account Category",
+    "file": "openapi_doctypes/Account Category.json"
+  },
+  {
+    "name": "Account Closing Balance",
+    "file": "openapi_doctypes/Account Closing Balance.json"
+  },
+  {
+    "name": "Account",
+    "file": "openapi_doctypes/Account.json"
+  },
+  {
+    "name": "Accounting Dimension Detail",
+    "file": "openapi_doctypes/Accounting Dimension Detail.json"
+  },
+  {
+    "name": "Accounting Dimension Filter",
+    "file": "openapi_doctypes/Accounting Dimension Filter.json"
+  },
+  {
+    "name": "Accounting Dimension",
+    "file": "openapi_doctypes/Accounting Dimension.json"
+  },
+  {
+    "name": "Accounting Period",
+    "file": "openapi_doctypes/Accounting Period.json"
+  },
+  {
+    "name": "Accounts Settings",
+    "file": "openapi_doctypes/Accounts Settings.json"
+  },
+  {
+    "name": "Activity Cost",
+    "file": "openapi_doctypes/Activity Cost.json"
+  },
+  {
+    "name": "Activity Type",
+    "file": "openapi_doctypes/Activity Type.json"
+  },
+  {
+    "name": "Advance Payment Ledger Entry",
+    "file": "openapi_doctypes/Advance Payment Ledger Entry.json"
+  },
+  {
+    "name": "Advance Tax",
+    "file": "openapi_doctypes/Advance Tax.json"
+  },
+  {
+    "name": "Advance Taxes and Charges",
+    "file": "openapi_doctypes/Advance Taxes and Charges.json"
+  },
+  {
+    "name": "Allowed Dimension",
+    "file": "openapi_doctypes/Allowed Dimension.json"
+  },
+  {
+    "name": "Allowed To Transact With",
+    "file": "openapi_doctypes/Allowed To Transact With.json"
+  },
+  {
+    "name": "Applicable On Account",
+    "file": "openapi_doctypes/Applicable On Account.json"
+  },
+  {
+    "name": "Appointment Booking Settings",
+    "file": "openapi_doctypes/Appointment Booking Settings.json"
+  },
+  {
+    "name": "Appointment Booking Slots",
+    "file": "openapi_doctypes/Appointment Booking Slots.json"
+  },
+  {
+    "name": "Appointment",
+    "file": "openapi_doctypes/Appointment.json"
+  },
+  {
+    "name": "Asset Activity",
+    "file": "openapi_doctypes/Asset Activity.json"
+  },
+  {
+    "name": "Asset Capitalization Asset Item",
+    "file": "openapi_doctypes/Asset Capitalization Asset Item.json"
+  },
+  {
+    "name": "Asset Capitalization Service Item",
+    "file": "openapi_doctypes/Asset Capitalization Service Item.json"
+  },
+  {
+    "name": "Asset Capitalization Stock Item",
+    "file": "openapi_doctypes/Asset Capitalization Stock Item.json"
+  },
+  {
+    "name": "Asset Capitalization",
+    "file": "openapi_doctypes/Asset Capitalization.json"
+  },
+  {
+    "name": "Asset Category Account",
+    "file": "openapi_doctypes/Asset Category Account.json"
+  },
+  {
+    "name": "Asset Category",
+    "file": "openapi_doctypes/Asset Category.json"
+  },
+  {
+    "name": "Asset Depreciation Schedule",
+    "file": "openapi_doctypes/Asset Depreciation Schedule.json"
+  },
+  {
+    "name": "Asset Finance Book",
+    "file": "openapi_doctypes/Asset Finance Book.json"
+  },
+  {
+    "name": "Asset Maintenance Log",
+    "file": "openapi_doctypes/Asset Maintenance Log.json"
+  },
+  {
+    "name": "Asset Maintenance Task",
+    "file": "openapi_doctypes/Asset Maintenance Task.json"
+  },
+  {
+    "name": "Asset Maintenance Team",
+    "file": "openapi_doctypes/Asset Maintenance Team.json"
+  },
+  {
+    "name": "Asset Maintenance",
+    "file": "openapi_doctypes/Asset Maintenance.json"
+  },
+  {
+    "name": "Asset Movement Item",
+    "file": "openapi_doctypes/Asset Movement Item.json"
+  },
+  {
+    "name": "Asset Movement",
+    "file": "openapi_doctypes/Asset Movement.json"
+  },
+  {
+    "name": "Asset Repair Consumed Item",
+    "file": "openapi_doctypes/Asset Repair Consumed Item.json"
+  },
+  {
+    "name": "Asset Repair Purchase Invoice",
+    "file": "openapi_doctypes/Asset Repair Purchase Invoice.json"
+  },
+  {
+    "name": "Asset Repair",
+    "file": "openapi_doctypes/Asset Repair.json"
+  },
+  {
+    "name": "Asset Shift Allocation",
+    "file": "openapi_doctypes/Asset Shift Allocation.json"
+  },
+  {
+    "name": "Asset Shift Factor",
+    "file": "openapi_doctypes/Asset Shift Factor.json"
+  },
+  {
+    "name": "Asset Value Adjustment",
+    "file": "openapi_doctypes/Asset Value Adjustment.json"
+  },
+  {
+    "name": "Asset",
+    "file": "openapi_doctypes/Asset.json"
+  },
+  {
+    "name": "Authorization Control",
+    "file": "openapi_doctypes/Authorization Control.json"
+  },
+  {
+    "name": "Authorization Rule",
+    "file": "openapi_doctypes/Authorization Rule.json"
+  },
+  {
+    "name": "Availability Of Slots",
+    "file": "openapi_doctypes/Availability Of Slots.json"
+  },
+  {
+    "name": "BOM Creator Item",
+    "file": "openapi_doctypes/BOM Creator Item.json"
+  },
+  {
+    "name": "BOM Creator",
+    "file": "openapi_doctypes/BOM Creator.json"
+  },
+  {
+    "name": "BOM Explosion Item",
+    "file": "openapi_doctypes/BOM Explosion Item.json"
+  },
+  {
+    "name": "BOM Item",
+    "file": "openapi_doctypes/BOM Item.json"
+  },
+  {
+    "name": "BOM Operation",
+    "file": "openapi_doctypes/BOM Operation.json"
+  },
+  {
+    "name": "BOM Scrap Item",
+    "file": "openapi_doctypes/BOM Scrap Item.json"
+  },
+  {
+    "name": "BOM Update Batch",
+    "file": "openapi_doctypes/BOM Update Batch.json"
+  },
+  {
+    "name": "BOM Update Log",
+    "file": "openapi_doctypes/BOM Update Log.json"
+  },
+  {
+    "name": "BOM Update Tool",
+    "file": "openapi_doctypes/BOM Update Tool.json"
+  },
+  {
+    "name": "BOM Website Item",
+    "file": "openapi_doctypes/BOM Website Item.json"
+  },
+  {
+    "name": "BOM Website Operation",
+    "file": "openapi_doctypes/BOM Website Operation.json"
+  },
+  {
+    "name": "BOM",
+    "file": "openapi_doctypes/BOM.json"
+  },
+  {
+    "name": "Bank Account Subtype",
+    "file": "openapi_doctypes/Bank Account Subtype.json"
+  },
+  {
+    "name": "Bank Account Type",
+    "file": "openapi_doctypes/Bank Account Type.json"
+  },
+  {
+    "name": "Bank Account",
+    "file": "openapi_doctypes/Bank Account.json"
+  },
+  {
+    "name": "Bank Clearance Detail",
+    "file": "openapi_doctypes/Bank Clearance Detail.json"
+  },
+  {
+    "name": "Bank Clearance",
+    "file": "openapi_doctypes/Bank Clearance.json"
+  },
+  {
+    "name": "Bank Guarantee",
+    "file": "openapi_doctypes/Bank Guarantee.json"
+  },
+  {
+    "name": "Bank Reconciliation Tool",
+    "file": "openapi_doctypes/Bank Reconciliation Tool.json"
+  },
+  {
+    "name": "Bank Statement Import",
+    "file": "openapi_doctypes/Bank Statement Import.json"
+  },
+  {
+    "name": "Bank Transaction Mapping",
+    "file": "openapi_doctypes/Bank Transaction Mapping.json"
+  },
+  {
+    "name": "Bank Transaction Payments",
+    "file": "openapi_doctypes/Bank Transaction Payments.json"
+  },
+  {
+    "name": "Bank Transaction",
+    "file": "openapi_doctypes/Bank Transaction.json"
+  },
+  {
+    "name": "Bank",
+    "file": "openapi_doctypes/Bank.json"
+  },
+  {
+    "name": "Batch",
+    "file": "openapi_doctypes/Batch.json"
+  },
+  {
+    "name": "Bin",
+    "file": "openapi_doctypes/Bin.json"
+  },
+  {
+    "name": "Bisect Accounting Statements",
+    "file": "openapi_doctypes/Bisect Accounting Statements.json"
+  },
+  {
+    "name": "Bisect Nodes",
+    "file": "openapi_doctypes/Bisect Nodes.json"
+  },
+  {
+    "name": "Blanket Order Item",
+    "file": "openapi_doctypes/Blanket Order Item.json"
+  },
+  {
+    "name": "Blanket Order",
+    "file": "openapi_doctypes/Blanket Order.json"
+  },
+  {
+    "name": "Branch",
+    "file": "openapi_doctypes/Branch.json"
+  },
+  {
+    "name": "Brand",
+    "file": "openapi_doctypes/Brand.json"
+  },
+  {
+    "name": "Budget Account",
+    "file": "openapi_doctypes/Budget Account.json"
+  },
+  {
+    "name": "Budget Distribution",
+    "file": "openapi_doctypes/Budget Distribution.json"
+  },
+  {
+    "name": "Budget",
+    "file": "openapi_doctypes/Budget.json"
+  },
+  {
+    "name": "Bulk Transaction Log Detail",
+    "file": "openapi_doctypes/Bulk Transaction Log Detail.json"
+  },
+  {
+    "name": "Bulk Transaction Log",
+    "file": "openapi_doctypes/Bulk Transaction Log.json"
+  },
+  {
+    "name": "Buying Settings",
+    "file": "openapi_doctypes/Buying Settings.json"
+  },
+  {
+    "name": "CRM Note",
+    "file": "openapi_doctypes/CRM Note.json"
+  },
+  {
+    "name": "CRM Settings",
+    "file": "openapi_doctypes/CRM Settings.json"
+  },
+  {
+    "name": "Call Log",
+    "file": "openapi_doctypes/Call Log.json"
+  },
+  {
+    "name": "Campaign Email Schedule",
+    "file": "openapi_doctypes/Campaign Email Schedule.json"
+  },
+  {
+    "name": "Campaign Item",
+    "file": "openapi_doctypes/Campaign Item.json"
+  },
+  {
+    "name": "Campaign",
+    "file": "openapi_doctypes/Campaign.json"
+  },
+  {
+    "name": "Cashier Closing Payments",
+    "file": "openapi_doctypes/Cashier Closing Payments.json"
+  },
+  {
+    "name": "Cashier Closing",
+    "file": "openapi_doctypes/Cashier Closing.json"
+  },
+  {
+    "name": "Chart of Accounts Importer",
+    "file": "openapi_doctypes/Chart of Accounts Importer.json"
+  },
+  {
+    "name": "Cheque Print Template",
+    "file": "openapi_doctypes/Cheque Print Template.json"
+  },
+  {
+    "name": "Closed Document",
+    "file": "openapi_doctypes/Closed Document.json"
+  },
+  {
+    "name": "Code List",
+    "file": "openapi_doctypes/Code List.json"
+  },
+  {
+    "name": "Common Code",
+    "file": "openapi_doctypes/Common Code.json"
+  },
+  {
+    "name": "Communication Medium Timeslot",
+    "file": "openapi_doctypes/Communication Medium Timeslot.json"
+  },
+  {
+    "name": "Communication Medium",
+    "file": "openapi_doctypes/Communication Medium.json"
+  },
+  {
+    "name": "Company",
+    "file": "openapi_doctypes/Company.json"
+  },
+  {
+    "name": "Competitor Detail",
+    "file": "openapi_doctypes/Competitor Detail.json"
+  },
+  {
+    "name": "Competitor",
+    "file": "openapi_doctypes/Competitor.json"
+  },
+  {
+    "name": "Contract Fulfilment Checklist",
+    "file": "openapi_doctypes/Contract Fulfilment Checklist.json"
+  },
+  {
+    "name": "Contract Template Fulfilment Terms",
+    "file": "openapi_doctypes/Contract Template Fulfilment Terms.json"
+  },
+  {
+    "name": "Contract Template",
+    "file": "openapi_doctypes/Contract Template.json"
+  },
+  {
+    "name": "Contract",
+    "file": "openapi_doctypes/Contract.json"
+  },
+  {
+    "name": "Cost Center Allocation Percentage",
+    "file": "openapi_doctypes/Cost Center Allocation Percentage.json"
+  },
+  {
+    "name": "Cost Center Allocation",
+    "file": "openapi_doctypes/Cost Center Allocation.json"
+  },
+  {
+    "name": "Cost Center",
+    "file": "openapi_doctypes/Cost Center.json"
+  },
+  {
+    "name": "Coupon Code",
+    "file": "openapi_doctypes/Coupon Code.json"
+  },
+  {
+    "name": "Currency Exchange Settings Details",
+    "file": "openapi_doctypes/Currency Exchange Settings Details.json"
+  },
+  {
+    "name": "Currency Exchange Settings Result",
+    "file": "openapi_doctypes/Currency Exchange Settings Result.json"
+  },
+  {
+    "name": "Currency Exchange Settings",
+    "file": "openapi_doctypes/Currency Exchange Settings.json"
+  },
+  {
+    "name": "Currency Exchange",
+    "file": "openapi_doctypes/Currency Exchange.json"
+  },
+  {
+    "name": "Customer Credit Limit",
+    "file": "openapi_doctypes/Customer Credit Limit.json"
+  },
+  {
+    "name": "Customer Group Item",
+    "file": "openapi_doctypes/Customer Group Item.json"
+  },
+  {
+    "name": "Customer Group",
+    "file": "openapi_doctypes/Customer Group.json"
+  },
+  {
+    "name": "Customer Item",
+    "file": "openapi_doctypes/Customer Item.json"
+  },
+  {
+    "name": "Customer Number At Supplier",
+    "file": "openapi_doctypes/Customer Number At Supplier.json"
+  },
+  {
+    "name": "Customer",
+    "file": "openapi_doctypes/Customer.json"
+  },
+  {
+    "name": "Customs Tariff Number",
+    "file": "openapi_doctypes/Customs Tariff Number.json"
+  },
+  {
+    "name": "Delivery Note Item",
+    "file": "openapi_doctypes/Delivery Note Item.json"
+  },
+  {
+    "name": "Delivery Note",
+    "file": "openapi_doctypes/Delivery Note.json"
+  },
+  {
+    "name": "Delivery Schedule Item",
+    "file": "openapi_doctypes/Delivery Schedule Item.json"
+  },
+  {
+    "name": "Delivery Settings",
+    "file": "openapi_doctypes/Delivery Settings.json"
+  },
+  {
+    "name": "Delivery Stop",
+    "file": "openapi_doctypes/Delivery Stop.json"
+  },
+  {
+    "name": "Delivery Trip",
+    "file": "openapi_doctypes/Delivery Trip.json"
+  },
+  {
+    "name": "Department",
+    "file": "openapi_doctypes/Department.json"
+  },
+  {
+    "name": "Dependent Task",
+    "file": "openapi_doctypes/Dependent Task.json"
+  },
+  {
+    "name": "Depreciation Schedule",
+    "file": "openapi_doctypes/Depreciation Schedule.json"
+  },
+  {
+    "name": "Designation",
+    "file": "openapi_doctypes/Designation.json"
+  },
+  {
+    "name": "Discounted Invoice",
+    "file": "openapi_doctypes/Discounted Invoice.json"
+  },
+  {
+    "name": "Downtime Entry",
+    "file": "openapi_doctypes/Downtime Entry.json"
+  },
+  {
+    "name": "Driver",
+    "file": "openapi_doctypes/Driver.json"
+  },
+  {
+    "name": "Driving License Category",
+    "file": "openapi_doctypes/Driving License Category.json"
+  },
+  {
+    "name": "Dunning Letter Text",
+    "file": "openapi_doctypes/Dunning Letter Text.json"
+  },
+  {
+    "name": "Dunning Type",
+    "file": "openapi_doctypes/Dunning Type.json"
+  },
+  {
+    "name": "Dunning",
+    "file": "openapi_doctypes/Dunning.json"
+  },
+  {
+    "name": "Email Campaign",
+    "file": "openapi_doctypes/Email Campaign.json"
+  },
+  {
+    "name": "Email Digest Recipient",
+    "file": "openapi_doctypes/Email Digest Recipient.json"
+  },
+  {
+    "name": "Email Digest",
+    "file": "openapi_doctypes/Email Digest.json"
+  },
+  {
+    "name": "Employee Education",
+    "file": "openapi_doctypes/Employee Education.json"
+  },
+  {
+    "name": "Employee External Work History",
+    "file": "openapi_doctypes/Employee External Work History.json"
+  },
+  {
+    "name": "Employee Group Table",
+    "file": "openapi_doctypes/Employee Group Table.json"
+  },
+  {
+    "name": "Employee Group",
+    "file": "openapi_doctypes/Employee Group.json"
+  },
+  {
+    "name": "Employee Internal Work History",
+    "file": "openapi_doctypes/Employee Internal Work History.json"
+  },
+  {
+    "name": "Employee",
+    "file": "openapi_doctypes/Employee.json"
+  },
+  {
+    "name": "Exchange Rate Revaluation Account",
+    "file": "openapi_doctypes/Exchange Rate Revaluation Account.json"
+  },
+  {
+    "name": "Exchange Rate Revaluation",
+    "file": "openapi_doctypes/Exchange Rate Revaluation.json"
+  },
+  {
+    "name": "Finance Book",
+    "file": "openapi_doctypes/Finance Book.json"
+  },
+  {
+    "name": "Financial Report Row",
+    "file": "openapi_doctypes/Financial Report Row.json"
+  },
+  {
+    "name": "Financial Report Template",
+    "file": "openapi_doctypes/Financial Report Template.json"
+  },
+  {
+    "name": "Fiscal Year Company",
+    "file": "openapi_doctypes/Fiscal Year Company.json"
+  },
+  {
+    "name": "Fiscal Year",
+    "file": "openapi_doctypes/Fiscal Year.json"
+  },
+  {
+    "name": "GL Entry",
+    "file": "openapi_doctypes/GL Entry.json"
+  },
+  {
+    "name": "Global Defaults",
+    "file": "openapi_doctypes/Global Defaults.json"
+  },
+  {
+    "name": "Holiday List",
+    "file": "openapi_doctypes/Holiday List.json"
+  },
+  {
+    "name": "Holiday",
+    "file": "openapi_doctypes/Holiday.json"
+  },
+  {
+    "name": "Import Supplier Invoice",
+    "file": "openapi_doctypes/Import Supplier Invoice.json"
+  },
+  {
+    "name": "Incoming Call Handling Schedule",
+    "file": "openapi_doctypes/Incoming Call Handling Schedule.json"
+  },
+  {
+    "name": "Incoming Call Settings",
+    "file": "openapi_doctypes/Incoming Call Settings.json"
+  },
+  {
+    "name": "Incoterm",
+    "file": "openapi_doctypes/Incoterm.json"
+  },
+  {
+    "name": "Industry Type",
+    "file": "openapi_doctypes/Industry Type.json"
+  },
+  {
+    "name": "Installation Note Item",
+    "file": "openapi_doctypes/Installation Note Item.json"
+  },
+  {
+    "name": "Installation Note",
+    "file": "openapi_doctypes/Installation Note.json"
+  },
+  {
+    "name": "Inventory Dimension",
+    "file": "openapi_doctypes/Inventory Dimension.json"
+  },
+  {
+    "name": "Invoice Discounting",
+    "file": "openapi_doctypes/Invoice Discounting.json"
+  },
+  {
+    "name": "Issue Priority",
+    "file": "openapi_doctypes/Issue Priority.json"
+  },
+  {
+    "name": "Issue Type",
+    "file": "openapi_doctypes/Issue Type.json"
+  },
+  {
+    "name": "Issue",
+    "file": "openapi_doctypes/Issue.json"
+  },
+  {
+    "name": "Item Alternative",
+    "file": "openapi_doctypes/Item Alternative.json"
+  },
+  {
+    "name": "Item Attribute Value",
+    "file": "openapi_doctypes/Item Attribute Value.json"
+  },
+  {
+    "name": "Item Attribute",
+    "file": "openapi_doctypes/Item Attribute.json"
+  },
+  {
+    "name": "Item Barcode",
+    "file": "openapi_doctypes/Item Barcode.json"
+  },
+  {
+    "name": "Item Customer Detail",
+    "file": "openapi_doctypes/Item Customer Detail.json"
+  },
+  {
+    "name": "Item Default",
+    "file": "openapi_doctypes/Item Default.json"
+  },
+  {
+    "name": "Item Group",
+    "file": "openapi_doctypes/Item Group.json"
+  },
+  {
+    "name": "Item Lead Time",
+    "file": "openapi_doctypes/Item Lead Time.json"
+  },
+  {
+    "name": "Item Manufacturer",
+    "file": "openapi_doctypes/Item Manufacturer.json"
+  },
+  {
+    "name": "Item Price",
+    "file": "openapi_doctypes/Item Price.json"
+  },
+  {
+    "name": "Item Quality Inspection Parameter",
+    "file": "openapi_doctypes/Item Quality Inspection Parameter.json"
+  },
+  {
+    "name": "Item Reorder",
+    "file": "openapi_doctypes/Item Reorder.json"
+  },
+  {
+    "name": "Item Supplier",
+    "file": "openapi_doctypes/Item Supplier.json"
+  },
+  {
+    "name": "Item Tax Template Detail",
+    "file": "openapi_doctypes/Item Tax Template Detail.json"
+  },
+  {
+    "name": "Item Tax Template",
+    "file": "openapi_doctypes/Item Tax Template.json"
+  },
+  {
+    "name": "Item Tax",
+    "file": "openapi_doctypes/Item Tax.json"
+  },
+  {
+    "name": "Item Variant Attribute",
+    "file": "openapi_doctypes/Item Variant Attribute.json"
+  },
+  {
+    "name": "Item Variant Settings",
+    "file": "openapi_doctypes/Item Variant Settings.json"
+  },
+  {
+    "name": "Item Variant",
+    "file": "openapi_doctypes/Item Variant.json"
+  },
+  {
+    "name": "Item Website Specification",
+    "file": "openapi_doctypes/Item Website Specification.json"
+  },
+  {
+    "name": "Item Wise Tax Detail",
+    "file": "openapi_doctypes/Item Wise Tax Detail.json"
+  },
+  {
+    "name": "Item",
+    "file": "openapi_doctypes/Item.json"
+  },
+  {
+    "name": "Job Card Item",
+    "file": "openapi_doctypes/Job Card Item.json"
+  },
+  {
+    "name": "Job Card Operation",
+    "file": "openapi_doctypes/Job Card Operation.json"
+  },
+  {
+    "name": "Job Card Scheduled Time",
+    "file": "openapi_doctypes/Job Card Scheduled Time.json"
+  },
+  {
+    "name": "Job Card Scrap Item",
+    "file": "openapi_doctypes/Job Card Scrap Item.json"
+  },
+  {
+    "name": "Job Card Time Log",
+    "file": "openapi_doctypes/Job Card Time Log.json"
+  },
+  {
+    "name": "Job Card",
+    "file": "openapi_doctypes/Job Card.json"
+  },
+  {
+    "name": "Journal Entry Account",
+    "file": "openapi_doctypes/Journal Entry Account.json"
+  },
+  {
+    "name": "Journal Entry Template Account",
+    "file": "openapi_doctypes/Journal Entry Template Account.json"
+  },
+  {
+    "name": "Journal Entry Template",
+    "file": "openapi_doctypes/Journal Entry Template.json"
+  },
+  {
+    "name": "Journal Entry",
+    "file": "openapi_doctypes/Journal Entry.json"
+  },
+  {
+    "name": "Landed Cost Item",
+    "file": "openapi_doctypes/Landed Cost Item.json"
+  },
+  {
+    "name": "Landed Cost Purchase Receipt",
+    "file": "openapi_doctypes/Landed Cost Purchase Receipt.json"
+  },
+  {
+    "name": "Landed Cost Taxes and Charges",
+    "file": "openapi_doctypes/Landed Cost Taxes and Charges.json"
+  },
+  {
+    "name": "Landed Cost Vendor Invoice",
+    "file": "openapi_doctypes/Landed Cost Vendor Invoice.json"
+  },
+  {
+    "name": "Landed Cost Voucher",
+    "file": "openapi_doctypes/Landed Cost Voucher.json"
+  },
+  {
+    "name": "Lead",
+    "file": "openapi_doctypes/Lead.json"
+  },
+  {
+    "name": "Ledger Health Monitor Company",
+    "file": "openapi_doctypes/Ledger Health Monitor Company.json"
+  },
+  {
+    "name": "Ledger Health Monitor",
+    "file": "openapi_doctypes/Ledger Health Monitor.json"
+  },
+  {
+    "name": "Ledger Health",
+    "file": "openapi_doctypes/Ledger Health.json"
+  },
+  {
+    "name": "Ledger Merge Accounts",
+    "file": "openapi_doctypes/Ledger Merge Accounts.json"
+  },
+  {
+    "name": "Ledger Merge",
+    "file": "openapi_doctypes/Ledger Merge.json"
+  },
+  {
+    "name": "Linked Location",
+    "file": "openapi_doctypes/Linked Location.json"
+  },
+  {
+    "name": "Location",
+    "file": "openapi_doctypes/Location.json"
+  },
+  {
+    "name": "Lost Reason Detail",
+    "file": "openapi_doctypes/Lost Reason Detail.json"
+  },
+  {
+    "name": "Lower Deduction Certificate",
+    "file": "openapi_doctypes/Lower Deduction Certificate.json"
+  },
+  {
+    "name": "Loyalty Point Entry Redemption",
+    "file": "openapi_doctypes/Loyalty Point Entry Redemption.json"
+  },
+  {
+    "name": "Loyalty Point Entry",
+    "file": "openapi_doctypes/Loyalty Point Entry.json"
+  },
+  {
+    "name": "Loyalty Program Collection",
+    "file": "openapi_doctypes/Loyalty Program Collection.json"
+  },
+  {
+    "name": "Loyalty Program",
+    "file": "openapi_doctypes/Loyalty Program.json"
+  },
+  {
+    "name": "Maintenance Schedule Detail",
+    "file": "openapi_doctypes/Maintenance Schedule Detail.json"
+  },
+  {
+    "name": "Maintenance Schedule Item",
+    "file": "openapi_doctypes/Maintenance Schedule Item.json"
+  },
+  {
+    "name": "Maintenance Schedule",
+    "file": "openapi_doctypes/Maintenance Schedule.json"
+  },
+  {
+    "name": "Maintenance Team Member",
+    "file": "openapi_doctypes/Maintenance Team Member.json"
+  },
+  {
+    "name": "Maintenance Visit Purpose",
+    "file": "openapi_doctypes/Maintenance Visit Purpose.json"
+  },
+  {
+    "name": "Maintenance Visit",
+    "file": "openapi_doctypes/Maintenance Visit.json"
+  },
+  {
+    "name": "Manufacturer",
+    "file": "openapi_doctypes/Manufacturer.json"
+  },
+  {
+    "name": "Manufacturing Settings",
+    "file": "openapi_doctypes/Manufacturing Settings.json"
+  },
+  {
+    "name": "Market Segment",
+    "file": "openapi_doctypes/Market Segment.json"
+  },
+  {
+    "name": "Master Production Schedule Item",
+    "file": "openapi_doctypes/Master Production Schedule Item.json"
+  },
+  {
+    "name": "Master Production Schedule",
+    "file": "openapi_doctypes/Master Production Schedule.json"
+  },
+  {
+    "name": "Material Request Item",
+    "file": "openapi_doctypes/Material Request Item.json"
+  },
+  {
+    "name": "Material Request Plan Item",
+    "file": "openapi_doctypes/Material Request Plan Item.json"
+  },
+  {
+    "name": "Material Request",
+    "file": "openapi_doctypes/Material Request.json"
+  },
+  {
+    "name": "Mode of Payment Account",
+    "file": "openapi_doctypes/Mode of Payment Account.json"
+  },
+  {
+    "name": "Mode of Payment",
+    "file": "openapi_doctypes/Mode of Payment.json"
+  },
+  {
+    "name": "Monthly Distribution Percentage",
+    "file": "openapi_doctypes/Monthly Distribution Percentage.json"
+  },
+  {
+    "name": "Monthly Distribution",
+    "file": "openapi_doctypes/Monthly Distribution.json"
+  },
+  {
+    "name": "Non Conformance",
+    "file": "openapi_doctypes/Non Conformance.json"
+  },
+  {
+    "name": "Opening Invoice Creation Tool Item",
+    "file": "openapi_doctypes/Opening Invoice Creation Tool Item.json"
+  },
+  {
+    "name": "Opening Invoice Creation Tool",
+    "file": "openapi_doctypes/Opening Invoice Creation Tool.json"
+  },
+  {
+    "name": "Operation",
+    "file": "openapi_doctypes/Operation.json"
+  },
+  {
+    "name": "Opportunity Item",
+    "file": "openapi_doctypes/Opportunity Item.json"
+  },
+  {
+    "name": "Opportunity Lost Reason Detail",
+    "file": "openapi_doctypes/Opportunity Lost Reason Detail.json"
+  },
+  {
+    "name": "Opportunity Lost Reason",
+    "file": "openapi_doctypes/Opportunity Lost Reason.json"
+  },
+  {
+    "name": "Opportunity Type",
+    "file": "openapi_doctypes/Opportunity Type.json"
+  },
+  {
+    "name": "Opportunity",
+    "file": "openapi_doctypes/Opportunity.json"
+  },
+  {
+    "name": "Overdue Payment",
+    "file": "openapi_doctypes/Overdue Payment.json"
+  },
+  {
+    "name": "POS Closing Entry Detail",
+    "file": "openapi_doctypes/POS Closing Entry Detail.json"
+  },
+  {
+    "name": "POS Closing Entry Taxes",
+    "file": "openapi_doctypes/POS Closing Entry Taxes.json"
+  },
+  {
+    "name": "POS Closing Entry",
+    "file": "openapi_doctypes/POS Closing Entry.json"
+  },
+  {
+    "name": "POS Customer Group",
+    "file": "openapi_doctypes/POS Customer Group.json"
+  },
+  {
+    "name": "POS Field",
+    "file": "openapi_doctypes/POS Field.json"
+  },
+  {
+    "name": "POS Invoice Item",
+    "file": "openapi_doctypes/POS Invoice Item.json"
+  },
+  {
+    "name": "POS Invoice Merge Log",
+    "file": "openapi_doctypes/POS Invoice Merge Log.json"
+  },
+  {
+    "name": "POS Invoice Reference",
+    "file": "openapi_doctypes/POS Invoice Reference.json"
+  },
+  {
+    "name": "POS Invoice",
+    "file": "openapi_doctypes/POS Invoice.json"
+  },
+  {
+    "name": "POS Item Group",
+    "file": "openapi_doctypes/POS Item Group.json"
+  },
+  {
+    "name": "POS Opening Entry Detail",
+    "file": "openapi_doctypes/POS Opening Entry Detail.json"
+  },
+  {
+    "name": "POS Opening Entry",
+    "file": "openapi_doctypes/POS Opening Entry.json"
+  },
+  {
+    "name": "POS Payment Method",
+    "file": "openapi_doctypes/POS Payment Method.json"
+  },
+  {
+    "name": "POS Profile User",
+    "file": "openapi_doctypes/POS Profile User.json"
+  },
+  {
+    "name": "POS Profile",
+    "file": "openapi_doctypes/POS Profile.json"
+  },
+  {
+    "name": "POS Search Fields",
+    "file": "openapi_doctypes/POS Search Fields.json"
+  },
+  {
+    "name": "POS Settings",
+    "file": "openapi_doctypes/POS Settings.json"
+  },
+  {
+    "name": "PSOA Cost Center",
+    "file": "openapi_doctypes/PSOA Cost Center.json"
+  },
+  {
+    "name": "PSOA Project",
+    "file": "openapi_doctypes/PSOA Project.json"
+  },
+  {
+    "name": "Packed Item",
+    "file": "openapi_doctypes/Packed Item.json"
+  },
+  {
+    "name": "Packing Slip Item",
+    "file": "openapi_doctypes/Packing Slip Item.json"
+  },
+  {
+    "name": "Packing Slip",
+    "file": "openapi_doctypes/Packing Slip.json"
+  },
+  {
+    "name": "Party Account",
+    "file": "openapi_doctypes/Party Account.json"
+  },
+  {
+    "name": "Party Link",
+    "file": "openapi_doctypes/Party Link.json"
+  },
+  {
+    "name": "Party Specific Item",
+    "file": "openapi_doctypes/Party Specific Item.json"
+  },
+  {
+    "name": "Party Type",
+    "file": "openapi_doctypes/Party Type.json"
+  },
+  {
+    "name": "Pause SLA On Status",
+    "file": "openapi_doctypes/Pause SLA On Status.json"
+  },
+  {
+    "name": "Payment Entry Deduction",
+    "file": "openapi_doctypes/Payment Entry Deduction.json"
+  },
+  {
+    "name": "Payment Entry Reference",
+    "file": "openapi_doctypes/Payment Entry Reference.json"
+  },
+  {
+    "name": "Payment Entry",
+    "file": "openapi_doctypes/Payment Entry.json"
+  },
+  {
+    "name": "Payment Gateway Account",
+    "file": "openapi_doctypes/Payment Gateway Account.json"
+  },
+  {
+    "name": "Payment Ledger Entry",
+    "file": "openapi_doctypes/Payment Ledger Entry.json"
+  },
+  {
+    "name": "Payment Order Reference",
+    "file": "openapi_doctypes/Payment Order Reference.json"
+  },
+  {
+    "name": "Payment Order",
+    "file": "openapi_doctypes/Payment Order.json"
+  },
+  {
+    "name": "Payment Reconciliation Allocation",
+    "file": "openapi_doctypes/Payment Reconciliation Allocation.json"
+  },
+  {
+    "name": "Payment Reconciliation Invoice",
+    "file": "openapi_doctypes/Payment Reconciliation Invoice.json"
+  },
+  {
+    "name": "Payment Reconciliation Payment",
+    "file": "openapi_doctypes/Payment Reconciliation Payment.json"
+  },
+  {
+    "name": "Payment Reconciliation",
+    "file": "openapi_doctypes/Payment Reconciliation.json"
+  },
+  {
+    "name": "Payment Request",
+    "file": "openapi_doctypes/Payment Request.json"
+  },
+  {
+    "name": "Payment Schedule",
+    "file": "openapi_doctypes/Payment Schedule.json"
+  },
+  {
+    "name": "Payment Term",
+    "file": "openapi_doctypes/Payment Term.json"
+  },
+  {
+    "name": "Payment Terms Template Detail",
+    "file": "openapi_doctypes/Payment Terms Template Detail.json"
+  },
+  {
+    "name": "Payment Terms Template",
+    "file": "openapi_doctypes/Payment Terms Template.json"
+  },
+  {
+    "name": "Pegged Currencies",
+    "file": "openapi_doctypes/Pegged Currencies.json"
+  },
+  {
+    "name": "Pegged Currency Details",
+    "file": "openapi_doctypes/Pegged Currency Details.json"
+  },
+  {
+    "name": "Period Closing Voucher",
+    "file": "openapi_doctypes/Period Closing Voucher.json"
+  },
+  {
+    "name": "Pick List Item",
+    "file": "openapi_doctypes/Pick List Item.json"
+  },
+  {
+    "name": "Pick List",
+    "file": "openapi_doctypes/Pick List.json"
+  },
+  {
+    "name": "Plaid Settings",
+    "file": "openapi_doctypes/Plaid Settings.json"
+  },
+  {
+    "name": "Plant Floor",
+    "file": "openapi_doctypes/Plant Floor.json"
+  },
+  {
+    "name": "Portal User",
+    "file": "openapi_doctypes/Portal User.json"
+  },
+  {
+    "name": "Price List Country",
+    "file": "openapi_doctypes/Price List Country.json"
+  },
+  {
+    "name": "Price List",
+    "file": "openapi_doctypes/Price List.json"
+  },
+  {
+    "name": "Pricing Rule Brand",
+    "file": "openapi_doctypes/Pricing Rule Brand.json"
+  },
+  {
+    "name": "Pricing Rule Detail",
+    "file": "openapi_doctypes/Pricing Rule Detail.json"
+  },
+  {
+    "name": "Pricing Rule Item Code",
+    "file": "openapi_doctypes/Pricing Rule Item Code.json"
+  },
+  {
+    "name": "Pricing Rule Item Group",
+    "file": "openapi_doctypes/Pricing Rule Item Group.json"
+  },
+  {
+    "name": "Pricing Rule",
+    "file": "openapi_doctypes/Pricing Rule.json"
+  },
+  {
+    "name": "Process Deferred Accounting",
+    "file": "openapi_doctypes/Process Deferred Accounting.json"
+  },
+  {
+    "name": "Process Payment Reconciliation Log Allocations",
+    "file": "openapi_doctypes/Process Payment Reconciliation Log Allocations.json"
+  },
+  {
+    "name": "Process Payment Reconciliation Log",
+    "file": "openapi_doctypes/Process Payment Reconciliation Log.json"
+  },
+  {
+    "name": "Process Payment Reconciliation",
+    "file": "openapi_doctypes/Process Payment Reconciliation.json"
+  },
+  {
+    "name": "Process Period Closing Voucher Detail",
+    "file": "openapi_doctypes/Process Period Closing Voucher Detail.json"
+  },
+  {
+    "name": "Process Period Closing Voucher",
+    "file": "openapi_doctypes/Process Period Closing Voucher.json"
+  },
+  {
+    "name": "Process Statement Of Accounts CC",
+    "file": "openapi_doctypes/Process Statement Of Accounts CC.json"
+  },
+  {
+    "name": "Process Statement Of Accounts Customer",
+    "file": "openapi_doctypes/Process Statement Of Accounts Customer.json"
+  },
+  {
+    "name": "Process Statement Of Accounts",
+    "file": "openapi_doctypes/Process Statement Of Accounts.json"
+  },
+  {
+    "name": "Process Subscription",
+    "file": "openapi_doctypes/Process Subscription.json"
+  },
+  {
+    "name": "Product Bundle Item",
+    "file": "openapi_doctypes/Product Bundle Item.json"
+  },
+  {
+    "name": "Product Bundle",
+    "file": "openapi_doctypes/Product Bundle.json"
+  },
+  {
+    "name": "Production Plan Item Reference",
+    "file": "openapi_doctypes/Production Plan Item Reference.json"
+  },
+  {
+    "name": "Production Plan Item",
+    "file": "openapi_doctypes/Production Plan Item.json"
+  },
+  {
+    "name": "Production Plan Material Request Warehouse",
+    "file": "openapi_doctypes/Production Plan Material Request Warehouse.json"
+  },
+  {
+    "name": "Production Plan Material Request",
+    "file": "openapi_doctypes/Production Plan Material Request.json"
+  },
+  {
+    "name": "Production Plan Sales Order",
+    "file": "openapi_doctypes/Production Plan Sales Order.json"
+  },
+  {
+    "name": "Production Plan Sub Assembly Item",
+    "file": "openapi_doctypes/Production Plan Sub Assembly Item.json"
+  },
+  {
+    "name": "Production Plan",
+    "file": "openapi_doctypes/Production Plan.json"
+  },
+  {
+    "name": "Project Template Task",
+    "file": "openapi_doctypes/Project Template Task.json"
+  },
+  {
+    "name": "Project Template",
+    "file": "openapi_doctypes/Project Template.json"
+  },
+  {
+    "name": "Project Type",
+    "file": "openapi_doctypes/Project Type.json"
+  },
+  {
+    "name": "Project Update",
+    "file": "openapi_doctypes/Project Update.json"
+  },
+  {
+    "name": "Project User",
+    "file": "openapi_doctypes/Project User.json"
+  },
+  {
+    "name": "Project",
+    "file": "openapi_doctypes/Project.json"
+  },
+  {
+    "name": "Projects Settings",
+    "file": "openapi_doctypes/Projects Settings.json"
+  },
+  {
+    "name": "Promotional Scheme Price Discount",
+    "file": "openapi_doctypes/Promotional Scheme Price Discount.json"
+  },
+  {
+    "name": "Promotional Scheme Product Discount",
+    "file": "openapi_doctypes/Promotional Scheme Product Discount.json"
+  },
+  {
+    "name": "Promotional Scheme",
+    "file": "openapi_doctypes/Promotional Scheme.json"
+  },
+  {
+    "name": "Prospect Lead",
+    "file": "openapi_doctypes/Prospect Lead.json"
+  },
+  {
+    "name": "Prospect Opportunity",
+    "file": "openapi_doctypes/Prospect Opportunity.json"
+  },
+  {
+    "name": "Prospect",
+    "file": "openapi_doctypes/Prospect.json"
+  },
+  {
+    "name": "Purchase Invoice Advance",
+    "file": "openapi_doctypes/Purchase Invoice Advance.json"
+  },
+  {
+    "name": "Purchase Invoice Item",
+    "file": "openapi_doctypes/Purchase Invoice Item.json"
+  },
+  {
+    "name": "Purchase Invoice",
+    "file": "openapi_doctypes/Purchase Invoice.json"
+  },
+  {
+    "name": "Purchase Order Item Supplied",
+    "file": "openapi_doctypes/Purchase Order Item Supplied.json"
+  },
+  {
+    "name": "Purchase Order Item",
+    "file": "openapi_doctypes/Purchase Order Item.json"
+  },
+  {
+    "name": "Purchase Order",
+    "file": "openapi_doctypes/Purchase Order.json"
+  },
+  {
+    "name": "Purchase Receipt Item Supplied",
+    "file": "openapi_doctypes/Purchase Receipt Item Supplied.json"
+  },
+  {
+    "name": "Purchase Receipt Item",
+    "file": "openapi_doctypes/Purchase Receipt Item.json"
+  },
+  {
+    "name": "Purchase Receipt",
+    "file": "openapi_doctypes/Purchase Receipt.json"
+  },
+  {
+    "name": "Purchase Taxes and Charges Template",
+    "file": "openapi_doctypes/Purchase Taxes and Charges Template.json"
+  },
+  {
+    "name": "Purchase Taxes and Charges",
+    "file": "openapi_doctypes/Purchase Taxes and Charges.json"
+  },
+  {
+    "name": "Putaway Rule",
+    "file": "openapi_doctypes/Putaway Rule.json"
+  },
+  {
+    "name": "Quality Action Resolution",
+    "file": "openapi_doctypes/Quality Action Resolution.json"
+  },
+  {
+    "name": "Quality Action",
+    "file": "openapi_doctypes/Quality Action.json"
+  },
+  {
+    "name": "Quality Feedback Parameter",
+    "file": "openapi_doctypes/Quality Feedback Parameter.json"
+  },
+  {
+    "name": "Quality Feedback Template Parameter",
+    "file": "openapi_doctypes/Quality Feedback Template Parameter.json"
+  },
+  {
+    "name": "Quality Feedback Template",
+    "file": "openapi_doctypes/Quality Feedback Template.json"
+  },
+  {
+    "name": "Quality Feedback",
+    "file": "openapi_doctypes/Quality Feedback.json"
+  },
+  {
+    "name": "Quality Goal Objective",
+    "file": "openapi_doctypes/Quality Goal Objective.json"
+  },
+  {
+    "name": "Quality Goal",
+    "file": "openapi_doctypes/Quality Goal.json"
+  },
+  {
+    "name": "Quality Inspection Parameter Group",
+    "file": "openapi_doctypes/Quality Inspection Parameter Group.json"
+  },
+  {
+    "name": "Quality Inspection Parameter",
+    "file": "openapi_doctypes/Quality Inspection Parameter.json"
+  },
+  {
+    "name": "Quality Inspection Reading",
+    "file": "openapi_doctypes/Quality Inspection Reading.json"
+  },
+  {
+    "name": "Quality Inspection Template",
+    "file": "openapi_doctypes/Quality Inspection Template.json"
+  },
+  {
+    "name": "Quality Inspection",
+    "file": "openapi_doctypes/Quality Inspection.json"
+  },
+  {
+    "name": "Quality Meeting Agenda",
+    "file": "openapi_doctypes/Quality Meeting Agenda.json"
+  },
+  {
+    "name": "Quality Meeting Minutes",
+    "file": "openapi_doctypes/Quality Meeting Minutes.json"
+  },
+  {
+    "name": "Quality Meeting",
+    "file": "openapi_doctypes/Quality Meeting.json"
+  },
+  {
+    "name": "Quality Procedure Process",
+    "file": "openapi_doctypes/Quality Procedure Process.json"
+  },
+  {
+    "name": "Quality Procedure",
+    "file": "openapi_doctypes/Quality Procedure.json"
+  },
+  {
+    "name": "Quality Review Objective",
+    "file": "openapi_doctypes/Quality Review Objective.json"
+  },
+  {
+    "name": "Quality Review",
+    "file": "openapi_doctypes/Quality Review.json"
+  },
+  {
+    "name": "Quick Stock Balance",
+    "file": "openapi_doctypes/Quick Stock Balance.json"
+  },
+  {
+    "name": "Quotation Item",
+    "file": "openapi_doctypes/Quotation Item.json"
+  },
+  {
+    "name": "Quotation Lost Reason Detail",
+    "file": "openapi_doctypes/Quotation Lost Reason Detail.json"
+  },
+  {
+    "name": "Quotation Lost Reason",
+    "file": "openapi_doctypes/Quotation Lost Reason.json"
+  },
+  {
+    "name": "Quotation",
+    "file": "openapi_doctypes/Quotation.json"
+  },
+  {
+    "name": "Rename Tool",
+    "file": "openapi_doctypes/Rename Tool.json"
+  },
+  {
+    "name": "Repost Accounting Ledger Items",
+    "file": "openapi_doctypes/Repost Accounting Ledger Items.json"
+  },
+  {
+    "name": "Repost Accounting Ledger Settings",
+    "file": "openapi_doctypes/Repost Accounting Ledger Settings.json"
+  },
+  {
+    "name": "Repost Accounting Ledger",
+    "file": "openapi_doctypes/Repost Accounting Ledger.json"
+  },
+  {
+    "name": "Repost Allowed Types",
+    "file": "openapi_doctypes/Repost Allowed Types.json"
+  },
+  {
+    "name": "Repost Item Valuation",
+    "file": "openapi_doctypes/Repost Item Valuation.json"
+  },
+  {
+    "name": "Repost Payment Ledger Items",
+    "file": "openapi_doctypes/Repost Payment Ledger Items.json"
+  },
+  {
+    "name": "Repost Payment Ledger",
+    "file": "openapi_doctypes/Repost Payment Ledger.json"
+  },
+  {
+    "name": "Request for Quotation Item",
+    "file": "openapi_doctypes/Request for Quotation Item.json"
+  },
+  {
+    "name": "Request for Quotation Supplier",
+    "file": "openapi_doctypes/Request for Quotation Supplier.json"
+  },
+  {
+    "name": "Request for Quotation",
+    "file": "openapi_doctypes/Request for Quotation.json"
+  },
+  {
+    "name": "Routing",
+    "file": "openapi_doctypes/Routing.json"
+  },
+  {
+    "name": "SLA Fulfilled On Status",
+    "file": "openapi_doctypes/SLA Fulfilled On Status.json"
+  },
+  {
+    "name": "SMS Center",
+    "file": "openapi_doctypes/SMS Center.json"
+  },
+  {
+    "name": "Sales Bom Item",
+    "file": "openapi_doctypes/Sales Bom Item.json"
+  },
+  {
+    "name": "Sales Bom",
+    "file": "openapi_doctypes/Sales Bom.json"
+  },
+  {
+    "name": "Sales Forecast Item",
+    "file": "openapi_doctypes/Sales Forecast Item.json"
+  },
+  {
+    "name": "Sales Forecast",
+    "file": "openapi_doctypes/Sales Forecast.json"
+  },
+  {
+    "name": "Sales Invoice Advance",
+    "file": "openapi_doctypes/Sales Invoice Advance.json"
+  },
+  {
+    "name": "Sales Invoice Item",
+    "file": "openapi_doctypes/Sales Invoice Item.json"
+  },
+  {
+    "name": "Sales Invoice Payment",
+    "file": "openapi_doctypes/Sales Invoice Payment.json"
+  },
+  {
+    "name": "Sales Invoice Reference",
+    "file": "openapi_doctypes/Sales Invoice Reference.json"
+  },
+  {
+    "name": "Sales Invoice Timesheet",
+    "file": "openapi_doctypes/Sales Invoice Timesheet.json"
+  },
+  {
+    "name": "Sales Invoice",
+    "file": "openapi_doctypes/Sales Invoice.json"
+  },
+  {
+    "name": "Sales Order Item",
+    "file": "openapi_doctypes/Sales Order Item.json"
+  },
+  {
+    "name": "Sales Order",
+    "file": "openapi_doctypes/Sales Order.json"
+  },
+  {
+    "name": "Sales Partner Item",
+    "file": "openapi_doctypes/Sales Partner Item.json"
+  },
+  {
+    "name": "Sales Partner Type",
+    "file": "openapi_doctypes/Sales Partner Type.json"
+  },
+  {
+    "name": "Sales Partner",
+    "file": "openapi_doctypes/Sales Partner.json"
+  },
+  {
+    "name": "Sales Person",
+    "file": "openapi_doctypes/Sales Person.json"
+  },
+  {
+    "name": "Sales Stage",
+    "file": "openapi_doctypes/Sales Stage.json"
+  },
+  {
+    "name": "Sales Taxes and Charges Template",
+    "file": "openapi_doctypes/Sales Taxes and Charges Template.json"
+  },
+  {
+    "name": "Sales Taxes and Charges",
+    "file": "openapi_doctypes/Sales Taxes and Charges.json"
+  },
+  {
+    "name": "Sales Team",
+    "file": "openapi_doctypes/Sales Team.json"
+  },
+  {
+    "name": "Selling Settings",
+    "file": "openapi_doctypes/Selling Settings.json"
+  },
+  {
+    "name": "Serial No",
+    "file": "openapi_doctypes/Serial No.json"
+  },
+  {
+    "name": "Serial and Batch Bundle",
+    "file": "openapi_doctypes/Serial and Batch Bundle.json"
+  },
+  {
+    "name": "Serial and Batch Entry",
+    "file": "openapi_doctypes/Serial and Batch Entry.json"
+  },
+  {
+    "name": "Service Day",
+    "file": "openapi_doctypes/Service Day.json"
+  },
+  {
+    "name": "Service Level Agreement",
+    "file": "openapi_doctypes/Service Level Agreement.json"
+  },
+  {
+    "name": "Service Level Priority",
+    "file": "openapi_doctypes/Service Level Priority.json"
+  },
+  {
+    "name": "Share Balance",
+    "file": "openapi_doctypes/Share Balance.json"
+  },
+  {
+    "name": "Share Transfer",
+    "file": "openapi_doctypes/Share Transfer.json"
+  },
+  {
+    "name": "Share Type",
+    "file": "openapi_doctypes/Share Type.json"
+  },
+  {
+    "name": "Shareholder",
+    "file": "openapi_doctypes/Shareholder.json"
+  },
+  {
+    "name": "Shipment Delivery Note",
+    "file": "openapi_doctypes/Shipment Delivery Note.json"
+  },
+  {
+    "name": "Shipment Parcel Template",
+    "file": "openapi_doctypes/Shipment Parcel Template.json"
+  },
+  {
+    "name": "Shipment Parcel",
+    "file": "openapi_doctypes/Shipment Parcel.json"
+  },
+  {
+    "name": "Shipment",
+    "file": "openapi_doctypes/Shipment.json"
+  },
+  {
+    "name": "Shipping Rule Condition",
+    "file": "openapi_doctypes/Shipping Rule Condition.json"
+  },
+  {
+    "name": "Shipping Rule Country",
+    "file": "openapi_doctypes/Shipping Rule Country.json"
+  },
+  {
+    "name": "Shipping Rule",
+    "file": "openapi_doctypes/Shipping Rule.json"
+  },
+  {
+    "name": "South Africa VAT Account",
+    "file": "openapi_doctypes/South Africa VAT Account.json"
+  },
+  {
+    "name": "South Africa VAT Settings",
+    "file": "openapi_doctypes/South Africa VAT Settings.json"
+  },
+  {
+    "name": "Stock Closing Balance",
+    "file": "openapi_doctypes/Stock Closing Balance.json"
+  },
+  {
+    "name": "Stock Closing Entry",
+    "file": "openapi_doctypes/Stock Closing Entry.json"
+  },
+  {
+    "name": "Stock Entry Detail",
+    "file": "openapi_doctypes/Stock Entry Detail.json"
+  },
+  {
+    "name": "Stock Entry Type",
+    "file": "openapi_doctypes/Stock Entry Type.json"
+  },
+  {
+    "name": "Stock Entry",
+    "file": "openapi_doctypes/Stock Entry.json"
+  },
+  {
+    "name": "Stock Ledger Entry",
+    "file": "openapi_doctypes/Stock Ledger Entry.json"
+  },
+  {
+    "name": "Stock Reconciliation Item",
+    "file": "openapi_doctypes/Stock Reconciliation Item.json"
+  },
+  {
+    "name": "Stock Reconciliation",
+    "file": "openapi_doctypes/Stock Reconciliation.json"
+  },
+  {
+    "name": "Stock Reposting Settings",
+    "file": "openapi_doctypes/Stock Reposting Settings.json"
+  },
+  {
+    "name": "Stock Reservation Entry",
+    "file": "openapi_doctypes/Stock Reservation Entry.json"
+  },
+  {
+    "name": "Stock Settings",
+    "file": "openapi_doctypes/Stock Settings.json"
+  },
+  {
+    "name": "Sub Operation",
+    "file": "openapi_doctypes/Sub Operation.json"
+  },
+  {
+    "name": "Subcontracting BOM",
+    "file": "openapi_doctypes/Subcontracting BOM.json"
+  },
+  {
+    "name": "Subcontracting Inward Order Item",
+    "file": "openapi_doctypes/Subcontracting Inward Order Item.json"
+  },
+  {
+    "name": "Subcontracting Inward Order Received Item",
+    "file": "openapi_doctypes/Subcontracting Inward Order Received Item.json"
+  },
+  {
+    "name": "Subcontracting Inward Order Scrap Item",
+    "file": "openapi_doctypes/Subcontracting Inward Order Scrap Item.json"
+  },
+  {
+    "name": "Subcontracting Inward Order Service Item",
+    "file": "openapi_doctypes/Subcontracting Inward Order Service Item.json"
+  },
+  {
+    "name": "Subcontracting Inward Order",
+    "file": "openapi_doctypes/Subcontracting Inward Order.json"
+  },
+  {
+    "name": "Subcontracting Order Item",
+    "file": "openapi_doctypes/Subcontracting Order Item.json"
+  },
+  {
+    "name": "Subcontracting Order Service Item",
+    "file": "openapi_doctypes/Subcontracting Order Service Item.json"
+  },
+  {
+    "name": "Subcontracting Order Supplied Item",
+    "file": "openapi_doctypes/Subcontracting Order Supplied Item.json"
+  },
+  {
+    "name": "Subcontracting Order",
+    "file": "openapi_doctypes/Subcontracting Order.json"
+  },
+  {
+    "name": "Subcontracting Receipt Item",
+    "file": "openapi_doctypes/Subcontracting Receipt Item.json"
+  },
+  {
+    "name": "Subcontracting Receipt Supplied Item",
+    "file": "openapi_doctypes/Subcontracting Receipt Supplied Item.json"
+  },
+  {
+    "name": "Subcontracting Receipt",
+    "file": "openapi_doctypes/Subcontracting Receipt.json"
+  },
+  {
+    "name": "Subscription Invoice",
+    "file": "openapi_doctypes/Subscription Invoice.json"
+  },
+  {
+    "name": "Subscription Plan Detail",
+    "file": "openapi_doctypes/Subscription Plan Detail.json"
+  },
+  {
+    "name": "Subscription Plan",
+    "file": "openapi_doctypes/Subscription Plan.json"
+  },
+  {
+    "name": "Subscription Settings",
+    "file": "openapi_doctypes/Subscription Settings.json"
+  },
+  {
+    "name": "Subscription",
+    "file": "openapi_doctypes/Subscription.json"
+  },
+  {
+    "name": "Supplier Group Item",
+    "file": "openapi_doctypes/Supplier Group Item.json"
+  },
+  {
+    "name": "Supplier Group",
+    "file": "openapi_doctypes/Supplier Group.json"
+  },
+  {
+    "name": "Supplier Item",
+    "file": "openapi_doctypes/Supplier Item.json"
+  },
+  {
+    "name": "Supplier Number At Customer",
+    "file": "openapi_doctypes/Supplier Number At Customer.json"
+  },
+  {
+    "name": "Supplier Quotation Item",
+    "file": "openapi_doctypes/Supplier Quotation Item.json"
+  },
+  {
+    "name": "Supplier Quotation",
+    "file": "openapi_doctypes/Supplier Quotation.json"
+  },
+  {
+    "name": "Supplier Scorecard Criteria",
+    "file": "openapi_doctypes/Supplier Scorecard Criteria.json"
+  },
+  {
+    "name": "Supplier Scorecard Period",
+    "file": "openapi_doctypes/Supplier Scorecard Period.json"
+  },
+  {
+    "name": "Supplier Scorecard Scoring Criteria",
+    "file": "openapi_doctypes/Supplier Scorecard Scoring Criteria.json"
+  },
+  {
+    "name": "Supplier Scorecard Scoring Standing",
+    "file": "openapi_doctypes/Supplier Scorecard Scoring Standing.json"
+  },
+  {
+    "name": "Supplier Scorecard Scoring Variable",
+    "file": "openapi_doctypes/Supplier Scorecard Scoring Variable.json"
+  },
+  {
+    "name": "Supplier Scorecard Standing",
+    "file": "openapi_doctypes/Supplier Scorecard Standing.json"
+  },
+  {
+    "name": "Supplier Scorecard Variable",
+    "file": "openapi_doctypes/Supplier Scorecard Variable.json"
+  },
+  {
+    "name": "Supplier Scorecard",
+    "file": "openapi_doctypes/Supplier Scorecard.json"
+  },
+  {
+    "name": "Supplier",
+    "file": "openapi_doctypes/Supplier.json"
+  },
+  {
+    "name": "Support Search Source",
+    "file": "openapi_doctypes/Support Search Source.json"
+  },
+  {
+    "name": "Support Settings",
+    "file": "openapi_doctypes/Support Settings.json"
+  },
+  {
+    "name": "Target Detail",
+    "file": "openapi_doctypes/Target Detail.json"
+  },
+  {
+    "name": "Task Depends On",
+    "file": "openapi_doctypes/Task Depends On.json"
+  },
+  {
+    "name": "Task Type",
+    "file": "openapi_doctypes/Task Type.json"
+  },
+  {
+    "name": "Task",
+    "file": "openapi_doctypes/Task.json"
+  },
+  {
+    "name": "Tax Category",
+    "file": "openapi_doctypes/Tax Category.json"
+  },
+  {
+    "name": "Tax Rule",
+    "file": "openapi_doctypes/Tax Rule.json"
+  },
+  {
+    "name": "Tax Withheld Vouchers",
+    "file": "openapi_doctypes/Tax Withheld Vouchers.json"
+  },
+  {
+    "name": "Tax Withholding Account",
+    "file": "openapi_doctypes/Tax Withholding Account.json"
+  },
+  {
+    "name": "Tax Withholding Category",
+    "file": "openapi_doctypes/Tax Withholding Category.json"
+  },
+  {
+    "name": "Tax Withholding Rate",
+    "file": "openapi_doctypes/Tax Withholding Rate.json"
+  },
+  {
+    "name": "Telephony Call Type",
+    "file": "openapi_doctypes/Telephony Call Type.json"
+  },
+  {
+    "name": "Terms and Conditions",
+    "file": "openapi_doctypes/Terms and Conditions.json"
+  },
+  {
+    "name": "Territory Item",
+    "file": "openapi_doctypes/Territory Item.json"
+  },
+  {
+    "name": "Territory",
+    "file": "openapi_doctypes/Territory.json"
+  },
+  {
+    "name": "Timesheet Detail",
+    "file": "openapi_doctypes/Timesheet Detail.json"
+  },
+  {
+    "name": "Timesheet",
+    "file": "openapi_doctypes/Timesheet.json"
+  },
+  {
+    "name": "Transaction Deletion Record Details",
+    "file": "openapi_doctypes/Transaction Deletion Record Details.json"
+  },
+  {
+    "name": "Transaction Deletion Record Item",
+    "file": "openapi_doctypes/Transaction Deletion Record Item.json"
+  },
+  {
+    "name": "Transaction Deletion Record",
+    "file": "openapi_doctypes/Transaction Deletion Record.json"
+  },
+  {
+    "name": "UAE VAT Account",
+    "file": "openapi_doctypes/UAE VAT Account.json"
+  },
+  {
+    "name": "UAE VAT Settings",
+    "file": "openapi_doctypes/UAE VAT Settings.json"
+  },
+  {
+    "name": "UOM Category",
+    "file": "openapi_doctypes/UOM Category.json"
+  },
+  {
+    "name": "UOM Conversion Detail",
+    "file": "openapi_doctypes/UOM Conversion Detail.json"
+  },
+  {
+    "name": "UOM Conversion Factor",
+    "file": "openapi_doctypes/UOM Conversion Factor.json"
+  },
+  {
+    "name": "UOM",
+    "file": "openapi_doctypes/UOM.json"
+  },
+  {
+    "name": "Unreconcile Payment Entries",
+    "file": "openapi_doctypes/Unreconcile Payment Entries.json"
+  },
+  {
+    "name": "Unreconcile Payment",
+    "file": "openapi_doctypes/Unreconcile Payment.json"
+  },
+  {
+    "name": "Variant Field",
+    "file": "openapi_doctypes/Variant Field.json"
+  },
+  {
+    "name": "Vehicle",
+    "file": "openapi_doctypes/Vehicle.json"
+  },
+  {
+    "name": "Video Settings",
+    "file": "openapi_doctypes/Video Settings.json"
+  },
+  {
+    "name": "Video",
+    "file": "openapi_doctypes/Video.json"
+  },
+  {
+    "name": "Voice Call Settings",
+    "file": "openapi_doctypes/Voice Call Settings.json"
+  },
+  {
+    "name": "Warehouse Type",
+    "file": "openapi_doctypes/Warehouse Type.json"
+  },
+  {
+    "name": "Warehouse",
+    "file": "openapi_doctypes/Warehouse.json"
+  },
+  {
+    "name": "Warranty Claim",
+    "file": "openapi_doctypes/Warranty Claim.json"
+  },
+  {
+    "name": "Website Attribute",
+    "file": "openapi_doctypes/Website Attribute.json"
+  },
+  {
+    "name": "Website Filter Field",
+    "file": "openapi_doctypes/Website Filter Field.json"
+  },
+  {
+    "name": "Website Item Group",
+    "file": "openapi_doctypes/Website Item Group.json"
+  },
+  {
+    "name": "Work Order Item",
+    "file": "openapi_doctypes/Work Order Item.json"
+  },
+  {
+    "name": "Work Order Operation",
+    "file": "openapi_doctypes/Work Order Operation.json"
+  },
+  {
+    "name": "Work Order",
+    "file": "openapi_doctypes/Work Order.json"
+  },
+  {
+    "name": "Workstation Cost",
+    "file": "openapi_doctypes/Workstation Cost.json"
+  },
+  {
+    "name": "Workstation Operating Component Account",
+    "file": "openapi_doctypes/Workstation Operating Component Account.json"
+  },
+  {
+    "name": "Workstation Operating Component",
+    "file": "openapi_doctypes/Workstation Operating Component.json"
+  },
+  {
+    "name": "Workstation Type",
+    "file": "openapi_doctypes/Workstation Type.json"
+  },
+  {
+    "name": "Workstation Working Hour",
+    "file": "openapi_doctypes/Workstation Working Hour.json"
+  },
+  {
+    "name": "Workstation",
+    "file": "openapi_doctypes/Workstation.json"
+  }
+]
